@@ -34,5 +34,6 @@
     "wpbd",
     "wxmaxima",
     "xform"
-  ]
+  ],
+  "js/ts.tsdk.path": "node_modules/typescript/lib"
 }

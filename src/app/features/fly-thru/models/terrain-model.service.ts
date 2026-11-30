@@ -2,7 +2,7 @@
    SPDX-License-Identifier: GPL-3.0-or-later */
 
 import { Injectable } from '@angular/core';
-import { makeRandomGenerator } from '../../../shared/core/random-generator';
+import { RandomGenerator } from '../../../shared/core/random-generator';
 import { Utility } from '../../../shared/classes/utility';
 import { MeshData } from '../rendering/mesh-rendering.service';
 import { SiteConstants } from '../../../shared/classes/site-constants';
@@ -50,7 +50,7 @@ export class TerrainModelService {
   /** Cached copy of most recent mesh for elevation queries. */
   public terrainMeshData: MeshData;
 
-  private readonly random0to1 = makeRandomGenerator(2093415, 3205892098, 239837, 13987483);
+  private readonly randomGenerator = new RandomGenerator(2093415, 3205892098, 239837, 13987483);
   private roadCenterLine: CenterlinePost[];
   // visible-for-testing
   readonly fractalElevations: Float32Array[];
@@ -228,8 +228,12 @@ export class TerrainModelService {
    */
   private buildFractalTerrain(arg: number | Float32Array[]): Float32Array[] {
     // Make the first random() zero so the center of terrain isn't a crazy elevation.
-    let randomCount = 0;
-    const random = () => (randomCount++ === 0 ? 0 : 2 * this.random0to1() - 1);
+    let nextRandom = 0;
+    const random = () => {
+      const rtn = nextRandom;
+      nextRandom = 2 * this.randomGenerator.next - 1; // [-1..1)
+      return rtn;
+    };
     // Create square array or use existing one.
     const y = typeof arg === 'number' ? Array.from({ length: arg }, () => new Float32Array(arg)) : arg;
     const size = y.length;

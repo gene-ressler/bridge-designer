@@ -1,7 +1,7 @@
 /* Copyright (c) 2025-2026 Gene Ressler
    SPDX-License-Identifier: GPL-3.0-or-later */
 
-import { make32BitRandomGenerator } from './random-generator';
+import { RandomGenerator } from './random-generator';
 import { TreeMap } from './tree-map';
 
 describe('TreeMap', () => {
@@ -50,10 +50,10 @@ describe('TreeMap', () => {
     });
 
     it('should insert multiple random values', () => {
-      const rand = make32BitRandomGenerator(10938443, 3098442, 109999942, 947362228);
+      const rand = new RandomGenerator(10938443, 3098442, 109999942, 947362228);
       const data = [];
       for (let i = 0; i <= 100; ++i) {
-        const n = rand();
+        const n = rand.next32bits;
         data.push(n);
         expect(treeMap.insert(n.toString())).withContext(`i=${i}, n=${n}`).toBeUndefined();
       }
