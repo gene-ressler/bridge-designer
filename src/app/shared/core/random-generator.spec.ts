@@ -18,12 +18,13 @@ describe('makeRandomGenerator', () => {
   });
 
   it('should rewind stream based on state', () => {
-    const initialState: RandomState = [42, 48509403, 98410783, 58759387];
-    const generator = new RandomGenerator(...initialState);
-    expect(generator.state).toEqual(initialState);
+    const state: RandomState = [42, 48509403, 98410783, 58759387] as const;
+    const stateBuffer: RandomState = [0, 0, 0, 0];
+    const generator = new RandomGenerator(...state);
+    expect(generator.getState(stateBuffer)).toEqual(state);
     const firstRandom = generator.next32bits;
-    expect(generator.state).not.toEqual(initialState);
-    generator.state = initialState;
+    expect(generator.getState(stateBuffer)).not.toEqual(state);
+    generator.state = state;
     expect(generator.next32bits).toEqual(firstRandom);
   });
 });

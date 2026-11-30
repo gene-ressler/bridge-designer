@@ -22,14 +22,13 @@ export class RandomGenerator {
     this.d |= 0;
   }
 
-  /**
-   * Returns the current RNG state as a tuple.
-   *
-   * Can be used to construct a new RNG via interpolation:
-   * `new RandomGenerator(...existingGenerator.state);`
-   */
-  public get state(): RandomState {
-    return [this.a, this.b, this.c, this.d];
+  /** Gets the current RNG state as a tuple. Avoids garbage. Returns argument. */
+  public getState(state: RandomState): RandomState {
+    state[0] = this.a;
+    state[1] = this.b;
+    state[2] = this.c;
+    state[3] = this.d;
+    return state;
   }
 
   /** Mutates the RNG's state to the given one. */
