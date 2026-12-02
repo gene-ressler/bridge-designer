@@ -286,6 +286,13 @@ export class ViewService {
     )
   }
 
+  /** If already orbiting, re-computes and re-starts the orbit. Needed if terrain has changed. */
+  public resetOrbit(): void {
+    if (this.mode == ViewMode.ORBITING) {
+      this.startOrbit();
+    }
+  }
+
   /** Inverts the eye angle to vector transformation and puts the eye at rest. */
   private setEyeAnglesFromVectors(): void {
     this.yEyeVelocity = this.xzEyeVelocity = this.thetaEyeRate = this.phiEyeRate = 0;

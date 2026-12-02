@@ -11,6 +11,7 @@ import {
 } from '@angular/core';
 import { jqxWindowComponent, jqxWindowModule } from 'jqwidgets-ng/jqxwindow';
 import { EventBrokerService, EventOrigin } from '../../../shared/services/event-broker.service';
+import { jqxButtonModule } from 'jqwidgets-ng/jqxbuttons';
 import { jqxSliderComponent, jqxSliderModule } from 'jqwidgets-ng/jqxslider';
 import { jqxCheckBoxComponent, jqxCheckBoxModule } from 'jqwidgets-ng/jqxcheckbox';
 import { jqxExpanderModule } from 'jqwidgets-ng/jqxexpander';
@@ -21,7 +22,7 @@ import { WidgetHelper } from '../../../shared/classes/widget-helper';
 
 @Component({
   selector: 'fly-thru-settings-dialog',
-  imports: [jqxCheckBoxModule, jqxSliderModule, jqxWindowModule, jqxExpanderModule],
+  imports: [jqxCheckBoxModule, jqxSliderModule, jqxWindowModule, jqxExpanderModule, jqxButtonModule],
   templateUrl: './fly-thru-settings-dialog.component.html',
   styleUrl: './fly-thru-settings-dialog.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -47,7 +48,7 @@ export class FlyThruSettingsDialogComponent implements AfterViewInit {
   private isVisible: boolean = false;
 
   dialogWidth: number = 210;
-  dialogHeight: number = 270;
+  dialogHeight: number = 300;
   checkboxWidth: number = 120;
   checkboxHeight: number = 20;
   settings = DEFAULT_FLY_THRU_SETTINGS;
@@ -155,6 +156,13 @@ export class FlyThruSettingsDialogComponent implements AfterViewInit {
 
   handleWindTurbineCheckboxChange(): void {
     this.notifySettingsChange({ noWindTurbine: !this.windTurbineCheckbox.checked()! });
+  }
+
+  handleBuildNewTerrainButtonClick(): void {
+    this.eventBrokerService.buildNewTerrainRequest.next({
+      origin: EventOrigin.FLY_THRU_SETTINGS_DIALOG,
+      data: undefined,
+    });
   }
 
   /** Sync notified settings with current control widget state.  */

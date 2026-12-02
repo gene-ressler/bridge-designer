@@ -103,6 +103,8 @@ export class EventBrokerService {
   public readonly attachSketchRequest = new Subject<EventInfo<BridgeSketchModel>>();
   /** Toggle of whether to auto-correct truss before analysis. */
   public readonly autoCorrectToggle = new Subject<EventInfo<ToggleData>>();
+  /** Request to compute new random terrain for the fly-thru animation. */
+  public readonly buildNewTerrainRequest = new Subject<EventInfo>();
   /** Request to show cost report dialog. */
   public readonly costReportRequest = new Subject<EventInfo>();
   /** Request to delete selected joint or members. */

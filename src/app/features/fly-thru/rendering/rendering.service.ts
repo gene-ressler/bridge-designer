@@ -24,6 +24,7 @@ import { FlyThruSettingsService } from './fly-thru-settings.service';
 import { DepthBufferService } from './depth-buffer.service';
 import { KeyboardService } from '../pane/keyboard.service';
 import { ViewportService } from './viewport.service';
+import { EventBrokerService } from '../../../shared/services/event-broker.service';
 
 /** Rendering functionality for fly-thrus. */
 @Injectable({ providedIn: 'root' })
@@ -43,6 +44,7 @@ export class RenderingService {
     private readonly animationControlsOverlayService: AnimationControlsOverlayService,
     private readonly bridgeRenderingService: BridgeRenderingService,
     private readonly depthBufferService: DepthBufferService,
+    eventBrokerService: EventBrokerService,
     private readonly flyThruSettingsService: FlyThruSettingsService,
     private readonly glService: GlService,
     private readonly keyboardService: KeyboardService,
@@ -61,14 +63,8 @@ export class RenderingService {
     private readonly viewportService: ViewportService,
     private readonly windTurbineRenderingService: WindTurbineRenderingService,
   ) {
-    // Install the terrain refresh handler.
-    keyboardService.setHandler('t', () => {
-      // Replace the randomized terrain model, then re-prepare the terrain meshes.
-      this.terrainModelService.refreshFractalTerrain();
-      this.prepareTerrain();
-    });
+    eventBrokerService.buildNewTerrainRequest.subscribe(() => this.buildNewTerrain());
   }
-
   /**
    * Sets the rendered view to default. Includes movement limits for the
    * eye and (re)starting the auto-orbit of the view's eye coordinate.
@@ -123,6 +119,15 @@ export class RenderingService {
     this.windTurbineRenderingService.prepare();
   }
 
+  /** Computes new random terrain and updates terrain dependencies. */
+  private buildNewTerrain(): void {
+    // Replace the randomized terrain model, re-prepare the terrain meshes,
+    // and recompute orbit if one is in progress.
+    this.terrainModelService.refreshFractalTerrain();
+    this.prepareTerrain();
+    this.viewService.resetOrbit();
+  }
+
   /**
    * Renders a single frame.
    *
@@ -166,6 +171,7 @@ export class RenderingService {
     this.renderDisplayBuffer(nowMillis);
   }
 
+  /** Renders the scene into the depth buffer. */
   private renderDepthBuffer(nowMillis: number): void {
     // Put the context in depth drawing mode.
     const gl = this.glService.setForDepthBuffer;
@@ -174,6 +180,7 @@ export class RenderingService {
     this.depthBufferService.bindAndSetViewport();
 
     gl.clear(gl.DEPTH_BUFFER_BIT);
+    gl.colorMask(false, false, false, false); // Don't render color planes.
     const m = this.matrices;
 
     // Set up transformation matrices for depth buffer rendering.
@@ -202,10 +209,12 @@ export class RenderingService {
     }
 
     // Set target back to display.
+    gl.colorMask(true, true, true, true);
     this.depthBufferService.unbind();
     this.viewportService.restoreDisplayViewport();
   }
 
+  /** Renders the scene into the display buffer. */
   private renderDisplayBuffer(nowMillis: number): void {
     // Put the context in display drawing mode.
     const gl = this.glService.setForDisplayBuffer;

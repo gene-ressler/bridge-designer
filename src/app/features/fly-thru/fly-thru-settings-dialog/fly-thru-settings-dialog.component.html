@@ -106,5 +106,14 @@
         <ng-container #brightnessSliderContainer></ng-container>
       </div>
     </div>
+    <div class="bottom-controls">
+      <jqxButton
+        [width]="'180px'"
+        [height]="'24px'"
+        style="margin-top: 8px"
+        (onClick)="handleBuildNewTerrainButtonClick()"
+        >Rebuild terrain</jqxButton
+      >
+    </div>
   </div>
 </jqxWindow>
