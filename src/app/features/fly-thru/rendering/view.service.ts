@@ -286,10 +286,11 @@ export class ViewService {
     )
   }
 
-  /** If already orbiting, re-computes and re-starts the orbit. Needed if terrain has changed. */
+  /** If already orbiting, computes and stops the orbit. Needed if terrain has changed. */
   public resetOrbit(): void {
     if (this.mode == ViewMode.ORBITING) {
-      this.startOrbit();
+      this.startOrbit(); // Resets view and recalculates cached orbit points.
+      this.cancelOrbits(); // Cancel only because it's visually jarring to continue.
     }
   }
 
