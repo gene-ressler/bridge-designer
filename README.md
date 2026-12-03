@@ -28,6 +28,20 @@ are part of this repo. The ASCE release is at [`/app`](app/index.html). ASCE pul
 [`/docs`](docs/index.html). We push it via the built-in Github pages publishing hook triggered by pushes to branch
 `publish-pages`. Scripts for all above are at [`/scripts`](scripts).
 
+## Internationalization (i18n)
+
+Current languages available:
+
+| Locale code | Language            | Variant | Credit             |
+| :---------- | :------------------ | :------ | :----------------- |
+| en-US       | English             | US      | Gene Ressler       |
+| zh-Hant-TW  | Traditional Chinese | Taiwan  | Li Jia-En (李佳恩) |
+
+The project seeks volunteer translators to help with adding new languages. Knowledge of bridge engineering technical
+terms is desirable. Coding expertise is not required. Interested? Add a comment on
+[the i18n issue at Github](https://github.com/gene-ressler/bridge-designer/issues/37) or write us at
+[bridgedesignerteam@gmail.com](mailto:bridgedesignerteam@gmail.com).
+
 ## Additional README docs
 
 There are READMEs sprinkled throughout the source where organization, top level conventions, and non-obvious details

@@ -33,6 +33,7 @@
     "@angular/build": "^20.1.5",
     "@angular/cli": "^20.1.5",
     "@angular/compiler-cli": "^20.1.6",
+    "@angular/localize": "^20.3.19",
     "@types/jasmine": "~5.1.0",
     "@types/jquery": "^3.5.32",
     "@types/node": "^22.15.29",
