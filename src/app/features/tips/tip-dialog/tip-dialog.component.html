@@ -9,7 +9,12 @@
   [height]="200"
   (onClose)="handleDialogClose()"
 >
-  <div class="heading">Design tip of the day</div>
+  <div
+    i18n="Title for dialog showing design tips"
+    class="heading"
+  >
+    Design tip of the day
+  </div>
   <div class="content">
     <div class="tip-box">
       <img
@@ -20,161 +25,161 @@
         #tips
         class="tips"
       >
-        <span
+        <span i18n="Design tip on the purpose and characteristics of ASCE Bridge Designer"
           >The <span class="bd-emph">ASCE Bridge Designer, Cloud Edition</span> helps anyone with access to a web
           browser and mouse learn principles of engineering. No software installation is required, unlike previous
           versions.</span
         >
-        <span>
-          The <span class="bd-emph">ASCE Bridge Designer, Cloud Edition</span> is secure and private simply because it
+        <span i18n="Design tip on security and privacy characteristics of ASCE Bridge Designer"
+          >The <span class="bd-emph">ASCE Bridge Designer, Cloud Edition</span> is secure and private simply because it
           collects no information at all about you other than adding one to a count of users in your country.
         </span>
-        <span
+        <span i18n="Design tip on browsers compatible with ASCE Bridge Designer"
           >We strive to make <span class="bd-emph">ASCE Bridge Designer, Cloud Edition</span> work with as many browsers
           as possible. Chromium-base browsers like Chrome or Microsoft Edge work best. Firefox is okay, too.
         </span>
-        <span
+        <span i18n="Design tip on providing feedback about the ASCE Bridge Designer"
           >Did <span class="bd-emph">ASCE Bridge Designer</span> do something wrong, odd, or annoying? We want to hear
           about it. Please email us at <a href="mailto:bridgedesignerteam@gmail.com">bridgedesignerteam@gmail.com</a>.
           Include enough info for us to recreate the problem you see.</span
         >
-        <span
+        <span i18n="Design tip on the 3d printing feature of the ASCE Bridge Designer"
           >You can 3d print parts for a model of your bridge! Select <b>File</b>, then <b>Export OBJ to 3d print...</b>.
           Get details with the <b>Help...</b> button.
         </span>
-        <span>
-          Normally, <span class="bd-emph">ASCE Bridge Designer, Cloud Edition</span> remembers your session's progress
+        <span i18n="Design tip on how ASCE Bridge Designer remembers your work on the computer where it's used"
+          >Normally, <span class="bd-emph">ASCE Bridge Designer, Cloud Edition</span> remembers your session's progress
           as long as you're using the same computer: design iterations, undo/redo items, and more. But see the next tip!
         </span>
-        <span
+        <span i18n="Design tip on how to prevent remembered work from being seen by another user of the same computer"
           >If you're using <span class="bd-emph">ASCE Bridge Designer</span> with a shared computer and login, you might
           want to select <b>Edit</b> in the main menu and turn off <b>Remember my work</b> before closing your design
           session. This prevents others from seeing your design after you depart.</span
         >
-        <span
+        <span i18n="Design tip on the origin story of ASCE Bridge Designer"
           ><b>West Point, the U.S. Military Academy</b> was the first school in the U.S. to offer a formal program in
           engineering. The <span class="bd-emph">ASCE Bridge Designer</span> began as a faculty project to celebrate the
           Military Academy's bicentennial in 2002. Since then, over three million copies have been downloaded.</span
         >
-        <span
+        <span i18n="Design tip on the ASCE Bridge Designer's help system"
           >The <span class="bd-emph">ASCE Bridge Designer</span>'s help system is an excellent resource for exploring
           advanced features and learning about real-life engineering. Check it out by selecting <b>Help</b> in the main
           menu.</span
         >
-        <span
+        <span i18n="Design tip on different ways to select a member while designing a bridge"
           >You can select a member by clicking it on the <b>drawing board</b> or by clicking the corresponding entry in
           the <b>member list</b> on the right-hand side of your screen.</span
         >
-        <span
-          >Select multiple members by holding down the <b>Ctrl</b> key or by dragging the mouse over the members you
-          want in either the <b>drawing board</b> or <b>member list</b>. Use this technique to delete or change the
-          properties of several members simultaneously.</span
+        <span i18n="Design tip on how to select multiple members while designing a bridge"
+          >Select multiple members on the <b>drawing board</b> by holding down the <b>Ctrl</b> key while clicking each
+          one or by dragging a box around them with the mouse. Dragging to the right selects those entirely inside the
+          box. Dragging to the left selects those either inside or touching. Dragging a box over member list rows also
+          works. The selected members can be deleted or changed all at once.</span
         >
-        <span
+        <span i18n="Design tip on how to sort the member list"
           >Sort the <b>member list</b> by member number, properties, slenderness, or load test results by clicking the
           button at the top of the appropriate column.</span
         >
-        <span
-          >In the <b>drawing board</b>, select multiple members by dragging a box around them with the mouse. Dragging
-          to the right selects members entirely inside the box, while dragging to the left selects members either inside
-          or touching the box.</span
-        >
-        <span
+        <span i18n="Design tip on how to run load tests without the animation in order to speed up design"
           >To speed up the design process, run the <b>load test</b> without displaying the animation. Click
           <b>Test</b> in the main menu, then uncheck <b>Show animation</b>.</span
         >
-        <span
+        <span i18n="Design tip on how how to delete joints and members"
           >Delete a joint or member by (1) selecting the object(s) you want to delete, then clicking the
           <b>delete</b> button on the <b>toolbar</b>, or (2) clicking the <b>erase tool</b> on the <b>tools palette</b>,
           then clicking each object you want to delete.</span
         >
-        <span
+        <span i18n="Design tip on design iterations and how to go back to a previous one"
           >Use the <b>Go back</b> button to return to a previous design iteration. An iteration is recorded every time
           you test your design.</span
         >
-        <span
+        <span i18n="Design tip on exaggeration of deflections in the load test animation"
           >In the <b>load test animation</b>, bridge deflections are exaggerated by a factor of 20 to help you better
           see how a truss carries load. Real bridges don't bend this much!</span
         >
-        <span
+        <span i18n="Design tip on Animation settings that affect the appearance of the load test animation"
           >Display the <b>load test animation</b> without exaggerated deflections, member color changes, or various
           graphic elements using <b>Animation settings</b>. Just click the faded gear in the animation window and clear
           the respective check box.</span
         >
-        <span
+        <span i18n="Design tip on the feature for seeing the bridge with different earthwork in the load test animation"
           >Shaping the earth for roads and bridges is a big job. Check out how earth is cut and filled for different
           kinds of terrain by pressing the <b>Build new terrain</b> button in <b>Animation settings</b>.
         </span>
-        <span
+        <span i18n="Design tip on the automatic orbit feature of the load test animation"
           >In the <b>load test animation</b>, wait for a while before using any navigation control. The view will
           automatically orbit the bridge a few meters above ground level: a great way to get a feel for your design's
           real world appearance. Any navigation control ends the orbit.</span
         >
-        <span
+        <span i18n="Design tip on attributes and best use of hollow tubes for members"
           >For a given weight and type of material, hollow tubes are somewhat more expensive than solid bars, but tubes
           carry compressive member forces much more efficiently. Therefore, it is often better to use tubes for
           compression members.</span
         >
-        <span
+        <span i18n="Design tip on attributes and best use of solid bars for members"
           >For a given weight and type of material, hollow tubes and solid bars carry tensile member forces with equal
           efficiency. Since tubes are somewhat more expensive than bars, it is generally better to use solid bars for
           tension members.</span
         >
-        <span
+        <span i18n="Design tip on the meaning of member colors in the load test animation"
           >In the <b>load test animation</b>, tension members turn blue, and compression members turn red. The intensity
           of color is proportional to the intensity of loading. Bright colors mean the bridge is working hard!</span
         >
-        <span
+        <span i18n="Design tip on the load test animation view from the truck as it passes over the bridge"
           >In the <b>load test animation</b>, experience what it's like to ride in the truck while crossing a successful
           bridge by clicking the faded truck icon and dragging the mouse to look around.</span
         >
-        <span
+        <span i18n="Design tip on undo and redo options while designing a bridge"
           >If you make a mistake while creating or editing your structural model, click the <b>undo</b> button. You can
           undo your undo with the <b>redo</b> button.</span
         >
-        <span
+        <span i18n="Design tip on how bridge costs are calculated and reported to the user."
           >The total cost of your bridge is the sum of four parts: (1) materials, (2) connections, (3) product, and (4)
           site costs. Click the <b>Report</b> menu and select <b>Cost calculations</b> to see how the total is
           computed.</span
         >
-        <span
+        <span i18n="Design tip on how new users can use a standard truss template to create a stable structure easily"
           >If you are just learning how to use the <span class="bd-emph">ASCE Bridge Designer</span>, load a
           <b>Standard Truss Template</b> to see joint and member positions that create a stable structural model.</span
         >
-        <span
+        <span i18n="Design tip on the labels in the drawing board view and how to move them out of the way if needed"
           >On the <b>drawing board</b>, there are labels for the <b>Floor beam</b>, <b>Concrete deck</b>, and
           <b>Asphalt road surface</b>. Drag them with the mouse if they're in the way.</span
         >
-        <span
+        <span i18n="Design tip on how to speed design work on using hot keys"
           >Hot keys can speed your work! <b>Ctrl-A</b> selects all members. <b>Delete</b> selected joint or members.
           <b>Ctrl-Z</b> is undo. <b>Ctrl-Y</b> is redo. <b>Alt-T</b> tests your bridge; <b>Alt-D</b> goes back to the
           drawing board.</span
         >
-        <span>You can move a joint by dragging it with the mouse. All attached members will follow along.</span>
-        <span>You can move a joint by selecting it and pressing the appropriate arrow key on your keyboard.</span>
-        <span
+        <span i18n="Design tip on how to move joints the mouse"
+          >You can move a joint by dragging it with he mouse. All attached members will follow along.</span
+        >
+        <span i18n="Design tip on how to move a joint with arrow keys"
+          >You can move a joint by selecting it and pressing the appropriate arrow key on your keyboard.</span
+        >
+        <span i18n="Design tip on different resolutions of the grid of joint positions available in the drawing board"
           >The drawing grid has three different resolutions. Use the high-resolution grid to make small adjustments to
           the position of joints in your structural model.</span
         >
-        <span
+        <span i18n="Design tip on the drawing board symmetry guides feature for making trusses symmetrical"
           >To ensure the shape of your structural model is symmetrical, switch on the <b>Symmetry Guides</b> in the
           <b>View</b> menu.</span
         >
-        <span
+        <span i18n="Design tip on member numbers in the drawing board view"
           >Turn on member numbers in the <b>drawing board</b> to match each member with its numbered row in the
           <b>member list</b>. To do this, select <b>View</b> in the main menu, then <b>Member numbers</b>.</span
         >
-        <span
+        <span i18n="Design tip on using Bridge Designer with lower screen resolutions"
           ><span class="bd-emph">ASCE Bridge Designer</span> is harder to use with low-resolution browser windows. Fix
           by using your browser's full screen mode and increasing screen resolution in your operating system's settings.
           Hiding <b>drawing board</b> items like the <b>member list</b> or <b>title block</b> using the main menu's
           <b>View</b> checkboxes is also useful.</span
         >
-        <span
+        <span i18n="Design tip on using the member analysis report for deep dives on member information"
           >The <b>member analysis</b> report has many details on members, materials, forces, and strength that an
           engineer would use to design a real bridge. Check it out in the <b>Report</b> menu.</span
         >
-        <span
+        <span i18n="Design tip on saving bridge designs to files"
           >Save your designs to files on your computer whenever you want. You can re-open these later or move them to a
           different computer to continue working.</span
         ></span
@@ -187,26 +192,28 @@
         [height]="25"
         [checked]="true"
       >
-        <span>Show tips at startup</span>
+        <span i18n="Check box text: whether to show design tips every time Bridge Designer starts up"
+          >Show tips at startup</span
+        >
       </jqxCheckBox>
       <span style="flex-grow: 1"></span>
       <jqxButton
         [width]="'80px'"
         [disabled]="tipIndex === 0"
         (onClick)="bumpTip(-1)"
-        >&lt;&lt; Back</jqxButton
+        >&lt;&lt; <span i18n="back button|Button text: go back">Back</span></jqxButton
       >
       <jqxButton
         [width]="'80px'"
         style="margin-left: 4px"
         (onClick)="bumpTip(1)"
-        >Next &gt;&gt;</jqxButton
+        ><span i18n="next button|Button text: go to next">Next</span> &gt;&gt;</jqxButton
       >
       <jqxButton
         style="margin-left: 16px"
         (onClick)="dialog.close()"
         [width]="'80px'"
-        >Close</jqxButton
+        ><span i18n="close button|Button text: close this dialog">Close</span></jqxButton
       >
     </div>
   </div>

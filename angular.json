@@ -8,6 +8,14 @@
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
+      "i18n": {
+        "sourceLocale": "en-US",
+        "locales": {
+          "zh-Hant-TW": {
+            "translation": "src/locale/messages.zh-Hant-TW.xlf"
+          }
+        }
+      },
       "architect": {
         "build": {
           "builder": "@angular/build:application",
@@ -15,10 +23,7 @@
             "outputPath": "dist/bridge-designer",
             "index": "src/index.html",
             "browser": "src/main.ts",
-            "polyfills": [
-              "zone.js",
-              "@angular/localize/init"
-            ],
+            "polyfills": ["zone.js", "@angular/localize/init"],
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -62,6 +67,9 @@
                   "with": "src/environments/environment.development.ts"
                 }
               ]
+            },
+            "zh-Hant-TW": {
+              "localize": ["zh-Hant-TW"]
             }
           },
           "defaultConfiguration": "production"
@@ -76,7 +84,7 @@
               "buildTarget": "bridge-designer:build:production"
             },
             "development": {
-              "buildTarget": "bridge-designer:build:development"
+              "buildTarget": "bridge-designer:build:development,zh-Hant-TW"
             }
           },
           "defaultConfiguration": "development"
@@ -87,11 +95,7 @@
         "test": {
           "builder": "@angular/build:karma",
           "options": {
-            "polyfills": [
-              "zone.js",
-              "zone.js/testing",
-              "@angular/localize/init"
-            ],
+            "polyfills": ["zone.js", "zone.js/testing", "@angular/localize/init"],
             "tsConfig": "tsconfig.spec.json",
             "inlineStyleLanguage": "scss",
             "assets": [

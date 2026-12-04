@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-US">
+  <file id="ngi18n" original="ng.template">
+    <unit id="3651899095926718308">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:16,19</note>
+        <note category="description">Title for dialog showing design tips</note>
+      </notes>
+      <segment>
+        <source> Design tip of the day </source>
+      </segment>
+    </unit>
+    <unit id="4685214282423833853">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:29,31</note>
+        <note category="description">Design tip on the purpose and characteristics of ASCE Bridge Designer</note>
+      </notes>
+      <segment>
+        <source>The <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer, Cloud Edition</pc> helps anyone with access to a web browser and mouse learn principles of engineering. No software installation is required, unlike previous versions.</source>
+      </segment>
+    </unit>
+    <unit id="872646928526440442">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:34,36</note>
+        <note category="description">Design tip on security and privacy characteristics of ASCE Bridge Designer</note>
+      </notes>
+      <segment>
+        <source>The <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer, Cloud Edition</pc> is secure and private simply because it collects no information at all about you other than adding one to a count of users in your country. </source>
+      </segment>
+    </unit>
+    <unit id="3644830210729040891">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:38,40</note>
+        <note category="description">Design tip on browsers compatible with ASCE Bridge Designer</note>
+      </notes>
+      <segment>
+        <source>We strive to make <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer, Cloud Edition</pc> work with as many browsers as possible. Chromium-base browsers like Chrome or Microsoft Edge work best. Firefox is okay, too. </source>
+      </segment>
+    </unit>
+    <unit id="7354429598331714226">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:42,44</note>
+        <note category="description">Design tip on providing feedback about the ASCE Bridge Designer</note>
+      </notes>
+      <segment>
+        <source>Did <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer</pc> do something wrong, odd, or annoying? We want to hear about it. Please email us at <pc id="1" equivStart="START_LINK" equivEnd="CLOSE_LINK" type="link" dispStart="&lt;a href=&quot;mailto:bridgedesignerteam@gmail.com&quot;&gt;" dispEnd="&lt;/a&gt;">bridgedesignerteam@gmail.com</pc>. Include enough info for us to recreate the problem you see.</source>
+      </segment>
+    </unit>
+    <unit id="848246960541804538">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:47,50</note>
+        <note category="description">Design tip on the 3d printing feature of the ASCE Bridge Designer</note>
+      </notes>
+      <segment>
+        <source>You can 3d print parts for a model of your bridge! Select <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">File</pc>, then <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Export OBJ to 3d print...</pc>. Get details with the <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Help...</pc> button. </source>
+      </segment>
+    </unit>
+    <unit id="8736102022939584912">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:51,53</note>
+        <note category="description">Design tip on how ASCE Bridge Designer remembers your work on the computer where it&apos;s used</note>
+      </notes>
+      <segment>
+        <source>Normally, <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer, Cloud Edition</pc> remembers your session&apos;s progress as long as you&apos;re using the same computer: design iterations, undo/redo items, and more. But see the next tip! </source>
+      </segment>
+    </unit>
+    <unit id="57006066847868795">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:55,58</note>
+        <note category="description">Design tip on how to prevent remembered work from being seen by another user of the same computer</note>
+      </notes>
+      <segment>
+        <source>If you&apos;re using <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer</pc> with a shared computer and login, you might want to select <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Edit</pc> in the main menu and turn off <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Remember my work</pc> before closing your design session. This prevents others from seeing your design after you depart.</source>
+      </segment>
+    </unit>
+    <unit id="5594539627983728225">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:60,63</note>
+        <note category="description">Design tip on the origin story of ASCE Bridge Designer</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">West Point, the U.S. Military Academy</pc> was the first school in the U.S. to offer a formal program in engineering. The <pc id="1" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer</pc> began as a faculty project to celebrate the Military Academy&apos;s bicentennial in 2002. Since then, over three million copies have been downloaded.</source>
+      </segment>
+    </unit>
+    <unit id="4440469759281289288">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:65,68</note>
+        <note category="description">Design tip on the ASCE Bridge Designer&apos;s help system</note>
+      </notes>
+      <segment>
+        <source>The <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer</pc>&apos;s help system is an excellent resource for exploring advanced features and learning about real-life engineering. Check it out by selecting <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Help</pc> in the main menu.</source>
+      </segment>
+    </unit>
+    <unit id="7039081454957426003">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:70,73</note>
+        <note category="description">Design tip on different ways to select a member while designing a bridge</note>
+      </notes>
+      <segment>
+        <source>You can select a member by clicking it on the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">drawing board</pc> or by clicking the corresponding entry in the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">member list</pc> on the right-hand side of your screen.</source>
+      </segment>
+    </unit>
+    <unit id="7416554615133133887">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:74,77</note>
+        <note category="description">Design tip on how to select multiple members while designing a bridge</note>
+      </notes>
+      <segment>
+        <source>Select multiple members on the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">drawing board</pc> by holding down the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Ctrl</pc> key while clicking each one or by dragging a box around them with the mouse. Dragging to the right selects those entirely inside the box. Dragging to the left selects those either inside or touching. Dragging a box over member list rows also works. The selected members can be deleted or changed all at once.</source>
+      </segment>
+    </unit>
+    <unit id="2639732387116893402">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:80,82</note>
+        <note category="description">Design tip on how to sort the member list</note>
+      </notes>
+      <segment>
+        <source>Sort the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">member list</pc> by member number, properties, slenderness, or load test results by clicking the button at the top of the appropriate column.</source>
+      </segment>
+    </unit>
+    <unit id="2325483622643780412">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:84,87</note>
+        <note category="description">Design tip on how to run load tests without the animation in order to speed up design</note>
+      </notes>
+      <segment>
+        <source>To speed up the design process, run the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">load test</pc> without displaying the animation. Click <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Test</pc> in the main menu, then uncheck <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Show animation</pc>.</source>
+      </segment>
+    </unit>
+    <unit id="4981299583887593424">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:88,91</note>
+        <note category="description">Design tip on how how to delete joints and members</note>
+      </notes>
+      <segment>
+        <source>Delete a joint or member by (1) selecting the object(s) you want to delete, then clicking the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">delete</pc> button on the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">toolbar</pc>, or (2) clicking the <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">erase tool</pc> on the <pc id="3" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">tools palette</pc>, then clicking each object you want to delete.</source>
+      </segment>
+    </unit>
+    <unit id="8704651809815942905">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:93,95</note>
+        <note category="description">Design tip on design iterations and how to go back to a previous one</note>
+      </notes>
+      <segment>
+        <source>Use the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Go back</pc> button to return to a previous design iteration. An iteration is recorded every time you test your design.</source>
+      </segment>
+    </unit>
+    <unit id="7081277713922828766">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:97,99</note>
+        <note category="description">Design tip on exaggeration of deflections in the load test animation</note>
+      </notes>
+      <segment>
+        <source>In the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">load test animation</pc>, bridge deflections are exaggerated by a factor of 20 to help you better see how a truss carries load. Real bridges don&apos;t bend this much!</source>
+      </segment>
+    </unit>
+    <unit id="6747023899298992353">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:101,104</note>
+        <note category="description">Design tip on Animation settings that affect the appearance of the load test animation</note>
+      </notes>
+      <segment>
+        <source>Display the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">load test animation</pc> without exaggerated deflections, member color changes, or various graphic elements using <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Animation settings</pc>. Just click the faded gear in the animation window and clear the respective check box.</source>
+      </segment>
+    </unit>
+    <unit id="5712253635929538423">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:106,109</note>
+        <note category="description">Design tip on the feature for seeing the bridge with different earthwork in the load test animation</note>
+      </notes>
+      <segment>
+        <source>Shaping the earth for roads and bridges is a big job. Check out how earth is cut and filled for different kinds of terrain by pressing the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Build new terrain</pc> button in <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Animation settings</pc>. </source>
+      </segment>
+    </unit>
+    <unit id="343067707502316134">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:110,112</note>
+        <note category="description">Design tip on the automatic orbit feature of the load test animation</note>
+      </notes>
+      <segment>
+        <source>In the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">load test animation</pc>, wait for a while before using any navigation control. The view will automatically orbit the bridge a few meters above ground level: a great way to get a feel for your design&apos;s real world appearance. Any navigation control ends the orbit.</source>
+      </segment>
+    </unit>
+    <unit id="5128398389679334514">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:115,119</note>
+        <note category="description">Design tip on attributes and best use of hollow tubes for members</note>
+      </notes>
+      <segment>
+        <source>For a given weight and type of material, hollow tubes are somewhat more expensive than solid bars, but tubes carry compressive member forces much more efficiently. Therefore, it is often better to use tubes for compression members.</source>
+      </segment>
+    </unit>
+    <unit id="1507406538647718360">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:120,124</note>
+        <note category="description">Design tip on attributes and best use of solid bars for members</note>
+      </notes>
+      <segment>
+        <source>For a given weight and type of material, hollow tubes and solid bars carry tensile member forces with equal efficiency. Since tubes are somewhat more expensive than bars, it is generally better to use solid bars for tension members.</source>
+      </segment>
+    </unit>
+    <unit id="9096954345260646374">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:125,127</note>
+        <note category="description">Design tip on the meaning of member colors in the load test animation</note>
+      </notes>
+      <segment>
+        <source>In the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">load test animation</pc>, tension members turn blue, and compression members turn red. The intensity of color is proportional to the intensity of loading. Bright colors mean the bridge is working hard!</source>
+      </segment>
+    </unit>
+    <unit id="4792007051164296481">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:129,131</note>
+        <note category="description">Design tip on the load test animation view from the truck as it passes over the bridge</note>
+      </notes>
+      <segment>
+        <source>In the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">load test animation</pc>, experience what it&apos;s like to ride in the truck while crossing a successful bridge by clicking the faded truck icon and dragging the mouse to look around.</source>
+      </segment>
+    </unit>
+    <unit id="8447023899730285099">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:133,136</note>
+        <note category="description">Design tip on undo and redo options while designing a bridge</note>
+      </notes>
+      <segment>
+        <source>If you make a mistake while creating or editing your structural model, click the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">undo</pc> button. You can undo your undo with the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">redo</pc> button.</source>
+      </segment>
+    </unit>
+    <unit id="6756860420111469297">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:137,140</note>
+        <note category="description">Design tip on how bridge costs are calculated and reported to the user.</note>
+      </notes>
+      <segment>
+        <source>The total cost of your bridge is the sum of four parts: (1) materials, (2) connections, (3) product, and (4) site costs. Click the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Report</pc> menu and select <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Cost calculations</pc> to see how the total is computed.</source>
+      </segment>
+    </unit>
+    <unit id="3387750413068843385">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:142,145</note>
+        <note category="description">Design tip on how new users can use a standard truss template to create a stable structure easily</note>
+      </notes>
+      <segment>
+        <source>If you are just learning how to use the <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer</pc>, load a <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Standard Truss Template</pc> to see joint and member positions that create a stable structural model.</source>
+      </segment>
+    </unit>
+    <unit id="7342363564049991041">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:146,149</note>
+        <note category="description">Design tip on the labels in the drawing board view and how to move them out of the way if needed</note>
+      </notes>
+      <segment>
+        <source>On the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">drawing board</pc>, there are labels for the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Floor beam</pc>, <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Concrete deck</pc>, and <pc id="3" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Asphalt road surface</pc>. Drag them with the mouse if they&apos;re in the way.</source>
+      </segment>
+    </unit>
+    <unit id="8473334878414020040">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:150,153</note>
+        <note category="description">Design tip on how to speed design work on using hot keys</note>
+      </notes>
+      <segment>
+        <source>Hot keys can speed your work! <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Ctrl-A</pc> selects all members. <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Delete</pc> selected joint or members. <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Ctrl-Z</pc> is undo. <pc id="3" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Ctrl-Y</pc> is redo. <pc id="4" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Alt-T</pc> tests your bridge; <pc id="5" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Alt-D</pc> goes back to the drawing board.</source>
+      </segment>
+    </unit>
+    <unit id="3334086711282570812">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:155,157</note>
+        <note category="description">Design tip on how to move joints the mouse</note>
+      </notes>
+      <segment>
+        <source>You can move a joint by dragging it with he mouse. All attached members will follow along.</source>
+      </segment>
+    </unit>
+    <unit id="8194258550916381439">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:158,160</note>
+        <note category="description">Design tip on how to move a joint with arrow keys</note>
+      </notes>
+      <segment>
+        <source>You can move a joint by selecting it and pressing the appropriate arrow key on your keyboard.</source>
+      </segment>
+    </unit>
+    <unit id="5217022969562460826">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:161,164</note>
+        <note category="description">Design tip on different resolutions of the grid of joint positions available in the drawing board</note>
+      </notes>
+      <segment>
+        <source>The drawing grid has three different resolutions. Use the high-resolution grid to make small adjustments to the position of joints in your structural model.</source>
+      </segment>
+    </unit>
+    <unit id="8444285970622998466">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:165,168</note>
+        <note category="description">Design tip on the drawing board symmetry guides feature for making trusses symmetrical</note>
+      </notes>
+      <segment>
+        <source>To ensure the shape of your structural model is symmetrical, switch on the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Symmetry Guides</pc> in the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">View</pc> menu.</source>
+      </segment>
+    </unit>
+    <unit id="1698264550848097132">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:169,172</note>
+        <note category="description">Design tip on member numbers in the drawing board view</note>
+      </notes>
+      <segment>
+        <source>Turn on member numbers in the <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">drawing board</pc> to match each member with its numbered row in the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">member list</pc>. To do this, select <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">View</pc> in the main menu, then <pc id="3" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Member numbers</pc>.</source>
+      </segment>
+    </unit>
+    <unit id="9169462926427326508">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:173,178</note>
+        <note category="description">Design tip on using Bridge Designer with lower screen resolutions</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;bd-emph&quot;&gt;" dispEnd="&lt;/span&gt;">ASCE Bridge Designer</pc> is harder to use with low-resolution browser windows. Fix by using your browser&apos;s full screen mode and increasing screen resolution in your operating system&apos;s settings. Hiding <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">drawing board</pc> items like the <pc id="2" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">member list</pc> or <pc id="3" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">title block</pc> using the main menu&apos;s <pc id="4" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">View</pc> checkboxes is also useful.</source>
+      </segment>
+    </unit>
+    <unit id="572089522603903052">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:179,182</note>
+        <note category="description">Design tip on using the member analysis report for deep dives on member information</note>
+      </notes>
+      <segment>
+        <source>The <pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">member analysis</pc> report has many details on members, materials, forces, and strength that an engineer would use to design a real bridge. Check it out in the <pc id="1" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Report</pc> menu.</source>
+      </segment>
+    </unit>
+    <unit id="7238480881776296115">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:183,188</note>
+        <note category="description">Design tip on saving bridge designs to files</note>
+      </notes>
+      <segment>
+        <source>Save your designs to files on your computer whenever you want. You can re-open these later or move them to a different computer to continue working.</source>
+      </segment>
+    </unit>
+    <unit id="5423782948268043489">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:196,200</note>
+        <note category="description">Check box text: whether to show design tips every time Bridge Designer starts up</note>
+      </notes>
+      <segment>
+        <source>Show tips at startup</source>
+      </segment>
+    </unit>
+    <unit id="4130654733538504582">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:204,207</note>
+        <note category="description">Button text: go back</note>
+        <note category="meaning">back button</note>
+      </notes>
+      <segment>
+        <source>Back</source>
+      </segment>
+    </unit>
+    <unit id="436988795862748154">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:210,212</note>
+        <note category="description">Button text: go to next</note>
+        <note category="meaning">next button</note>
+      </notes>
+      <segment>
+        <source>Next</source>
+      </segment>
+    </unit>
+    <unit id="8723918749923630903">
+      <notes>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:216,220</note>
+        <note category="description">Button text: close this dialog</note>
+        <note category="meaning">close button</note>
+      </notes>
+      <segment>
+        <source>Close</source>
+      </segment>
+    </unit>
+  </file>
+</xliff>
