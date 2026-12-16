@@ -1,6 +1,129 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-US">
   <file id="ngi18n" original="ng.template">
+    <unit id="4310564602386407096">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:27,30</note>
+        <note category="description">Image alternate text</note>
+      </notes>
+      <segment>
+        <source>ASCE Bridge Designer banner</source>
+      </segment>
+    </unit>
+    <unit id="3700800584607980058">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:31,32</note>
+        <note category="description">Label for about dialog section naming the authors</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_STRONG" equivEnd="CLOSE_TAG_STRONG" type="other" dispStart="&lt;strong&gt;" dispEnd="&lt;/strong&gt;">Authors:</pc></source>
+      </segment>
+    </unit>
+    <unit id="3328582502845739626">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:39,40</note>
+        <note category="description">Label for about dialog section naming the contributors</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_STRONG" equivEnd="CLOSE_TAG_STRONG" type="other" dispStart="&lt;strong&gt;" dispEnd="&lt;/strong&gt;">Contributors:</pc></source>
+      </segment>
+    </unit>
+    <unit id="8979075331271259724">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:48,49</note>
+        <note category="description">Label for about dialog section stating restrictions</note>
+      </notes>
+      <segment>
+        <source>IMPORTANT restrictions:</source>
+      </segment>
+    </unit>
+    <unit id="3555558825135758219">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:50,53</note>
+        <note category="description">About dialog paragraph explaining intended uses</note>
+      </notes>
+      <segment>
+        <source> The ASCE Bridge Designer is intended solely for educational use. Use of this software for commercial or construction purposes is prohibited. </source>
+      </segment>
+    </unit>
+    <unit id="644168211710507453">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:54,57</note>
+        <note category="description">About dialog paragraph stating warranty disclaimer</note>
+      </notes>
+      <segment>
+        <source> Distribution of this software does not constitute any endorsement, warranty, or guarantee of any kind by the authors, ASCE, or any other party. </source>
+      </segment>
+    </unit>
+    <unit id="4953822151704787701">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:58,65</note>
+        <note category="description">About dialog paragraph stating program license</note>
+      </notes>
+      <segment>
+        <source> The ASCE Bridge Designer is distributed under the <pc id="0" equivStart="START_LINK" equivEnd="CLOSE_LINK" type="link" dispStart="&lt;a
+            href=&quot;https://www.gnu.org/licenses/gpl-3.0.en.html&quot;
+            target=&quot;_blank&quot;
+            &gt;" dispEnd="&lt;/a
+          &gt;">GNU Public License</pc>. </source>
+      </segment>
+    </unit>
+    <unit id="553595925226122209">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:73,74</note>
+        <note category="description">Image title</note>
+      </notes>
+      <segment>
+        <source>Lehigh Gap, Pennsylvania, US</source>
+      </segment>
+    </unit>
+    <unit id="3902829559858432551">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:75,78</note>
+        <note category="description">Image alternate text</note>
+      </notes>
+      <segment>
+        <source>Bridge at Lehigh Gap, Pennsylvania, US</source>
+      </segment>
+    </unit>
+    <unit id="6583807386999348084">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:82,84</note>
+        <note category="description">Labeled version number</note>
+      </notes>
+      <segment>
+        <source> Version <ph id="0" equiv="INTERPOLATION" disp="{{ version }}"/> </source>
+      </segment>
+    </unit>
+    <unit id="7499556733760829395">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:91,95</note>
+        <note category="description">Button text: show help about Bridge Designer purposes</note>
+      </notes>
+      <segment>
+        <source>Purposes...</source>
+      </segment>
+    </unit>
+    <unit id="5178130293221056698">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:102,106</note>
+        <note category="description">Button text: show help about how Bridge Designer works</note>
+      </notes>
+      <segment>
+        <source>How it works...</source>
+      </segment>
+    </unit>
+    <unit id="8723918749923630903">
+      <notes>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:111,114</note>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:216,220</note>
+        <note category="description">Button text: close this dialog</note>
+        <note category="meaning">close button</note>
+      </notes>
+      <segment>
+        <source>Close</source>
+      </segment>
+    </unit>
     <unit id="3651899095926718308">
       <notes>
         <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:16,19</note>
@@ -343,34 +466,24 @@
         <source>Show tips at startup</source>
       </segment>
     </unit>
-    <unit id="4130654733538504582">
+    <unit id="8947246742917363765">
       <notes>
-        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:204,207</note>
+        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:204,206</note>
         <note category="description">Button text: go back</note>
         <note category="meaning">back button</note>
       </notes>
       <segment>
-        <source>Back</source>
+        <source>&lt;&lt; Back</source>
       </segment>
     </unit>
-    <unit id="436988795862748154">
+    <unit id="2617823155594933035">
       <notes>
         <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:210,212</note>
         <note category="description">Button text: go to next</note>
         <note category="meaning">next button</note>
       </notes>
       <segment>
-        <source>Next</source>
-      </segment>
-    </unit>
-    <unit id="8723918749923630903">
-      <notes>
-        <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:216,220</note>
-        <note category="description">Button text: close this dialog</note>
-        <note category="meaning">close button</note>
-      </notes>
-      <segment>
-        <source>Close</source>
+        <source>Next &gt;&gt;</source>
       </segment>
     </unit>
   </file>

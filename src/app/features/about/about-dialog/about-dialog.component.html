@@ -23,19 +23,21 @@
         <img
           class="banner"
           src="img/banner.png"
-          title="ASCE Bridge Designer banner"
+          i18n-alt="Image alternate text"
           alt="ASCE Bridge Designer banner"
         />
       </div>
       <div class="info-box">
-        <strong>Authors:</strong>
+        <ng-container i18n="Label for about dialog section naming the authors"><strong>Authors:</strong></ng-container>
         <ul class="listing">
           <li>Steve Ressler, PE, PhD</li>
           <li>Gene Ressler, PhD</li>
         </ul>
       </div>
       <div class="info-box">
-        <strong>Contributors:</strong>
+        <ng-container i18n="Label for about dialog section naming the contributors"
+          ><strong>Contributors:</strong></ng-container
+        >
         <ul class="listing">
           <li>Jason Brett</li>
           <li>Bill Carey</li>
@@ -43,16 +45,16 @@
         </ul>
       </div>
       <div class="info-box">
-        <strong>IMPORTANT restrictions:</strong>
-        <p>
+        <strong i18n="Label for about dialog section stating restrictions">IMPORTANT restrictions:</strong>
+        <p i18n="About dialog paragraph explaining intended uses">
           The ASCE Bridge Designer is intended solely for educational use. Use of this software for commercial or
           construction purposes is prohibited.
         </p>
-        <p>
+        <p i18n="About dialog paragraph stating warranty disclaimer">
           Distribution of this software does not constitute any endorsement, warranty, or guarantee of any kind by the
           authors, ASCE, or any other party.
         </p>
-        <p>
+        <p i18n="About dialog paragraph stating program license">
           The ASCE Bridge Designer is distributed under the
           <a
             href="https://www.gnu.org/licenses/gpl-3.0.en.html"
@@ -67,18 +69,27 @@
         <img
           class="motif"
           src="img/motif01.png"
+          i18n-title="Image title"
           title="Lehigh Gap, Pennsylvania, US"
-          alt="Lehigh Gap, Pennsylvania, US"
+          i18n-alt="Image alternate text"
+          alt="Bridge at Lehigh Gap, Pennsylvania, US"
         />
       </div>
-      <div class="version">Version {{ version }}</div>
+      <div
+        i18n="Labeled version number"
+        class="version"
+      >
+        Version {{ version }}
+      </div>
       <div class="button-holder">
         <jqxButton
           #purposesButton
           style="margin-right: 4px"
           (onClick)="handlePurposeButtonClick()"
           [width]="'244px'"
-          >Purposes...</jqxButton
+          ><ng-container i18n="Button text: show help about Bridge Designer purposes"
+            >Purposes...</ng-container
+          ></jqxButton
         >
       </div>
       <div class="button-holder">
@@ -87,7 +98,9 @@
           style="margin-top: 8px; margin-right: 4px"
           (onClick)="handleHowItWorksButtonClick()"
           [width]="'244px'"
-          >How it works...</jqxButton
+          ><ng-container i18n="Button text: show help about how Bridge Designer works"
+            >How it works...</ng-container
+          ></jqxButton
         >
       </div>
       <div class="button-holder">
@@ -95,7 +108,7 @@
           style="margin-bottom: 4px; margin-top: 8px; margin-right: 4px"
           (onClick)="dialog.close()"
           [width]="'244px'"
-          >Close</jqxButton
+          ><ng-container i18n="close button|Button text: close this dialog">Close</ng-container></jqxButton
         >
       </div>
     </div>

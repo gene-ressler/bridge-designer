@@ -192,8 +192,8 @@
         [height]="25"
         [checked]="true"
       >
-        <span i18n="Check box text: whether to show design tips every time Bridge Designer starts up"
-          >Show tips at startup</span
+        <ng-container i18n="Check box text: whether to show design tips every time Bridge Designer starts up"
+          >Show tips at startup</ng-container
         >
       </jqxCheckBox>
       <span style="flex-grow: 1"></span>
@@ -201,19 +201,19 @@
         [width]="'80px'"
         [disabled]="tipIndex === 0"
         (onClick)="bumpTip(-1)"
-        >&lt;&lt; <span i18n="back button|Button text: go back">Back</span></jqxButton
+        ><ng-container i18n="back button|Button text: go back">&lt;&lt; Back</ng-container></jqxButton
       >
       <jqxButton
         [width]="'80px'"
         style="margin-left: 4px"
         (onClick)="bumpTip(1)"
-        ><span i18n="next button|Button text: go to next">Next</span> &gt;&gt;</jqxButton
+        ><ng-container i18n="next button|Button text: go to next">Next &gt;&gt;</ng-container></jqxButton
       >
       <jqxButton
         style="margin-left: 16px"
         (onClick)="dialog.close()"
         [width]="'80px'"
-        ><span i18n="close button|Button text: close this dialog">Close</span></jqxButton
+        ><ng-container i18n="close button|Button text: close this dialog">Close</ng-container></jqxButton
       >
     </div>
   </div>

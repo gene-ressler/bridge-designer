@@ -20,6 +20,7 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
+            "localize": true,
             "outputPath": "dist/bridge-designer",
             "index": "src/index.html",
             "browser": "src/main.ts",
@@ -90,7 +91,14 @@
           "defaultConfiguration": "development"
         },
         "extract-i18n": {
-          "builder": "@angular/build:extract-i18n"
+          "builder": "@angular/build:extract-i18n",
+          "options": {
+            "buildTarget": "bridge-designer:build",
+            "format": "xliff2",
+            "outputPath": "src/locale",
+            "outFile": "messages.xlf",
+            "i18nDuplicateTranslation": "error"
+          }
         },
         "test": {
           "builder": "@angular/build:karma",
