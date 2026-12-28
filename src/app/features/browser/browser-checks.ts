@@ -81,17 +81,17 @@ export function areBrowserFeaturesMissing(): boolean {
     return false;
   }
   const mandatory: MandatoryDescriptions<Mandatory> = {
-    addEventListener: 'HTML addEventListener',
-    async: 'HTML async',
-    canvas: 'HTML canvas',
-    classList: 'HTML classList',
-    localStorage: 'local storage',
-    mouse: 'detectable mouse',
-    querySelectorAll: 'HTML querySelectorAll',
-    supportedScreenSize: `screen size ${MIN_HORIZONTAL_PIXELS}x${MIN_VERTICAL_PIXELS} or higher (found ${BROWSER_FEATURES.screenSize})`,
-    supportedBrowser: `a supported browser (found ${BROWSER_FEATURES.browser}, which is not)`,
-    viewportUnits: 'CSS viewport units',
-    webgl2: 'WebGL2 for fly-thru test animation',
+    addEventListener: $localize`:Name of missing browser feature:HTML addEventListener`,
+    async: $localize`:Name of missing browser feature:HTML async`,
+    canvas: $localize`:Name of missing browser feature:HTML canvas`,
+    classList: $localize`:Name of missing browser feature:HTML classList`,
+    localStorage: $localize`:Name of missing browser feature:local storage`,
+    mouse: $localize`:Name of missing browser feature:detectable mouse`,
+    querySelectorAll: $localize`:Name of missing browser feature:HTML querySelectorAll`,
+    supportedScreenSize: $localize`:Name of missing browser feature:screen size ${MIN_HORIZONTAL_PIXELS}:minimum horizontal pixels:x${MIN_VERTICAL_PIXELS}:minimum vertical pixels: or higher (found ${BROWSER_FEATURES.screenSize}:actual screen size:)`,
+    supportedBrowser: $localize`:Name of missing browser feature:a supported browser (found ${BROWSER_FEATURES.browser}:browser brand name:, which is not)`,
+    viewportUnits: $localize`:Name of missing browser feature:CSS viewport units`,
+    webgl2: $localize`:Name of missing browser feature:WebGL2 for fly-thru test animation`,
   };
   const missing = Object.entries(mandatory)
     .filter(([feature, _]) => !BROWSER_FEATURES[feature as keyof BrowserFeatures])
@@ -100,16 +100,21 @@ export function areBrowserFeaturesMissing(): boolean {
   if (missing.length === 0) {
     return false;
   }
-  const wantsHelp = confirm(`Oops. Looks like your browser is missing some bits 
+  const wantsHelp = confirm(
+    $localize`:Confirmation dialog heading for list of missing browser features (whitespace matters):Oops. Looks like your browser is missing some bits 
 needed by the ASCE Bridge Designer:
-${missing.map(item => ` - ${item}`).join('\n')}
-This means likely problems or failure if you continue.
+` +
+      missing.map(item => ` - ${item}`).join('\n') +
+      $localize`:Confirmation dialog comment to user (whitespace matters):
+This means likely problems or failure if you continue.` +
+      $localize`:Confirmation dialog user instruction (whitespace matters):
 
 Click OK for information about ASCE Bridge Designer's 
 browser requirements or Cancel to continue 
 running ASCE Bridge Designer anyway.
  
-NOTE: If you Cancel, this warning won't reappear unless something changes.`);
+NOTE: If you Cancel, this warning won't reappear unless something changes.`,
+  );
   if (!wantsHelp) {
     // User cancelled. Don't show dialog again until something changes.
     window.localStorage.setItem(LOCAL_STORAGE_KEY, currentFeaturesJson);
@@ -121,7 +126,7 @@ NOTE: If you Cancel, this warning won't reappear unless something changes.`);
  * Probes the browser to see what it can do and returns a summary record.
  * Thanks to features.js for many of the ideas herein.
  */
-function getFeatures(document: HTMLDocument): BrowserFeatures {
+function getFeatures(document: Document): BrowserFeatures {
   const documentElement = document.documentElement;
   function create(elementName: string): HTMLElement {
     return document.createElement(elementName);

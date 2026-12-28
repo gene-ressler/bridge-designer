@@ -10,17 +10,38 @@
   [height]="380"
 >
   <div class="container">
-    <div class="welcome">Welcome and good luck with...</div>
+    <div
+      i18n="Dialog text wishing the user good luck with a local bridge design contest, whose name follows"
+      class="welcome"
+    >
+      Welcome and good luck with...
+    </div>
     <div class="contest-name">
       <div>
         @if (contestParametersService.parameters.contestName) {
           {{ contestParametersService.parameters.contestName }}
         } @else {
-          Your local
+          <ng-container
+            i18n="
+              Dialog text: description prepended to 'Bridge Design Contest', used when the user hasn't specified a
+              contest name. In English, the result is 'Your local Bridge Design Contest'.
+            "
+            >Your local</ng-container
+          >
         }
       </div>
     </div>
-    <div class="subtitle">Bridge Design Contest</div>
-    <div class="explain">This is a special ASCE Bridge Designer version just for contest use.</div>
+    <div
+      class="subtitle"
+      i18n="Dialog text"
+    >
+      Bridge Design Contest
+    </div>
+    <div
+      class="explain"
+      i18n="Dialog text: a note that design contest parameters have been specified"
+    >
+      This is a special ASCE Bridge Designer version just for contest use.
+    </div>
   </div>
 </confirmation-dialog>

@@ -2,26 +2,13 @@
    SPDX-License-Identifier: GPL-3.0-or-later */
 
 import { BitVector } from '../core/bitvector';
+import { CountPipe } from '../core/count-pipe';
+import { FixedPointPipe } from '../core/fixed-point-pipe';
+import { USDCurrencyPipe } from '../core/usd-currency-pipe';
 
-export const DOLLARS_FORMATTER = new Intl.NumberFormat('en-US', {
-  style: 'currency',
-  currency: 'USD',
-  minimumFractionDigits: 2,
-  maximumFractionDigits: 2,
-  useGrouping: true,
-});
-
-export const COUNT_FORMATTER = new Intl.NumberFormat('en-US', {
-  style: 'decimal',
-  maximumFractionDigits: 0,
-  useGrouping: true,
-});
-
-export const FIXED_FORMATTER = new Intl.NumberFormat('en-US', {
-  style: 'decimal',
-  maximumFractionDigits: 2,
-  useGrouping: true,
-});
+export const COUNT_PIPE = new CountPipe();
+export const DOLLARS_PIPE = new USDCurrencyPipe();
+export const FIXED_PIPE = new FixedPointPipe();
 
 const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'June', 'July', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 

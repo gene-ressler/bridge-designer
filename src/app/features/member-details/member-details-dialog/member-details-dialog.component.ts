@@ -20,7 +20,7 @@ import { StockDropdownComponent } from '../stock-dropdown/stock-dropdown.compone
 import { WidgetHelper } from '../../../shared/classes/widget-helper';
 import { Member } from '../../../shared/classes/member.model';
 import { BridgeCostService } from '../../../shared/services/bridge-cost.service';
-import { COUNT_FORMATTER, DOLLARS_FORMATTER, FIXED_FORMATTER } from '../../../shared/classes/utility';
+import { COUNT_PIPE, DOLLARS_PIPE, FIXED_PIPE } from '../../../shared/classes/utility';
 import { BridgeService } from '../../../shared/services/bridge.service';
 import { jqxCheckBoxModule } from 'jqwidgets-ng/jqxcheckbox';
 import { ElementSelectorService, SelectionStash } from '../../drafting/shared/element-selector.service';
@@ -140,15 +140,15 @@ export class MemberDetailsDialogComponent implements AfterViewInit {
     this.selectedMembers = members;
     this.memberNumberList = getMemberNumberList(members);
     const member = members[0]; // At least one element is guaranteed.
-    this.materialCostPerMeter = DOLLARS_FORMATTER.format(BridgeCostService.getMemberCostPerM(member));
+    this.materialCostPerMeter = DOLLARS_PIPE.transform(BridgeCostService.getMemberCostPerM(member));
     this.materialCrossSection = member.shape.section.name;
     this.materialCrossSectionArea = member.shape.area.toExponential(2);
     this.materialCrossSectionMoment = member.shape.moment.toExponential(2);
     this.materialCrossSectionSize = member.shape.name;
-    this.materialDensity = COUNT_FORMATTER.format(member.material.density); // Zero decimal places.
+    this.materialDensity = COUNT_PIPE.transform(member.material.density); // Zero decimal places.
     this.material = member.material.name;
     this.materialModulus = member.material.e.toPrecision(3);
-    this.materialYieldStress = COUNT_FORMATTER.format(member.material.fy);
+    this.materialYieldStress = COUNT_PIPE.transform(member.material.fy);
     this.memberSlider.value(0);
     if (members.length <= 1) {
       this.memberSlider.disable();
@@ -166,8 +166,8 @@ export class MemberDetailsDialogComponent implements AfterViewInit {
 
   private setMemberInfoAndDetectChanges(member: Member) {
     this.selectedMember = member;
-    this.memberCost = DOLLARS_FORMATTER.format(BridgeCostService.getMemberTotalCost(member));
-    this.memberLength = FIXED_FORMATTER.format(member.lengthM);
+    this.memberCost = DOLLARS_PIPE.transform(BridgeCostService.getMemberTotalCost(member));
+    this.memberLength = FIXED_PIPE.transform(member.lengthM);
     this.passFailCompression = member.compressionForceStrengthRatio > 1 ? 'fail' : 'pass';
     this.passFailTension = member.tensionForceStrengthRatio > 1 ? 'fail' : 'pass';
     // Highlight the member in the drafting panel and also select its material.

@@ -30,7 +30,7 @@
     </unit>
     <unit id="8979075331271259724">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:48,49</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:49,50</note>
         <note category="description">Label for about dialog section stating restrictions</note>
       </notes>
       <segment>
@@ -39,7 +39,7 @@
     </unit>
     <unit id="3555558825135758219">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:50,53</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:51,54</note>
         <note category="description">About dialog paragraph explaining intended uses</note>
       </notes>
       <segment>
@@ -48,7 +48,7 @@
     </unit>
     <unit id="644168211710507453">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:54,57</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:55,58</note>
         <note category="description">About dialog paragraph stating warranty disclaimer</note>
       </notes>
       <segment>
@@ -57,7 +57,7 @@
     </unit>
     <unit id="4953822151704787701">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:58,65</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:59,66</note>
         <note category="description">About dialog paragraph stating program license</note>
       </notes>
       <segment>
@@ -70,7 +70,7 @@
     </unit>
     <unit id="553595925226122209">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:73,74</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:74,75</note>
         <note category="description">Image title</note>
       </notes>
       <segment>
@@ -79,7 +79,7 @@
     </unit>
     <unit id="3902829559858432551">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:75,78</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:76,79</note>
         <note category="description">Image alternate text</note>
       </notes>
       <segment>
@@ -88,7 +88,7 @@
     </unit>
     <unit id="6583807386999348084">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:82,84</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:83,85</note>
         <note category="description">Labeled version number</note>
       </notes>
       <segment>
@@ -97,7 +97,7 @@
     </unit>
     <unit id="7499556733760829395">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:91,95</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:92,96</note>
         <note category="description">Button text: show help about Bridge Designer purposes</note>
       </notes>
       <segment>
@@ -106,7 +106,7 @@
     </unit>
     <unit id="5178130293221056698">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:102,106</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:103,107</note>
         <note category="description">Button text: show help about how Bridge Designer works</note>
       </notes>
       <segment>
@@ -115,13 +115,419 @@
     </unit>
     <unit id="8723918749923630903">
       <notes>
-        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:111,114</note>
+        <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:112,115</note>
         <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:216,220</note>
         <note category="description">Button text: close this dialog</note>
         <note category="meaning">close button</note>
       </notes>
       <segment>
         <source>Close</source>
+      </segment>
+    </unit>
+    <unit id="2278094553335479994">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:84</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>HTML addEventListener</source>
+      </segment>
+    </unit>
+    <unit id="8328995457182387774">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:85</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>HTML async</source>
+      </segment>
+    </unit>
+    <unit id="3915213375786162818">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:86</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>HTML canvas</source>
+      </segment>
+    </unit>
+    <unit id="7479036240225157027">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:87</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>HTML classList</source>
+      </segment>
+    </unit>
+    <unit id="4288822604303784240">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:88</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>local storage</source>
+      </segment>
+    </unit>
+    <unit id="2951819406807241012">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:89</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>detectable mouse</source>
+      </segment>
+    </unit>
+    <unit id="5514959257834414266">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:90</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>HTML querySelectorAll</source>
+      </segment>
+    </unit>
+    <unit id="1853324312338398308">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:91</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>screen size <ph id="0" equiv="minimum horizontal pixels" disp="MIN_HORIZONTAL_PIXELS"/>x<ph id="1" equiv="minimum vertical pixels" disp="MIN_VERTICAL_PIXELS"/> or higher (found <ph id="2" equiv="actual screen size" disp="BROWSER_FEATURES.screenSize"/>)</source>
+      </segment>
+    </unit>
+    <unit id="5948230726797958980">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:92</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>a supported browser (found <ph id="0" equiv="browser brand name" disp="BROWSER_FEATURES.browser"/>, which is not)</source>
+      </segment>
+    </unit>
+    <unit id="2195183739978751030">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:93</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>CSS viewport units</source>
+      </segment>
+    </unit>
+    <unit id="3935119020110246793">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:94</note>
+        <note category="description">Name of missing browser feature</note>
+      </notes>
+      <segment>
+        <source>WebGL2 for fly-thru test animation</source>
+      </segment>
+    </unit>
+    <unit id="2946148153338388556">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:104,106</note>
+        <note category="description">Confirmation dialog heading for list of missing browser features (whitespace matters)</note>
+      </notes>
+      <segment>
+        <source>Oops. Looks like your browser is missing some bits 
+needed by the ASCE Bridge Designer:
+</source>
+      </segment>
+    </unit>
+    <unit id="5696640286241169938">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:108,109</note>
+        <note category="description">Confirmation dialog comment to user (whitespace matters)</note>
+      </notes>
+      <segment>
+        <source>
+This means likely problems or failure if you continue.</source>
+      </segment>
+    </unit>
+    <unit id="3374305346437151833">
+      <notes>
+        <note category="location">src/app/features/browser/browser-checks.ts:110,116</note>
+        <note category="description">Confirmation dialog user instruction (whitespace matters)</note>
+      </notes>
+      <segment>
+        <source>
+
+Click OK for information about ASCE Bridge Designer&apos;s 
+browser requirements or Cancel to continue 
+running ASCE Bridge Designer anyway.
+ 
+NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.</source>
+      </segment>
+    </unit>
+    <unit id="7320195405461580440">
+      <notes>
+        <note category="location">src/app/features/browser/missing-feature-disabler-dialog/missing-feature-disabler-dialog.component.html:12,15</note>
+        <note category="description">Dialog heading for list of disabled features</note>
+      </notes>
+      <segment>
+        <source> BridgeDesigner has disabled features your browser can&apos;t support: </source>
+      </segment>
+    </unit>
+    <unit id="3335622017881978887">
+      <notes>
+        <note category="location">src/app/features/browser/missing-feature-disabler-dialog/missing-feature-disabler-dialog.component.html:19,20</note>
+        <note category="description">Dialog instruction to user</note>
+      </notes>
+      <segment>
+        <source>Click Help... for more information.</source>
+      </segment>
+    </unit>
+    <unit id="3756231114873182723">
+      <notes>
+        <note category="location">src/app/features/browser/missing-feature-disabler-dialog/missing-feature-disabler-dialog.component.html:20,22</note>
+        <note category="description">Dialog advisory to user</note>
+      </notes>
+      <segment>
+        <source>This message won&apos;t be repeated.</source>
+      </segment>
+    </unit>
+    <unit id="3933769505266511129">
+      <notes>
+        <note category="location">src/app/features/browser/missing-feature-disabler-dialog/missing-feature-disabler-dialog.component.ts:24</note>
+        <note category="description">Title of dialog listing features disabled due to missing browser capabilities</note>
+      </notes>
+      <segment>
+        <source>Features disabled</source>
+      </segment>
+    </unit>
+    <unit id="7108790344082942325">
+      <notes>
+        <note category="location">src/app/features/browser/missing-feature-disabler-dialog/missing-feature-disabler-dialog.component.ts:60</note>
+        <note category="description">Dialog list item giving a disabled feature</note>
+      </notes>
+      <segment>
+        <source>Export for 3d printing requires WebAssembly.</source>
+      </segment>
+    </unit>
+    <unit id="3451742185862217987">
+      <notes>
+        <note category="location">src/app/features/browser/missing-feature-disabler-dialog/missing-feature-disabler-dialog.component.ts:66</note>
+        <note category="description">Dialog list item giving a disabled feature</note>
+      </notes>
+      <segment>
+        <source>Fly-thru load test animation requires WebGL2.</source>
+      </segment>
+    </unit>
+    <unit id="2659897945976226343">
+      <notes>
+        <note category="location">src/app/features/contest/contest-welcome-dialog/contest-welcome-dialog.component.html:17,21</note>
+        <note category="description">Dialog text wishing the user good luck with a local bridge design contest, whose name follows</note>
+      </notes>
+      <segment>
+        <source> Welcome and good luck with... </source>
+      </segment>
+    </unit>
+    <unit id="6855735834806792436">
+      <notes>
+        <note category="location">src/app/features/contest/contest-welcome-dialog/contest-welcome-dialog.component.html:29,42</note>
+        <note category="description">Dialog text: description prepended to &apos;Bridge Design Contest&apos;, used when the user hasn&apos;t specified a
+              contest name. In English, the result is &apos;Your local Bridge Design Contest&apos;.</note>
+      </notes>
+      <segment>
+        <source>Your local</source>
+      </segment>
+    </unit>
+    <unit id="1569339666226657704">
+      <notes>
+        <note category="location">src/app/features/contest/contest-welcome-dialog/contest-welcome-dialog.component.html:38,40</note>
+        <note category="description">Dialog text</note>
+      </notes>
+      <segment>
+        <source> Bridge Design Contest </source>
+      </segment>
+    </unit>
+    <unit id="747071110262861901">
+      <notes>
+        <note category="location">src/app/features/contest/contest-welcome-dialog/contest-welcome-dialog.component.html:44,48</note>
+        <note category="description">Dialog text: a note that design contest parameters have been specified</note>
+      </notes>
+      <segment>
+        <source> This is a special ASCE Bridge Designer version just for contest use. </source>
+      </segment>
+    </unit>
+    <unit id="8600913101148174080">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/add-joint.command.ts:22</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Add joint at (<ph id="0" equiv="joint x-coordinate" disp="joint.x"/>, <ph id="1" equiv="joint y-coordinate" disp="joint.y"/>)</source>
+      </segment>
+    </unit>
+    <unit id="718742434092230008">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/add-member.command.ts:35</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Add member</source>
+      </segment>
+    </unit>
+    <unit id="8506807732825204225">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/add-member.command.ts:49</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Add <ph id="0" equiv="number added" disp="transecting.length + 1"/> members</source>
+      </segment>
+    </unit>
+    <unit id="6556326225621886639">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:15</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Update member material</source>
+      </segment>
+    </unit>
+    <unit id="6647970824549624289">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:16</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Update material of member {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="3351070871285277092">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:17</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Update material of members {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="144395293304457104">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:18</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Update material of members {{prefix}}, … {{suffix}}</source>
+      </segment>
+    </unit>
+    <unit id="6445696277901689118">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:22</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Up-size member</source>
+      </segment>
+    </unit>
+    <unit id="8687977526838776818">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:23</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Up-size member {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="4525778822331328673">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:24</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Up-size members {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="3426403725081527868">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:25</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Up-size members {{prefix}}, … {{suffix}}</source>
+      </segment>
+    </unit>
+    <unit id="4683862298457162064">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:29</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Down-size member</source>
+      </segment>
+    </unit>
+    <unit id="6712482394104632136">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:30</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Down-size member {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="3919605801799237810">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:31</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Down-size members {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="6156143419090599805">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/change-members.command.ts:32</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Down-size members {{prefix}}, … {{suffix}}</source>
+      </segment>
+    </unit>
+    <unit id="4522126822651023664">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/delete-members.command.ts:16</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Delete member</source>
+      </segment>
+    </unit>
+    <unit id="5412782242755966753">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/delete-members.command.ts:17</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Delete member {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="4351332727591071659">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/delete-members.command.ts:18</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Delete members {{list}}</source>
+      </segment>
+    </unit>
+    <unit id="1076122823423596650">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/delete-members.command.ts:19</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Delete members {{prefix}}, … {{suffix}}</source>
+      </segment>
+    </unit>
+    <unit id="3095727054625214452">
+      <notes>
+        <note category="location">src/app/features/fly-thru/rendering/animation.service.ts:100</note>
+        <note category="description">Fly-through animation debugging text</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="rendered frames per second" disp="this.frameCount"/> fps, <ph id="1" equiv="percent of frame time used for CPU-side rendering" disp="renderPercent"/>% render</source>
       </segment>
     </unit>
     <unit id="3651899095926718308">

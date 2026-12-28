@@ -8,9 +8,16 @@ import { Member } from '../../../shared/classes/member.model';
 import { BridgeService } from '../../../shared/services/bridge.service';
 import { SelectedElements } from '../../drafting/shared/selected-elements-service';
 import { ContextElementRef, RehydrationContext, DehydrationContext } from './dehydration-context';
-import { EditCommandDescription } from './edit-command-description';
+import { formatMemberMessage, MemberFormatTemplates } from './edit-command-description';
 import { DehydratedEditCommand } from './dehydration-context';
 import { EditCommandTag } from './dehydration-context';
+
+const FORMAT_TEMPLATES: MemberFormatTemplates = {
+  0: $localize`:Undo/redo list item:Delete member`,
+  1: $localize`:Undo/redo list item:Delete member {{list}}`,
+  many: $localize`:Undo/redo list item:Delete members {{list}}`,
+  truncated: $localize`:Undo/redo list item:Delete members {{prefix}}, … {{suffix}}`,
+};
 
 export class DeleteMembersCommand extends EditCommand {
   private constructor(
@@ -19,7 +26,7 @@ export class DeleteMembersCommand extends EditCommand {
     private readonly bridge: BridgeModel,
     private readonly selectedElements: SelectedElements,
   ) {
-    super(EditCommandDescription.formatMemberMessage(members, 'Delete member'));
+    super(formatMemberMessage(members, FORMAT_TEMPLATES));
   }
 
   public static forMember(

@@ -25,31 +25,36 @@ export class AddMemberCommand extends EditCommand {
     super('');
   }
 
-  /** Create an add member command, which may include several new members if there are transsecting joints. */
+  /** Create an add member command, which may include several new members if there are transecting joints. */
   public static create(member: Member, bridge: BridgeModel, selectedElements: SelectedElements): AddMemberCommand {
     const command = new AddMemberCommand(bridge, selectedElements);
     const transecting = bridge.joints
       .filter(joint => Geometry.isPointOnSegment(joint, member.a, member.b))
       .sort((x, y) => Geometry.distanceSquared2DPoints(x, member.a) - Geometry.distanceSquared2DPoints(y, member.a));
     // Handle the most common case without copying.
+    const addOne = $localize`:Undo/redo list item:Add member`;
     if (transecting.length === 0) {
-      command.description = `Add member, joint ${member.a.number} to ${member.b.number}`;
+      command.description = addOne;
       command.members.push(member);
       return command;
     }
-    command.description = `Add ${transecting.length + 1} members, joint ${member.a.number} to ${member.b.number}`;
     let a: Joint = member.a;
+    let added = 0;
     transecting.forEach(b => {
-      addMember(a, b);
+      added += addMember(a, b);
       a = b;
     });
-    addMember(a, member.b);
+    added += addMember(a, member.b);
+    command.description =
+      added <= 1 ? addOne : $localize`:Undo/redo list item:Add ${transecting.length + 1}:number added: members`;
     return command;
 
-    function addMember(a: Joint, b: Joint) {
-      if (!bridge.members.some(member => member.hasJoints(a, b))) {
-        command.members.push(new Member(-1, a, b, member.material, member.shape));
+    function addMember(a: Joint, b: Joint): number {
+      if (bridge.members.some(member => member.hasJoints(a, b))) {
+        return 0;
       }
+      command.members.push(new Member(-1, a, b, member.material, member.shape));
+      return 1;
     }
   }
 

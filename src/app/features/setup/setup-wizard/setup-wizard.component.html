@@ -458,9 +458,9 @@
             <div class="cost-summary-line">
               <div class="deck-cost">
                 @if (siteCostExpander.disabled()) {
-                  {{ toDollars(0) }}
+                  {{ 0 | currency }}
                 } @else {
-                  {{ toDollars(siteCosts.totalFixedCost) }}
+                  {{ siteCosts.totalFixedCost | currency }}
                 }
               </div>
               <div class="deck-cost-comment">(Includes cost of deck, excavation, and supports; not steel)</div>
@@ -474,34 +474,35 @@
               </div>
             </div>
           </div>
+
           <div>
             <table class="cost-table">
               <tr>
                 <td>Deck cost</td>
                 <td>
-                  ({{ siteCosts.panelCount }} each 4-meter panels) × ({{ toDollars(siteCosts.deckCostRate) }} per panel)
+                  ({{ siteCosts.panelCount }} each 4-meter panels) × ({{ siteCosts.deckCostRate | currency }} per panel)
                 </td>
                 <td>=</td>
-                <td>{{ toDollars(siteCosts.deckCost) }}</td>
+                <td>{{ siteCosts.deckCost | currency }}</td>
               </tr>
               <tr>
                 <td>Excavation cost</td>
                 <td>
-                  ({{ toCount(siteCosts.excavationVolume) }} cubic meters) × (
-                  {{ toDollars(siteCosts.excavationCostRate) }} per cubic meter)
+                  ({{ siteCosts.excavationVolume | count }} cubic meters) × (
+                  {{ siteCosts.excavationCostRate | currency }} per cubic meter)
                 </td>
                 <td>=</td>
-                <td>{{ toDollars(siteCosts.excavationCost) }}</td>
+                <td>{{ siteCosts.excavationCost | currency }}</td>
               </tr>
               <tr>
                 <td>Abutment cost</td>
                 <td>
                   ({{ siteCosts.abutmentCount }} {{ siteCosts.abutmentType }} abutments) × ({{
-                    toDollars(siteCosts.abutmentCostRate)
+                    siteCosts.abutmentCostRate | currency
                   }})
                 </td>
                 <td>=</td>
-                <td>{{ toDollars(siteCosts.abutmentCost) }}</td>
+                <td>{{ siteCosts.abutmentCost | currency }}</td>
               </tr>
               <tr>
                 <td>Pier cost</td>
@@ -513,7 +514,7 @@
                   }
                 </td>
                 <td>=</td>
-                <td>{{ toDollars(siteCosts.pierCost) }}</td>
+                <td>{{ siteCosts.pierCost | currency }}</td>
               </tr>
               <tr>
                 <td>Anchorage cost</td>
@@ -523,22 +524,22 @@
                       No anchorage
                     }
                     @case (1) {
-                      (1 anchorage) @ {{ toDollars(siteCosts.anchorageCost) }}
+                      (1 anchorage) @ {{ siteCosts.anchorageCost | currency }}
                     }
                     @default {
-                      ({{ siteCosts.anchorageCount }} anchorages) × ({{ toDollars(siteCosts.anchorageCost) }} per
+                      ({{ siteCosts.anchorageCount }} anchorages) × ({{ siteCosts.anchorageCost | currency }} per
                       anchorage)
                     }
                   }
                 </td>
                 <td>=</td>
-                <td>{{ toDollars(siteCosts.anchorageCost) }}</td>
+                <td>{{ siteCosts.anchorageCost | currency }}</td>
               </tr>
               <tr>
                 <td></td>
                 <td class="total">Total site cost</td>
                 <td>=</td>
-                <td class="total">{{ toDollars(siteCosts.totalFixedCost) }}</td>
+                <td class="total">{{ siteCosts.totalFixedCost | currency }}</td>
               </tr>
             </table>
           </div>

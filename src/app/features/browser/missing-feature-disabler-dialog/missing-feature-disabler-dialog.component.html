@@ -3,9 +3,19 @@
 
 <confirmation-dialog
   #dialog
-  [headerHtml]="'Features disabled'"
-  [contentHtml]="contentHtml"
+  [headerHtml]="headerHtml"
   [buttons]="['help', 'ok']"
   [helpTopic]="'hlp_browser'"
   (onButtonClick)="handleOkButtonClick()"
-></confirmation-dialog>
+>
+  <p i18n="Dialog heading for list of disabled features">
+    BridgeDesigner has disabled features your browser can't support:
+  </p>
+  <ul>
+    @for (item of disabled; track item) {
+      <li>{{ item }}</li>
+    }
+  </ul>
+  <p i18n="Dialog instruction to user">Click Help... for more information.</p>
+  <p i18n="Dialog advisory to user">This message won't be repeated.</p>
+</confirmation-dialog>

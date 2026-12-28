@@ -3,7 +3,7 @@
 
 import { TreeMap } from '../core/tree-map';
 import { CrossSection, Material, Shape } from '../services/inventory.service';
-import { FIXED_FORMATTER } from './utility';
+import { FIXED_PIPE } from './utility';
 
 /** Accumulator for report line denoting a material+section with corresponding total truss weight in kilograms. */
 export class MaterialSectionWeight {
@@ -14,7 +14,7 @@ export class MaterialSectionWeight {
     public readonly material: Material,
     public readonly section: CrossSection,
   ) {
-    this.sortKey = `${material.name.padEnd(32)}|${section.name.padEnd(12)}|${FIXED_FORMATTER.format(this.memberKg).padStart(10)}`;
+    this.sortKey = `${material.name.padEnd(32)}|${section.name.padEnd(12)}|${FIXED_PIPE.transform(this.memberKg).padStart(10)}`;
   }
 
   public get cost(): number {
@@ -46,10 +46,10 @@ export class BridgeCostModel {
 
   public get materialCost(): number {
     let cost: number = 0;
-    this.weightByMaterialAndSection.forEach(item => cost += item.cost);
+    this.weightByMaterialAndSection.forEach(item => (cost += item.cost));
     return cost;
   }
-  
+
   public get connectionCost(): number {
     return this.connectionCount * this.connectionFee * 2;
   }

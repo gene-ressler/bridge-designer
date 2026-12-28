@@ -7,10 +7,10 @@ import { UiStateService } from '../../controls/management/ui-state.service';
 import { EventBrokerService, EventOrigin } from '../../../shared/services/event-broker.service';
 import { BROWSER_FEATURES } from '../browser-checks';
 
-/** 
+/**
  * A component for disabling features due to missing device capabilities
  * and a dialog for informing the user.
- * 
+ *
  * Unlike most dialogs, this one is used directly by the app, not via the event broker.
  */
 @Component({
@@ -20,7 +20,8 @@ import { BROWSER_FEATURES } from '../browser-checks';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class MissingFeatureDisablerDialogComponent {
-  contentHtml: string = '';
+  disabled: string[] = [];
+  readonly headerHtml: string = $localize`:Title of dialog listing features disabled due to missing browser capabilities:Features disabled`;
 
   @ViewChild('dialog') dialog!: ConfirmationDialogComponent;
 
@@ -40,18 +41,12 @@ export class MissingFeatureDisablerDialogComponent {
   }
 
   public disableAndInformUser(): void {
-    const disabled = this.disableFeatures();
-    if (disabled.length === 0) {
+    this.disabled = this.disableFeatures();
+    if (this.disabled.length === 0) {
       // Simulated user ack.
       this.handleOkButtonClick();
       return;
     }
-    this.contentHtml = `<p>BridgeDesigner has disabled options your browser can't support:</p>
-<ul>
-${disabled.map(item => `<li>${item}</li>`).join('\n')}
-</ul>
-<p>Click Help... for more information.</p>
-<p>This message won't be repeated.`;
     // Push text change to the confirmation dialog component.
     this.changeDetectorRef.detectChanges();
     this.dialog.open();
@@ -61,11 +56,15 @@ ${disabled.map(item => `<li>${item}</li>`).join('\n')}
   public disableFeatures(): string[] {
     const disabled = [];
     if (!BROWSER_FEATURES.webAssembly) {
-      disabled.push('Export for 3d printing requires WebAssembly.');
+      disabled.push(
+        $localize`:Dialog list item giving a disabled feature:Export for 3d printing requires WebAssembly.`,
+      );
       this.uiStateService.globallyDisable(this.eventBrokerService.print3dRequest);
     }
     if (!BROWSER_FEATURES.webgl2) {
-      disabled.push('Fly-thru load test animation requires WebGL2.');
+      disabled.push(
+        $localize`:Dialog list item giving a disabled feature:Fly-thru load test animation requires WebGL2.`,
+      );
       // First toggle off, then disable.
       this.eventBrokerService.animationToggle.next({ origin: EventOrigin.MISSING_BROWSER_FEATURE_DIALOG, data: false });
       this.uiStateService.globallyDisable(this.eventBrokerService.animationToggle);

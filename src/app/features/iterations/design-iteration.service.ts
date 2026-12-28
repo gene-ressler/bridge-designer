@@ -3,7 +3,7 @@
 
 import { Injectable } from '@angular/core';
 import { AnalysisService, AnalysisStatus } from '../../shared/services/analysis.service';
-import { DOLLARS_FORMATTER, Utility } from '../../shared/classes/utility';
+import { DOLLARS_PIPE, Utility } from '../../shared/classes/utility';
 import { EventBrokerService, EventOrigin } from '../../shared/services/event-broker.service';
 import { BridgeService } from '../../shared/services/bridge.service';
 import { DraftingPanelState, PersistenceService, SaveSet } from '../../shared/services/persistence.service';
@@ -15,7 +15,6 @@ import { SessionStateService } from '../session-state/session-state.service';
 class DesignIteration {
   readonly expanded: boolean = true;
 
-  // Defaults are only to create the root node.
   constructor(
     readonly index: number,
     /** Index of UI parent iteration, if any. */
@@ -68,7 +67,7 @@ class DesignIteration {
   }
 
   get label(): string {
-    return `${this.iterationNumber} — ${DOLLARS_FORMATTER.format(this.cost)} — ${this.projectId}`;
+    return `${this.iterationNumber} — ${DOLLARS_PIPE.transform(this.cost)} — ${this.projectId}`;
   }
 
   /** Gets the open iteration ready to be displayed. */

@@ -11,7 +11,6 @@ import { jqxListBoxComponent, jqxListBoxModule } from 'jqwidgets-ng/jqxlistbox';
 import { jqxRadioButtonComponent, jqxRadioButtonModule } from 'jqwidgets-ng/jqxradiobutton';
 import { jqxWindowComponent, jqxWindowModule } from 'jqwidgets-ng/jqxwindow';
 import { EventBrokerService, EventOrigin } from '../../../shared/services/event-broker.service';
-import { COUNT_FORMATTER, DOLLARS_FORMATTER, FIXED_FORMATTER } from '../../../shared/classes/utility';
 import {
   DeckType,
   DesignConditions,
@@ -39,6 +38,8 @@ import { CartoonSketchRenderingService } from '../../../shared/services/cartoon-
 import { CartoonJointRenderingService } from '../../../shared/services/cartoon-joint-rendering.service';
 import { DraftingPanelState } from '../../../shared/services/persistence.service';
 import { ContestBridgeService } from '../../../shared/services/contest-bridge.service';
+import { CountPipe } from '../../../shared/core/count-pipe';
+import { USDCurrencyPipe } from '../../../shared/core/usd-currency-pipe';
 
 /**
  * The card-based setup wizard.
@@ -58,6 +59,8 @@ import { ContestBridgeService } from '../../../shared/services/contest-bridge.se
     jqxRadioButtonModule,
     jqxWindowModule,
     LocalContestCodeInputComponent,
+    CountPipe,
+    USDCurrencyPipe,
   ],
   providers: [
     BridgeService,
@@ -102,9 +105,6 @@ export class SetupWizardComponent implements AfterViewInit, SetupWizardCardView 
   /** Current dialog height. Varies with site cost expander state. */
   dialogHeight: number = 594;
   readonly dialogWidth: number = 920;
-  readonly toDollars = DOLLARS_FORMATTER.format;
-  readonly toCount = COUNT_FORMATTER.format;
-  readonly toFixed = FIXED_FORMATTER.format;
 
   @ViewChild('archAbutmentsButton') archAbutmentsButton!: jqxRadioButtonComponent;
   @ViewChild('archHeightList') archHeightList!: HeightListComponent;

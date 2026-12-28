@@ -9,11 +9,7 @@ import { DehydratedEditCommand } from './dehydration-context';
 import { EditCommandTag } from './dehydration-context';
 import { MemberSplitter, DehydratedMemberSplitter } from './member-splitter';
 import { Utility } from '../../../shared/classes/utility';
-import {
-  ContextElementRef,
-  RehydrationContext,
-  DehydrationContext,
-} from './dehydration-context';
+import { ContextElementRef, RehydrationContext, DehydrationContext } from './dehydration-context';
 
 export class AddJointCommand extends EditCommand {
   private constructor(
@@ -22,7 +18,9 @@ export class AddJointCommand extends EditCommand {
     private readonly selectedElements: SelectedElements,
     private readonly memberSplitter: MemberSplitter,
   ) {
-    super(`Add joint at (${joint.x}, ${joint.y})`);
+    super(
+      $localize`:Undo/redo list item:Add joint at (${joint.x}:joint x-coordinate:, ${joint.y}:joint y-coordinate:)`,
+    );
   }
 
   public static create(joint: Joint, bridge: BridgeModel, selectedElements: SelectedElements): AddJointCommand {
@@ -36,7 +34,9 @@ export class AddJointCommand extends EditCommand {
 
   /** Returns what's affected by this command. Valid only after do(). */
   override get effectsMask(): number {
-    return this.memberSplitter.hasSplit ? EditEffect.MEMBERS | EditEffect.JOINTS  | EditEffect.ADD : EditEffect.JOINTS | EditEffect.ADD;
+    return this.memberSplitter.hasSplit
+      ? EditEffect.MEMBERS | EditEffect.JOINTS | EditEffect.ADD
+      : EditEffect.JOINTS | EditEffect.ADD;
   }
 
   public override do(): void {

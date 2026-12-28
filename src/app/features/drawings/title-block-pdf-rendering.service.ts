@@ -7,7 +7,7 @@ import jsPDF from 'jspdf';
 import autoTable, { RowInput, Styles } from 'jspdf-autotable';
 import { DRAWING_LINE_WIDTH_MM, DRAWING_MARGIN_MM } from './drawings.service';
 import { BridgeCostService } from '../../shared/services/bridge-cost.service';
-import { DOLLARS_FORMATTER, Utility } from '../../shared/classes/utility';
+import { DOLLARS_PIPE, Utility } from '../../shared/classes/utility';
 import { SaveMarkService } from '../save-load/save-mark.service';
 import { AnalysisService } from '../../shared/services/analysis.service';
 import { AnalysisValidityService } from '../controls/management/analysis-validity.service';
@@ -55,7 +55,7 @@ export class TitleBlockPdfRenderingService {
       ],
       [
         {
-          content: `Cost: ${DOLLARS_FORMATTER.format(this.bridgeCostService.allCosts)}`,
+          content: `Cost: ${DOLLARS_PIPE.transform(this.bridgeCostService.allCosts)}`,
           colSpan: 2,
         },
         `Date: ${Utility.getStandardDate()}`,

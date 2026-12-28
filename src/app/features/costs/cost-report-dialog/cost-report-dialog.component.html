@@ -35,22 +35,22 @@
               </td>
               <td colspan="4">{{ item.material.name }} {{ item.section.name.toLowerCase() }}</td>
               <td>
-                ({{ toFixed(item.memberKg) }} kg) × ({{ toDollars(item.material.getCostPerKg(item.section)) }} per kg) ×
+                ({{ item.memberKg | fixed }} kg) × ({{ item.material.getCostPerKg(item.section) | currency }} per kg) ×
                 (2 trusses)
               </td>
               <td class="shrink-to-fit">=</td>
-              <td class="numeric">{{ toDollars(item.cost) }}</td>
+              <td class="numeric">{{ item.cost | currency }}</td>
             </tr>
           }
           <tr>
             <td>Connection cost (C)</td>
             <td colspan="4"></td>
             <td>
-              ({{ bridgeCosts.connectionCount }} joints) × ({{ toDollars(bridgeCosts.connectionFee) }} per joint) × (2
+              ({{ bridgeCosts.connectionCount }} joints) × ({{ bridgeCosts.connectionFee | currency }} per joint) × (2
               trusses)
             </td>
             <td class="shrink-to-fit">=</td>
-            <td class="numeric">{{ toDollars(bridgeCosts.connectionCost) }}</td>
+            <td class="numeric">{{ bridgeCosts.connectionCost | currency }}</td>
           </tr>
           @for (item of bridgeCosts.countBySizeMaterialAndSection; track item.sortKey) {
             <tr>
@@ -64,41 +64,41 @@
               <td class="shrink-to-fit">—</td>
               <td>{{ item.material.name }} {{ item.shape.section.name.toLowerCase() }}</td>
               <td>{{ item.shape.name }}mm</td>
-              <td>({{ toDollars(bridgeCosts.productFee) }} per product)</td>
+              <td>({{ bridgeCosts.productFee | currency }} per product)</td>
               <td class="shrink-to-fit">=</td>
-              <td class="numeric">{{ toDollars(bridgeCosts.productFee) }}</td>
+              <td class="numeric">{{ bridgeCosts.productFee | currency }}</td>
             </tr>
           }
           <tr>
             <td>Site cost (S)</td>
             <td colspan="4">Deck cost</td>
             <td>
-              ({{ siteCosts.panelCount }} each 4-meter panels) × ({{ toDollars(siteCosts.deckCostRate) }} per panel)
+              ({{ siteCosts.panelCount }} each 4-meter panels) × ({{ siteCosts.deckCostRate | currency }} per panel)
             </td>
             <td class="shrink-to-fit">=</td>
-            <td class="numeric">{{ toDollars(siteCosts.deckCost) }}</td>
+            <td class="numeric">{{ siteCosts.deckCost | currency }}</td>
           </tr>
           <tr>
             <td></td>
             <td colspan="4">Excavation cost</td>
             <td>
-              ({{ toCount(siteCosts.excavationVolume) }} cubic meters) × ({{ toDollars(siteCosts.excavationCostRate) }}
+              ({{ siteCosts.excavationVolume | count }} cubic meters) × ({{ siteCosts.excavationCostRate | currency }}
               per cubic meter)
             </td>
             <td class="shrink-to-fit">=</td>
-            <td class="numeric">{{ toDollars(siteCosts.excavationCost) }}</td>
+            <td class="numeric">{{ siteCosts.excavationCost | currency }}</td>
           </tr>
           <tr>
             <td></td>
             <td colspan="4">Abutment cost</td>
             <td>
               ({{ siteCosts.abutmentCount }} {{ siteCosts.abutmentType }} abutments) × ({{
-                toDollars(siteCosts.abutmentCostRate)
+                siteCosts.abutmentCostRate | currency
               }}
               per abutment)
             </td>
             <td class="shrink-to-fit">=</td>
-            <td class="numeric">{{ toDollars(siteCosts.abutmentCost) }}</td>
+            <td class="numeric">{{ siteCosts.abutmentCost | currency }}</td>
           </tr>
           <tr>
             <td></td>
@@ -111,7 +111,7 @@
               }
             </td>
             <td class="shrink-to-fit">=</td>
-            <td class="numeric">{{ toDollars(siteCosts.pierCost) }}</td>
+            <td class="numeric">{{ siteCosts.pierCost | currency }}</td>
           </tr>
           <tr>
             <td></td>
@@ -122,26 +122,26 @@
                   No anchorage
                 }
                 @case (1) {
-                  (1 anchorage) @ {{ toDollars(siteCosts.anchorageCost) }}
+                  (1 anchorage) @ {{ siteCosts.anchorageCost | currency }}
                 }
                 @default {
-                  ({{ siteCosts.anchorageCount }} anchorages) × ({{ toDollars(siteCosts.anchorageCost) }} per anchorage)
+                  ({{ siteCosts.anchorageCount }} anchorages) × ({{ siteCosts.anchorageCost | currency }} per anchorage)
                 }
               }
             </td>
             <td class="shrink-to-fit">=</td>
-            <td class="numeric">{{ toDollars(siteCosts.anchorageCost) }}</td>
+            <td class="numeric">{{ siteCosts.anchorageCost | currency }}</td>
           </tr>
           <tr class="bottom-line">
             <td>Total cost</td>
             <td colspan="4">M + C + P + S</td>
             <td>
-              {{ toDollars(bridgeCosts.materialCost) }} + {{ toDollars(bridgeCosts.connectionCost) }} +
-              {{ toDollars(bridgeCosts.productCost) }} +
-              {{ toDollars(siteCosts.totalFixedCost) }}
+              {{ bridgeCosts.materialCost | currency }} + {{ bridgeCosts.connectionCost | currency }} +
+              {{ bridgeCosts.productCost | currency }} +
+              {{ siteCosts.totalFixedCost | currency }}
             </td>
             <td class="shrink-to-fit">=</td>
-            <td class="numeric">{{ toDollars(totalCost) }}</td>
+            <td class="numeric">{{ totalCost | currency }}</td>
           </tr>
         </tbody>
       </table>

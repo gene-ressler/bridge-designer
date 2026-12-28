@@ -6,14 +6,31 @@ import { EditableUtility, EditCommand, EditEffect } from '../../../shared/classe
 import { Member } from '../../../shared/classes/member.model';
 import { InventoryService } from '../../../shared/services/inventory.service';
 import { SelectedSet } from '../../drafting/shared/selected-elements-service';
-import {
-  ContextElementRef,
-  RehydrationContext,
-  DehydrationContext,
-} from './dehydration-context';
-import { EditCommandDescription } from './edit-command-description';
+import { ContextElementRef, RehydrationContext, DehydrationContext } from './dehydration-context';
+import { formatMemberMessage, MemberFormatTemplates } from './edit-command-description';
 import { DehydratedEditCommand } from './dehydration-context';
 import { EditCommandTag } from './dehydration-context';
+
+const UPDATE_FORMAT_TEMPLATES: MemberFormatTemplates = {
+  0: $localize`:Undo/redo list item:Update member material`,
+  1: $localize`:Undo/redo list item:Update material of member {{list}}`,
+  many: $localize`:Undo/redo list item:Update material of members {{list}}`,
+  truncated: $localize`:Undo/redo list item:Update material of members {{prefix}}, … {{suffix}}`,
+};
+
+const UPSIZE_FORMAT_TEMPLATES: MemberFormatTemplates = {
+  0: $localize`:Undo/redo list item:Up-size member`,
+  1: $localize`:Undo/redo list item:Up-size member {{list}}`,
+  many: $localize`:Undo/redo list item:Up-size members {{list}}`,
+  truncated: $localize`:Undo/redo list item:Up-size members {{prefix}}, … {{suffix}}`,
+};
+
+const DOWNSIZE_FORMAT_TEMPLATES: MemberFormatTemplates = {
+  0: $localize`:Undo/redo list item:Down-size member`,
+  1: $localize`:Undo/redo list item:Down-size member {{list}}`,
+  many: $localize`:Undo/redo list item:Down-size members {{list}}`,
+  truncated: $localize`:Undo/redo list item:Down-size members {{prefix}}, … {{suffix}}`,
+};
 
 export class ChangeMembersCommand extends EditCommand {
   public override readonly effectsMask: number = EditEffect.MEMBERS | EditEffect.CHANGE;
@@ -28,7 +45,7 @@ export class ChangeMembersCommand extends EditCommand {
 
   /** Returns a command that updates selected items of the bridge members list to a new material. */
   public static forMemberMaterialsUpdate(members: Member[], updatedMembers: Member[]): ChangeMembersCommand {
-    const description = EditCommandDescription.formatMemberMessage(updatedMembers, 'Update material for member');
+    const description = formatMemberMessage(updatedMembers, UPDATE_FORMAT_TEMPLATES);
     return new ChangeMembersCommand(description, members, updatedMembers);
   }
 
@@ -46,8 +63,8 @@ export class ChangeMembersCommand extends EditCommand {
         updatedMembers.push(new Member(member.index, member.a, member.b, member.material, newShape));
       }
     }
-    const action = increment > 0 ? 'Up' : 'Down';
-    const description = EditCommandDescription.formatMemberMessage(updatedMembers, `${action}-size member`);
+    const templates = increment > 0 ? UPSIZE_FORMAT_TEMPLATES : DOWNSIZE_FORMAT_TEMPLATES;
+    const description = formatMemberMessage(updatedMembers, templates);
     return new ChangeMembersCommand(description, members, updatedMembers);
   }
 

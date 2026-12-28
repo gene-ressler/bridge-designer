@@ -13,7 +13,7 @@ import {
 import { Member } from '../../../shared/classes/member.model';
 import { Graphics } from '../../../shared/classes/graphics';
 import { InventoryService } from '../../../shared/services/inventory.service';
-import { COUNT_FORMATTER, FIXED_FORMATTER } from '../../../shared/classes/utility';
+import { COUNT_PIPE, FIXED_PIPE } from '../../../shared/classes/utility';
 import { AnalysisService, AnalysisStatus } from '../../../shared/services/analysis.service';
 import { BridgeService } from '../../../shared/services/bridge.service';
 
@@ -187,12 +187,12 @@ export class MemberStrengthGraphComponent implements OnChanges {
 
     // Labels.
     for (let length = 0, i = 0; i <= gmy.xAxisDivisionCount; ++i, length += gmy.xAxisDivisionSize) {
-      ctx.fillText(FIXED_FORMATTER.format(length), lengthToPixel(gmy, length), gmy.xLabelY);
+      ctx.fillText(FIXED_PIPE.transform(length), lengthToPixel(gmy, length), gmy.xLabelY);
     }
     ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     for (let strength = 0, i = 0; i <= gmy.yAxisDivisionCount; ++i, strength += gmy.yAxisDivisionSize) {
-      ctx.fillText(COUNT_FORMATTER.format(strength), gmy.yLabelX, strengthToPixel(gmy, strength));
+      ctx.fillText(COUNT_PIPE.transform(strength), gmy.yLabelX, strengthToPixel(gmy, strength));
     }
 
     ctx.textBaseline = savedTextBaseline;
@@ -368,7 +368,7 @@ export class MemberStrengthGraphComponent implements OnChanges {
     const x = lengthToPixel(gmy, maxLength);
     ctx.strokeStyle = 'magenta';
     ctx.setLineDash([6, 6]);
-    ctx.beginPath()
+    ctx.beginPath();
     ctx.moveTo(x, gmy.originY);
     ctx.lineTo(x, gmy.originY - gmy.yAxisLength);
     ctx.stroke();

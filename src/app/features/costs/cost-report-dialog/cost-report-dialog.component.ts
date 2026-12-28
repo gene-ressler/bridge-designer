@@ -15,26 +15,25 @@ import { jqxButtonModule } from 'jqwidgets-ng/jqxbuttons';
 import { EventBrokerService, EventOrigin } from '../../../shared/services/event-broker.service';
 import { BridgeCostService } from '../../../shared/services/bridge-cost.service';
 import { BridgeCostModel } from '../../../shared/classes/bridge-cost.model';
-import { COUNT_FORMATTER, DOLLARS_FORMATTER, FIXED_FORMATTER } from '../../../shared/classes/utility';
 import { BridgeService } from '../../../shared/services/bridge.service';
 import { SiteCostsModel } from '../../../shared/services/design-conditions.service';
 import jsPDF from 'jspdf';
 import autoTable from 'jspdf-autotable';
+import { CountPipe } from '../../../shared/core/count-pipe';
+import { FixedPointPipe } from '../../../shared/core/fixed-point-pipe';
+import { USDCurrencyPipe } from '../../../shared/core/usd-currency-pipe';
 import { WidgetHelper } from '../../../shared/classes/widget-helper';
 
 /** A dialog containing a detailed report of bridge costs. */
 @Component({
   selector: 'cost-report-dialog',
-  imports: [CommonModule, jqxButtonModule, jqxWindowModule],
+  imports: [CommonModule, jqxButtonModule, jqxWindowModule, CountPipe, FixedPointPipe, USDCurrencyPipe],
   templateUrl: './cost-report-dialog.component.html',
   styleUrl: './cost-report-dialog.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CostReportDialogComponent implements AfterViewInit {
   bridgeCosts: BridgeCostModel;
-  readonly toDollars = DOLLARS_FORMATTER.format;
-  readonly toCount = COUNT_FORMATTER.format;
-  readonly toFixed = FIXED_FORMATTER.format;
 
   @ViewChild('dialog') dialog!: jqxWindowComponent;
   @ViewChild('costsTable') costsTable!: ElementRef<HTMLTableElement>;
