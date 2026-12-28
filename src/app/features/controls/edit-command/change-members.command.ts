@@ -13,23 +13,23 @@ import { EditCommandTag } from './dehydration-context';
 
 const UPDATE_FORMAT_TEMPLATES: MemberFormatTemplates = {
   0: $localize`:Undo/redo list item:Update member material`,
-  1: $localize`:Undo/redo list item:Update material of member {{list}}`,
-  many: $localize`:Undo/redo list item:Update material of members {{list}}`,
-  truncated: $localize`:Undo/redo list item:Update material of members {{prefix}}, … {{suffix}}`,
+  1: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Update material of member {{list}}`,
+  many: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Update material of members {{list}}`,
+  truncated: $localize`:Undo/redo list item; don't translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis:Update material of members {{prefix}}, … {{suffix}}`,
 };
 
 const UPSIZE_FORMAT_TEMPLATES: MemberFormatTemplates = {
   0: $localize`:Undo/redo list item:Up-size member`,
-  1: $localize`:Undo/redo list item:Up-size member {{list}}`,
-  many: $localize`:Undo/redo list item:Up-size members {{list}}`,
-  truncated: $localize`:Undo/redo list item:Up-size members {{prefix}}, … {{suffix}}`,
+  1: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Up-size member {{list}}`,
+  many: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Up-size members {{list}}`,
+  truncated: $localize`:Undo/redo list item; don't translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis:Up-size members {{prefix}}, … {{suffix}}`,
 };
 
 const DOWNSIZE_FORMAT_TEMPLATES: MemberFormatTemplates = {
   0: $localize`:Undo/redo list item:Down-size member`,
-  1: $localize`:Undo/redo list item:Down-size member {{list}}`,
-  many: $localize`:Undo/redo list item:Down-size members {{list}}`,
-  truncated: $localize`:Undo/redo list item:Down-size members {{prefix}}, … {{suffix}}`,
+  1: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Down-size member {{list}}`,
+  many: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Down-size members {{list}}`,
+  truncated: $localize`:Undo/redo list item; don't translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis:Down-size members {{prefix}}, … {{suffix}}`,
 };
 
 export class ChangeMembersCommand extends EditCommand {

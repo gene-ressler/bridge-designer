@@ -14,9 +14,9 @@ import { EditCommandTag } from './dehydration-context';
 
 const FORMAT_TEMPLATES: MemberFormatTemplates = {
   0: $localize`:Undo/redo list item:Delete member`,
-  1: $localize`:Undo/redo list item:Delete member {{list}}`,
-  many: $localize`:Undo/redo list item:Delete members {{list}}`,
-  truncated: $localize`:Undo/redo list item:Delete members {{prefix}}, … {{suffix}}`,
+  1: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Delete member {{list}}`,
+  many: $localize`:Undo/redo list item; don't translate placeholder {{list}}, only the preceding text:Delete members {{list}}`,
+  truncated: $localize`:Undo/redo list item; don't translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis:Delete members {{prefix}}, … {{suffix}}`,
 };
 
 export class DeleteMembersCommand extends EditCommand {

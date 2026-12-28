@@ -6,11 +6,7 @@ import { EditableUtility, EditCommand, EditEffect } from '../../../shared/classe
 import { Joint } from '../../../shared/classes/joint.model';
 import { Member } from '../../../shared/classes/member.model';
 import { SelectedElements } from '../../drafting/shared/selected-elements-service';
-import {
-  ContextElementRef,
-  RehydrationContext,
-  DehydrationContext,
-} from './dehydration-context';
+import { ContextElementRef, RehydrationContext, DehydrationContext } from './dehydration-context';
 import { DehydratedEditCommand } from './dehydration-context';
 import { EditCommandTag } from './dehydration-context';
 
@@ -23,7 +19,7 @@ export class DeleteJointCommand extends EditCommand {
     private readonly bridge: BridgeModel,
     private readonly selectedElements: SelectedElements,
   ) {
-    super(`Delete joint at (${joint.x}, ${joint.y})`);
+    super($localize`:Undo/redo list item:Delete joint at (${joint.x}:jointXCoordinate:, ${joint.y}:jointYCoordinate:)`);
     this.joint = [joint];
     this.members = bridge.members.filter(member => member.hasJoint(joint));
   }

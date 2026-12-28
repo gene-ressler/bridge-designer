@@ -60,7 +60,7 @@ function getMemberNumber(member: Member): string {
   return member.number.toLocaleString($localize.locale ?? 'en-US');
 }
 
-/** Returns a locale-formatted list of member numbers with no "and" literal before the final element. */
+/** Returns a locale-formatted list of member numbers including "and" literal before the final element. */
 function formatWithAnd(members: Member[]): string {
   return formatter.format(members.map(getMemberNumber));
 }
