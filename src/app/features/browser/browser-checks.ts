@@ -88,8 +88,8 @@ export function areBrowserFeaturesMissing(): boolean {
     localStorage: $localize`:Name of missing browser feature:local storage`,
     mouse: $localize`:Name of missing browser feature:detectable mouse`,
     querySelectorAll: $localize`:Name of missing browser feature:HTML querySelectorAll`,
-    supportedScreenSize: $localize`:Name of missing browser feature:screen size ${MIN_HORIZONTAL_PIXELS}:minimum horizontal pixels:x${MIN_VERTICAL_PIXELS}:minimum vertical pixels: or higher (found ${BROWSER_FEATURES.screenSize}:actual screen size:)`,
-    supportedBrowser: $localize`:Name of missing browser feature:a supported browser (found ${BROWSER_FEATURES.browser}:browser brand name:, which is not)`,
+    supportedScreenSize: $localize`:Name of missing browser feature:screen size ${MIN_HORIZONTAL_PIXELS}:minimumAllowedHorizontalPixels:x${MIN_VERTICAL_PIXELS}:minimumAllowedVerticalPixels: or higher (found ${BROWSER_FEATURES.screenSize}:actualScreenPixelSize:)`,
+    supportedBrowser: $localize`:Name of missing browser feature:a supported browser (found ${BROWSER_FEATURES.browser}:browserBrandName:, which is not)`,
     viewportUnits: $localize`:Name of missing browser feature:CSS viewport units`,
     webgl2: $localize`:Name of missing browser feature:WebGL2 for fly-thru test animation`,
   };

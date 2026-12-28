@@ -18,9 +18,7 @@ export class AddJointCommand extends EditCommand {
     private readonly selectedElements: SelectedElements,
     private readonly memberSplitter: MemberSplitter,
   ) {
-    super(
-      $localize`:Undo/redo list item:Add joint at (${joint.x}:joint x-coordinate:, ${joint.y}:joint y-coordinate:)`,
-    );
+    super($localize`:Undo/redo list item:Add joint at (${joint.x}:jointXCoordinate:, ${joint.y}:jointYCoordinate:)`);
   }
 
   public static create(joint: Joint, bridge: BridgeModel, selectedElements: SelectedElements): AddJointCommand {

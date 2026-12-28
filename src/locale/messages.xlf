@@ -187,22 +187,22 @@
         <source>HTML querySelectorAll</source>
       </segment>
     </unit>
-    <unit id="1853324312338398308">
+    <unit id="2224386819070333464">
       <notes>
         <note category="location">src/app/features/browser/browser-checks.ts:91</note>
         <note category="description">Name of missing browser feature</note>
       </notes>
       <segment>
-        <source>screen size <ph id="0" equiv="minimum horizontal pixels" disp="MIN_HORIZONTAL_PIXELS"/>x<ph id="1" equiv="minimum vertical pixels" disp="MIN_VERTICAL_PIXELS"/> or higher (found <ph id="2" equiv="actual screen size" disp="BROWSER_FEATURES.screenSize"/>)</source>
+        <source>screen size <ph id="0" equiv="minimumAllowedHorizontalPixels" disp="MIN_HORIZONTAL_PIXELS"/>x<ph id="1" equiv="minimumAllowedVerticalPixels" disp="MIN_VERTICAL_PIXELS"/> or higher (found <ph id="2" equiv="actualScreenPixelSize" disp="BROWSER_FEATURES.screenSize"/>)</source>
       </segment>
     </unit>
-    <unit id="5948230726797958980">
+    <unit id="5591717599787693791">
       <notes>
         <note category="location">src/app/features/browser/browser-checks.ts:92</note>
         <note category="description">Name of missing browser feature</note>
       </notes>
       <segment>
-        <source>a supported browser (found <ph id="0" equiv="browser brand name" disp="BROWSER_FEATURES.browser"/>, which is not)</source>
+        <source>a supported browser (found <ph id="0" equiv="browserBrandName" disp="BROWSER_FEATURES.browser"/>, which is not)</source>
       </segment>
     </unit>
     <unit id="2195183739978751030">
@@ -350,13 +350,13 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
         <source> This is a special ASCE Bridge Designer version just for contest use. </source>
       </segment>
     </unit>
-    <unit id="8600913101148174080">
+    <unit id="1856187733923794052">
       <notes>
-        <note category="location">src/app/features/controls/edit-command/add-joint.command.ts:22</note>
+        <note category="location">src/app/features/controls/edit-command/add-joint.command.ts:21</note>
         <note category="description">Undo/redo list item</note>
       </notes>
       <segment>
-        <source>Add joint at (<ph id="0" equiv="joint x-coordinate" disp="joint.x"/>, <ph id="1" equiv="joint y-coordinate" disp="joint.y"/>)</source>
+        <source>Add joint at (<ph id="0" equiv="jointXCoordinate" disp="joint.x"/>, <ph id="1" equiv="jointYCoordinate" disp="joint.y"/>)</source>
       </segment>
     </unit>
     <unit id="718742434092230008">
@@ -368,13 +368,13 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
         <source>Add member</source>
       </segment>
     </unit>
-    <unit id="8506807732825204225">
+    <unit id="2183067954793674019">
       <notes>
         <note category="location">src/app/features/controls/edit-command/add-member.command.ts:49</note>
         <note category="description">Undo/redo list item</note>
       </notes>
       <segment>
-        <source>Add <ph id="0" equiv="number added" disp="transecting.length + 1"/> members</source>
+        <source>Add <ph id="0" equiv="membersAddedCount" disp="transecting.length + 1"/> members</source>
       </segment>
     </unit>
     <unit id="6556326225621886639">
@@ -521,13 +521,13 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
         <source>Delete members {{prefix}}, … {{suffix}}</source>
       </segment>
     </unit>
-    <unit id="3095727054625214452">
+    <unit id="6522843353956069269">
       <notes>
         <note category="location">src/app/features/fly-thru/rendering/animation.service.ts:100</note>
         <note category="description">Fly-through animation debugging text</note>
       </notes>
       <segment>
-        <source><ph id="0" equiv="rendered frames per second" disp="this.frameCount"/> fps, <ph id="1" equiv="percent of frame time used for CPU-side rendering" disp="renderPercent"/>% render</source>
+        <source><ph id="0" equiv="renderedFramesPerSecond" disp="this.frameCount"/> fps, <ph id="1" equiv="percentFrameTimeForCpuSideRendering" disp="renderPercent"/>% render</source>
       </segment>
     </unit>
     <unit id="3651899095926718308">

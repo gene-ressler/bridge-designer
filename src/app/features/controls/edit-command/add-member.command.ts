@@ -46,7 +46,7 @@ export class AddMemberCommand extends EditCommand {
     });
     added += addMember(a, member.b);
     command.description =
-      added <= 1 ? addOne : $localize`:Undo/redo list item:Add ${transecting.length + 1}:number added: members`;
+      added <= 1 ? addOne : $localize`:Undo/redo list item:Add ${transecting.length + 1}:membersAddedCount: members`;
     return command;
 
     function addMember(a: Joint, b: Joint): number {

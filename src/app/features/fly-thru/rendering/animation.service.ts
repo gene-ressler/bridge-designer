@@ -97,7 +97,7 @@ export class AnimationService {
           const renderPercent = Math.round(this.totalRenderMillis * 0.1);
           this.eventBrokerService.displayDebugTextRequest.next({
             origin: EventOrigin.SERVICE,
-            data: $localize`:Fly-through animation debugging text:${this.frameCount}:rendered frames per second: fps, ${renderPercent}:percent of frame time used for CPU-side rendering:% render`,
+            data: $localize`:Fly-through animation debugging text:${this.frameCount}:renderedFramesPerSecond: fps, ${renderPercent}:percentFrameTimeForCpuSideRendering:% render`,
           });
         }
         this.frameBaseMillis = nowMillis;
