@@ -65,7 +65,15 @@ export class ToolSelectorComponent implements AfterViewInit {
     }
   }
 
+  private addTitle(button: jqxToggleButtonComponent, title: string): void {
+    button.elementRef.nativeElement.querySelector('img')?.setAttribute('title', title);
+  }
+
   ngAfterViewInit(): void {
+    this.addTitle(this.jointsButton, $localize`:Tools palette button tip text:Add joints`);
+    this.addTitle(this.membersButton, $localize`:Tools palette button tip text:Add members`);
+    this.addTitle(this.selectButton, $localize`:Tools palette button tip text:Select joints and members`);
+    this.addTitle(this.eraseButton, $localize`:Tools palette button tip text:Erase joints and members`);
     this.uiStateService.registerSelectButtons(
       [this.jointsButton, this.membersButton, this.selectButton, this.eraseButton],
       this.eventBrokerService.editModeSelection,
