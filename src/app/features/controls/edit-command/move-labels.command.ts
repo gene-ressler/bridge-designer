@@ -15,7 +15,7 @@ export class MoveLabelsCommand extends EditCommand {
     private readonly yFrom: number,
     private readonly yTo: number,
   ) {
-    super(`Move labels to height ${yTo.toFixed(2)}`);
+    super($localize`:Undo/redo list item:Move labels to height ${yTo.toFixed(2)}:labelYCoordinate:`);
   }
 
   public override do(): void {

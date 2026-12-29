@@ -47,7 +47,7 @@ export class StatusIndicatorComponent implements AfterViewInit {
         this.setIcon(this.analysisService.status);
       } else {
         this.iconSrc = 'img/working.png';
-        this.iconTitle = 'The design changed since last tested.';
+        this.iconTitle = $localize`:Status icon tip text:The design changed since last tested.`;
       }
     });
   }

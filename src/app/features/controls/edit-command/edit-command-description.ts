@@ -33,7 +33,7 @@ const KEY_MATCH = new RegExp(`${PREFIX_ESCAPE}|${SUFFIX_ESCAPE}`, 'g');
  */
 
 /** List formatter. Lazily created for access to Angular locale. */
-let formatter: Intl.ListFormat;
+let listFormatter: Intl.ListFormat;
 
 export function formatMemberMessage(members: Member[], templates: MemberFormatTemplates): string {
   switch (members.length) {
@@ -42,7 +42,7 @@ export function formatMemberMessage(members: Member[], templates: MemberFormatTe
     case 1:
       return templates['1'].replace(LIST_ESCAPE, getMemberNumber(members[0]));
     default:
-      formatter ||= new Intl.ListFormat($localize.locale ?? 'en-US', {
+      listFormatter ||= new Intl.ListFormat($localize.locale ?? 'en-US', {
         type: 'conjunction',
         style: 'short',
       });
@@ -62,13 +62,13 @@ function getMemberNumber(member: Member): string {
 
 /** Returns a locale-formatted list of member numbers including "and" literal before the final element. */
 function formatWithAnd(members: Member[]): string {
-  return formatter.format(members.map(getMemberNumber));
+  return listFormatter.format(members.map(getMemberNumber));
 }
 
 /** Returns a locale-formatted list of member numbers with no "and" literal before the final element. */
 function formatWithoutAnd(members: Member[]): string {
   const sentinel = '@'; // Any non-number will do.
-  const parts = formatter.formatToParts([...members.map(getMemberNumber), sentinel, 'X']);
+  const parts = listFormatter.formatToParts([...members.map(getMemberNumber), sentinel, 'X']);
   const sentinelIndex = parts.findIndex(item => item.value === sentinel);
   // Chop sentinel plus any final literal, which should be a separator if present.
   // The separator is optional, depending on language. Template includes it if needed.

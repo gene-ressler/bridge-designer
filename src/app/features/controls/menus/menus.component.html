@@ -1,103 +1,103 @@
 <!-- Copyright (c) 2025-2026 Gene Ressler
      SPDX-License-Identifier: GPL-3.0-or-later -->
 
-<jqxMenu 
+<jqxMenu
   #mainMenu
   [width]="'100%'"
   [height]="30"
   [autoOpen]="false"
   [popupZIndex]="10002"
-  (onItemclick)="handleItemClick($event)">
+  (onItemclick)="handleItemClick($event)"
+>
   <!-- prettier-ignore -->
   <ul>
     <li>
       File
       <ul style="width: 240px">
-        <li id="new"><img class="menu-icon" src="img/new.png">New design...</li>
+        <li id="new" i18n="Menu item"><img class="menu-icon" src="img/new.png">New design...</li>
         <li type='separator'></li>
-        <li id="open"><img class="menu-icon" src="img/open.png">Open...</li>
-        <li id="save"><img class="menu-icon" src="img/save.png">Save</li>
-        <li id="saveAs"><img class="menu-icon" src="img/saveas.gif">Save as...</li>
+        <li id="open" i18n="Menu item"><img class="menu-icon" src="img/open.png">Open...</li>
+        <li id="save" i18n="Menu item"><img class="menu-icon" src="img/save.png">Save</li>
+        <li id="saveAs" i18n="Menu item"><img class="menu-icon" src="img/saveas.gif">Save as...</li>
         <li type='separator'></li>
-        <li id="loadSample"><img class="menu-icon" src="img/loadsample.png">Open sample design...</li>
-        <li id="loadTemplate"><img class="menu-icon" src="img/loadtemplate.png">Load template...</li>
+        <li id="loadSample" i18n="Menu item"><img class="menu-icon" src="img/loadsample.png">Open sample design...</li>
+        <li id="loadTemplate" i18n="Menu item"><img class="menu-icon" src="img/loadtemplate.png">Load template...</li>
         <li type='separator'></li>
-        <li id="print"><img class="menu-icon" src="img/print.png">Print...</li>
-        <li id="print3d"><img class="menu-icon" src="img/print3d.png">Export OBJ to 3d print...</li>
+        <li id="print" i18n="Menu item"><img class="menu-icon" src="img/print.png">Print...</li>
+        <li id="print3d" i18n="Menu item"><img class="menu-icon" src="img/print3d.png">Export OBJ to 3d print...</li>
       </ul>
     </li>
     <li>Edit
       <ul style="width: 240px">
-        <li id="selectAll"><img class="menu-icon" src="img/selectall.png">Select all</li>
-        <li id="delete"><img class="menu-icon" src="img/delete.png">Delete</li>
+        <li id="selectAll" i18n="Menu item"><img class="menu-icon" src="img/selectall.png">Select all</li>
+        <li id="delete" i18n="Menu item"><img class="menu-icon" src="img/delete.png">Delete</li>
         <li type='separator'></li>
-        <li id="undo"><img class="menu-icon" src="img/undo.png">Undo</li>
-        <li id="redo"><img class="menu-icon" src="img/redo.png">Redo</li>
+        <li id="undo" i18n="Menu item"><img class="menu-icon" src="img/undo.png">Undo</li>
+        <li id="redo" i18n="Menu item"><img class="menu-icon" src="img/redo.png">Redo</li>
         <li type='separator'></li>
-        <li id="back"><img class="menu-icon" src="img/left.png">Go back</li>
-        <li id="forward"><img class="menu-icon" src="img/right.png">Go forward</li>
-        <li id="goToIteration"><img class="menu-icon" src="img/goto.png">Go to iteration...</li>
+        <li id="back" i18n="Menu item"><img class="menu-icon" src="img/left.png">Go back</li>
+        <li id="forward" i18n="Menu item"><img class="menu-icon" src="img/right.png">Go forward</li>
+        <li id="goToIteration" i18n="Menu item"><img class="menu-icon" src="img/goto.png">Go to iteration...</li>
         <li type='separator'></li>
-        <li id="sizeup"><img class="menu-icon" src="img/sizeup.png">Upsize members</li>
-        <li id="sizedown"><img class="menu-icon" src="img/sizedown.png">Downsize members</li>
+        <li id="sizeup" i18n="Menu item"><img class="menu-icon" src="img/sizeup.png">Upsize members</li>
+        <li id="sizedown" i18n="Menu item"><img class="menu-icon" src="img/sizedown.png">Downsize members</li>
         <li type='separator'></li>
-        <li id="session"><span class="menu-mark">✔</span><img class="menu-icon" src="img/sessionstate.png">Remember my work</li>
+        <li id="session" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/sessionstate.png">Remember my work</li>
       </ul>
     </li>
     <li>View
       <ul style="width: 240px">
-        <li id="tools"><span class="menu-mark">✔</span><img class="menu-icon" src="img/tools.png">Tools</li>
-        <li id="animationControls"><span class="menu-mark"></span><img class="menu-icon" src="img/animationctls.png">Animation settings</li>
-        <li id="memberList"><span class="menu-mark">✔</span><img class="menu-icon" src="img/memtable.png">Member list</li>
-        <li id="rulers"><span class="menu-mark">✔</span><img class="menu-icon" src="img/rulers.png">Rulers</li>
-        <li id="titleBlock"><span class="menu-mark">✔</span><img class="menu-icon" src="img/titleblk.png">Title block</li>
-        <li id="memberNumbers"><span class="menu-mark"></span><img class="menu-icon" src="img/numbers.png">Member numbers</li>
-        <li id="guides"><span class="menu-mark"></span><img class="menu-icon" src="img/guides.png">Guides</li>
-        <li id="template"><span class="menu-mark">✔</span><img class="menu-icon" src="img/template.png">Template</li>
+        <li id="tools" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/tools.png">Tools</li>
+        <li id="animationControls" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/animationctls.png">Animation settings</li>
+        <li id="memberList" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/memtable.png">Member list</li>
+        <li id="rulers" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/rulers.png">Rulers</li>
+        <li id="titleBlock" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/titleblk.png">Title block</li>
+        <li id="memberNumbers" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/numbers.png">Member numbers</li>
+        <li id="guides" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/guides.png">Guides</li>
+        <li id="template" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/template.png">Template</li>
         <li type='separator'></li>
-        <li id="coarseGrid"><span class="menu-mark">✔</span><img class="menu-icon" src="img/coarsegrid.png">Coarse grid</li>
-        <li id="mediumGrid"><span class="menu-mark"></span><img class="menu-icon" src="img/mediumgrid.png">Medium grid</li>
-        <li id="fineGrid"><span class="menu-mark"></span><img class="menu-icon" src="img/finegrid.png">Fine grid</li>
+        <li id="coarseGrid" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/coarsegrid.png">Coarse grid</li>
+        <li id="mediumGrid" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/mediumgrid.png">Medium grid</li>
+        <li id="fineGrid" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/finegrid.png">Fine grid</li>
       </ul>
     </li>
     <li>Tools
       <ul style="width: 240px;">
-        <li id="joints"><span class="menu-mark">✔</span><img class="menu-icon" src="img/joint.png">Joints</li>
-        <li id="members"><span class="menu-mark"></span><img class="menu-icon" src="img/member.png">Members</li>
-        <li id="select"><span class="menu-mark"></span><img class="menu-icon" src="img/arrow.png">Select</li>
-        <li id="erase"><span class="menu-mark"></span><img class="menu-icon" src="img/eraser.png">Erase</li>
+        <li id="joints" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/joint.png">Joints</li>
+        <li id="members" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/member.png">Members</li>
+        <li id="select" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/arrow.png">Select</li>
+        <li id="erase" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/eraser.png">Erase</li>
       </ul>
     </li>
     <li>Test
       <ul style="width: 240px;">
-        <li id="drawingBoard"><span class="menu-mark">✔</span><img class="menu-icon" src="img/design.png">Drawing board</li>
-        <li id="loadTest"><span class="menu-mark"></span><img class="menu-icon" src="img/loadtest.png">Load test</li>
+        <li id="drawingBoard" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/design.png">Drawing board</li>
+        <li id="loadTest" i18n="Menu item"><span class="menu-mark"></span><img class="menu-icon" src="img/loadtest.png">Load test</li>
         <li type='separator'></li>
-        <li id="animation"><span class="menu-mark">✔</span><img class="menu-icon" src="img/animate.png">Show animation</li>
+        <li id="animation" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/animate.png">Show animation</li>
         <li type='separator'></li>
-        <li id="autoCorrect"><span class="menu-mark">✔</span><img class="menu-icon" src="img/wrench.png">Auto-correct errors</li>
+        <li id="autoCorrect" i18n="Menu item"><span class="menu-mark">✔</span><img class="menu-icon" src="img/wrench.png">Auto-correct errors</li>
       </ul>
     </li>
     <li>Report
       <ul style="width: 240px;">
-        <li id="costCalculations"><img class="menu-icon" src="img/calculator.png">Cost calculations</li>
-        <li id="loadTestResults"><img class="menu-icon" src="img/loadtestreport.png">Load test results</li>
-        <li id="memberDetails"><img class="menu-icon" src="img/memberreport.png">Member analysis</li>
+        <li id="costCalculations" i18n="Menu item"><img class="menu-icon" src="img/calculator.png">Cost calculations</li>
+        <li id="loadTestResults" i18n="Menu item"><img class="menu-icon" src="img/loadtestreport.png">Load test results</li>
+        <li id="memberDetails" i18n="Menu item"><img class="menu-icon" src="img/memberreport.png">Member analysis</li>
       </ul>
     </li>
     <li>Help
       <ul style="width: 260px;">
-        <li id="howTo"><img class="menu-icon" src="img/help.png">How to design a bridge...</li>
-        <li id="designWindow"><img class="menu-icon" src="img/bridgedesignwindow.png">The bridge design window...</li>
+        <li id="howTo" i18n="Menu item"><img class="menu-icon" src="img/help.png">How to design a bridge...</li>
+        <li id="designWindow" i18n="Menu item"><img class="menu-icon" src="img/bridgedesignwindow.png">The bridge design window...</li>
         <li type='separator'></li>
-        <li id="topics">Help topics...</li>
-        <li id="searchHelp">Search help...</li>
+        <li id="topics" i18n="Menu item">Help topics...</li>
+        <li id="searchHelp" i18n="Menu item">Search help...</li>
         <li type='separator'></li>
-        <li id="tip"><img class="menu-icon" src="img/tipicon.png">Tip of the day...</li>
-        <li id="about"><img class="menu-icon" src="img/appicon.png">About ASCE Bridge Designer...</li>
-        <li id="whatsNew"><img class="menu-icon" src="img/plus.png">What's new?</li>
+        <li id="tip" i18n="Menu item"><img class="menu-icon" src="img/tipicon.png">Tip of the day...</li>
+        <li id="about" i18n="Menu item"><img class="menu-icon" src="img/appicon.png">About ASCE Bridge Designer...</li>
+        <li id="whatsNew" i18n="Menu item"><img class="menu-icon" src="img/plus.png">What's new?</li>
       </ul>
     </li>
   </ul>
-  
 </jqxMenu>

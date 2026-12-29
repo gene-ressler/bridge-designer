@@ -407,17 +407,33 @@ export class AnalysisService {
 
   public static getStatusIcon(status: AnalysisStatus, useSmall?: boolean): { src: string; title: string } {
     const small = useSmall ? 'small' : '';
+    // prettier-ignore
     switch (status) {
       case AnalysisStatus.PASSES:
-        return { src: `img/good${small}.png`, title: 'The design passed its last test.' };
+        return {
+          src: `img/good${small}.png`,
+          title: $localize`:Status icon tip text:The design passed its last test.`,
+        };
       case AnalysisStatus.FAILS_LOAD_TEST:
-        return { src: `img/bad${small}.png`, title: 'The design failed its last test.' };
+        return {
+          src: `img/bad${small}.png`,
+          title: $localize`:Status icon tip text:The design failed its last test.`,
+        };
       case AnalysisStatus.FAILS_SLENDERNESS:
-        return { src: `img/bad${small}.png`, title: 'Some members that are too slender.' };
+        return {
+          src: `img/bad${small}.png`,
+          title: $localize`:Status icon tip text:Some members that are too slender.`,
+        };
       case AnalysisStatus.UNSTABLE:
-        return { src: `img/bad${small}.png`, title: 'The design is unstable.' };
+        return {
+          src: `img/bad${small}.png`,
+          title: $localize`:Status icon tip text:The design is unstable.`,
+        };
       default:
-        return { src: `img/working${small}.png`, title: "The design hasn't been analyzed." };
+        return {
+          src: `img/working${small}.png`,
+          title: $localize`:Status icon tip text:The design hasn't been analyzed.`,
+        };
     }
   }
 

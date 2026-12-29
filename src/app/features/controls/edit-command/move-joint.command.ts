@@ -20,7 +20,9 @@ export class MoveJointCommand extends EditCommand {
     private readonly bridge: BridgeModel,
     private readonly memberSplitter: MemberSplitter,
   ) {
-    super(`Move joint to (${toJoint.x}, ${toJoint.y})`);
+    super(
+      $localize`:Undo/redo list item:Move joint to (${toJoint.x}:jointXCoordinate:, ${toJoint.y}:jointYCoordinate:)`,
+    );
   }
 
   public static create(
