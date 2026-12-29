@@ -73,42 +73,43 @@ export class ToolbarAComponent implements AfterViewInit {
   }
 
   initTools(_type?: string, index?: number, tool?: any, _menuToolInitialization?: boolean): any {
+    // prettier-ignore
     switch (index) {
       case Tools.NEW:
-        WidgetHelper.initToolbarImgButton('Make new bridge', 'img/new.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Make new bridge`, 'img/new.png', tool);
         break;
       case Tools.OPEN:
-        WidgetHelper.initToolbarImgButton('Open an existing bridge', 'img/open.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Open an existing bridge`, 'img/open.png', tool);
         break;
       case Tools.SAVE:
-        WidgetHelper.initToolbarImgButton('Save current bridge', 'img/save.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Save current bridge`, 'img/save.png', tool);
         break;
       case Tools.PRINT:
-        WidgetHelper.initToolbarImgButton('Print current bridge', 'img/print.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Print current bridge`, 'img/print.png', tool);
         break;
       case Tools.PRINT_3D:
-        WidgetHelper.initToolbarImgButton('Export OBJ file to 3d print', 'img/print3d.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Export OBJ file to 3d print`, 'img/print3d.png', tool);
         break;
       case Tools.DESIGN:
-        WidgetHelper.initToolbarImgToggleButton('Design bridge', 'img/design.png', tool, {
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Design bridge`, 'img/design.png', tool, {
           toggled: true,
           disabled: true,
         });
         break;
       case Tools.LOAD_TEST:
-        WidgetHelper.initToolbarImgToggleButton('Run a load test', 'img/loadtest.png', tool, { disabled: true });
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Run a load test`, 'img/loadtest.png', tool, { disabled: true });
         break;
       case Tools.SELECT_ALL:
-        WidgetHelper.initToolbarImgButton('Select all', 'img/selectall.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Select all`, 'img/selectall.png', tool);
         break;
       case Tools.DELETE:
-        WidgetHelper.initToolbarImgButton('Delete selection', 'img/delete.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Delete selection`, 'img/delete.png', tool);
         break;
       case Tools.UNDO:
-        WidgetHelper.initToolbarImgButton('Undo changes', 'img/undo.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Undo changes`, 'img/undo.png', tool, true);
         break;
       case Tools.UNDO_MULTIPLE:
-        WidgetHelper.initToolbarImgToggleButton('Undo multiple changes', 'img/drop.png', tool, { disabled: true });
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Undo multiple changes`, 'img/drop.png', tool, { disabled: true });
         const undoDropdown = UndoRedoDropdownComponent.appendDropdownTool(tool);
         const undoComponentRef = this.componentService.load(UndoRedoDropdownComponent, undoDropdown);
         undoComponentRef.setInput('operation', 'Undo');
@@ -116,10 +117,10 @@ export class ToolbarAComponent implements AfterViewInit {
         undoComponentRef.instance.initialize(tool, this.undoManagerService.done);
         break;
       case Tools.REDO:
-        WidgetHelper.initToolbarImgButton('Redo undone changes', 'img/redo.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Redo undone changes`, 'img/redo.png', tool, true);
         break;
       case Tools.REDO_MULTIPLE:
-        WidgetHelper.initToolbarImgToggleButton('Redo multiple changes', 'img/drop.png', tool, { disabled: true });
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Redo multiple changes`, 'img/drop.png', tool, { disabled: true });
         const redoDropdown = UndoRedoDropdownComponent.appendDropdownTool(tool);
         const redoComponentRef = this.componentService.load(UndoRedoDropdownComponent, redoDropdown);
         redoComponentRef.setInput('operation', 'Redo');
@@ -130,28 +131,28 @@ export class ToolbarAComponent implements AfterViewInit {
         this.componentService.load(IterationIndicatorComponent, tool[0]);
         break;
       case Tools.BACK_ITERATION:
-        WidgetHelper.initToolbarImgButton('To previous iteration', 'img/left.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:To previous iteration`, 'img/left.png', tool, true);
         break;
       case Tools.FORWARD_ITERATION:
-        WidgetHelper.initToolbarImgButton('To next iteration', 'img/right.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:To next iteration`, 'img/right.png', tool, true);
         break;
       case Tools.GOTO_ITERATION:
-        WidgetHelper.initToolbarImgButton('Choose a previous iteration', 'img/goto.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Choose a previous iteration`, 'img/goto.png', tool);
         break;
       case Tools.COST:
         this.componentService.load(CostIndicatorComponent, tool[0]);
         break;
       case Tools.COST_REPORT:
-        WidgetHelper.initToolbarImgButton('Show cost details', 'img/calculator.png', tool);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Show cost details`, 'img/calculator.png', tool);
         break;
       case Tools.STATUS:
         this.componentService.load(StatusIndicatorComponent, tool[0]);
         break;
       case Tools.LOAD_TEST_REPORT:
-        WidgetHelper.initToolbarImgButton('Show load test details', 'img/loadtestreport.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Show load test details`, 'img/loadtestreport.png', tool, true);
         break;
       case Tools.MEMBER_DETAILS_REPORT:
-        WidgetHelper.initToolbarImgButton('Show member analysis', 'img/memberreport.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Show member analysis`, 'img/memberreport.png', tool, true);
         break;
       case Tools.DEBUG_DISPLAY:
         this.componentService.load(DebugDisplayComponent, tool[0]);

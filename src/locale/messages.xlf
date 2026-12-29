@@ -389,7 +389,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="6647970824549624289">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:16</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Update material of member {{list}}</source>
@@ -398,7 +398,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="3351070871285277092">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:17</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Update material of members {{list}}</source>
@@ -407,7 +407,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="144395293304457104">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:18</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis</note>
       </notes>
       <segment>
         <source>Update material of members {{prefix}}, … {{suffix}}</source>
@@ -425,7 +425,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="8687977526838776818">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:23</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Up-size member {{list}}</source>
@@ -434,7 +434,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="4525778822331328673">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:24</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Up-size members {{list}}</source>
@@ -443,7 +443,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="3426403725081527868">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:25</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis</note>
       </notes>
       <segment>
         <source>Up-size members {{prefix}}, … {{suffix}}</source>
@@ -461,7 +461,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="6712482394104632136">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:30</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Down-size member {{list}}</source>
@@ -470,7 +470,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="3919605801799237810">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:31</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Down-size members {{list}}</source>
@@ -479,10 +479,19 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="6156143419090599805">
       <notes>
         <note category="location">src/app/features/controls/edit-command/change-members.command.ts:32</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis</note>
       </notes>
       <segment>
         <source>Down-size members {{prefix}}, … {{suffix}}</source>
+      </segment>
+    </unit>
+    <unit id="5148575503681399544">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/delete-joint.command.ts:22</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Delete joint at (<ph id="0" equiv="jointXCoordinate" disp="joint.x"/>, <ph id="1" equiv="jointYCoordinate" disp="joint.y"/>)</source>
       </segment>
     </unit>
     <unit id="4522126822651023664">
@@ -497,7 +506,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="5412782242755966753">
       <notes>
         <note category="location">src/app/features/controls/edit-command/delete-members.command.ts:17</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Delete member {{list}}</source>
@@ -506,7 +515,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="4351332727591071659">
       <notes>
         <note category="location">src/app/features/controls/edit-command/delete-members.command.ts:18</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholder {{list}}, only the preceding text</note>
       </notes>
       <segment>
         <source>Delete members {{list}}</source>
@@ -515,10 +524,793 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="1076122823423596650">
       <notes>
         <note category="location">src/app/features/controls/edit-command/delete-members.command.ts:19</note>
-        <note category="description">Undo/redo list item</note>
+        <note category="description">Undo/redo list item; don&apos;t translate placeholders {{prefix}} and {{suffix}}, only the text and ellipsis</note>
       </notes>
       <segment>
         <source>Delete members {{prefix}}, … {{suffix}}</source>
+      </segment>
+    </unit>
+    <unit id="1710486331612948125">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/move-joint.command.ts:24</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Move joint to (<ph id="0" equiv="jointXCoordinate" disp="toJoint.x"/>, <ph id="1" equiv="jointYCoordinate" disp="toJoint.y"/>)</source>
+      </segment>
+    </unit>
+    <unit id="79842926517783398">
+      <notes>
+        <note category="location">src/app/features/controls/edit-command/move-labels.command.ts:18</note>
+        <note category="description">Undo/redo list item</note>
+      </notes>
+      <segment>
+        <source>Move labels to height <ph id="0" equiv="labelYCoordinate" disp="yTo.toFixed(2)"/></source>
+      </segment>
+    </unit>
+    <unit id="6153681892717977761">
+      <notes>
+        <note category="location">src/app/features/controls/iteration-indicator/iteration-indicator.component.html:8,10</note>
+        <note category="description">Toolbar text: labeled design iteration number</note>
+      </notes>
+      <segment>
+        <source> Iteration <ph id="0" equiv="INTERPOLATION" disp="{{ bridgeService.bridge.iterationNumber }}"/>
+</source>
+      </segment>
+    </unit>
+    <unit id="8895254923410850978">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:17,18</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/new.png&quot;&gt;"/>New design...</source>
+      </segment>
+    </unit>
+    <unit id="7807861586674389048">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:19,20</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/open.png&quot;&gt;"/>Open...</source>
+      </segment>
+    </unit>
+    <unit id="7172134969424396084">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:20,21</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/save.png&quot;&gt;"/>Save</source>
+      </segment>
+    </unit>
+    <unit id="2509477110633704211">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:21,22</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/saveas.gif&quot;&gt;"/>Save as...</source>
+      </segment>
+    </unit>
+    <unit id="3935250165996551812">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:23,24</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/loadsample.png&quot;&gt;"/>Open sample design...</source>
+      </segment>
+    </unit>
+    <unit id="1551056593323913572">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:24,25</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/loadtemplate.png&quot;&gt;"/>Load template...</source>
+      </segment>
+    </unit>
+    <unit id="3181600517986279742">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:26,27</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/print.png&quot;&gt;"/>Print...</source>
+      </segment>
+    </unit>
+    <unit id="8249954020502320427">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:27,28</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/print3d.png&quot;&gt;"/>Export OBJ to 3d print...</source>
+      </segment>
+    </unit>
+    <unit id="733319234927678801">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:32,33</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/selectall.png&quot;&gt;"/>Select all</source>
+      </segment>
+    </unit>
+    <unit id="5466140473181818731">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:33,34</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/delete.png&quot;&gt;"/>Delete</source>
+      </segment>
+    </unit>
+    <unit id="6646073726779051519">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:35,36</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/undo.png&quot;&gt;"/>Undo</source>
+      </segment>
+    </unit>
+    <unit id="5058406712187888664">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:36,37</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/redo.png&quot;&gt;"/>Redo</source>
+      </segment>
+    </unit>
+    <unit id="6291377551683396931">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:38,39</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/left.png&quot;&gt;"/>Go back</source>
+      </segment>
+    </unit>
+    <unit id="6230187503760527421">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:39,40</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/right.png&quot;&gt;"/>Go forward</source>
+      </segment>
+    </unit>
+    <unit id="3061660309883570565">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:40,41</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/goto.png&quot;&gt;"/>Go to iteration...</source>
+      </segment>
+    </unit>
+    <unit id="2973617413609619618">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:42,43</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/sizeup.png&quot;&gt;"/>Upsize members</source>
+      </segment>
+    </unit>
+    <unit id="5693534381232306752">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:43,44</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/sizedown.png&quot;&gt;"/>Downsize members</source>
+      </segment>
+    </unit>
+    <unit id="8143630237881133537">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:45,46</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/sessionstate.png&quot;&gt;"/>Remember my work</source>
+      </segment>
+    </unit>
+    <unit id="382626254713784142">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:50,51</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/tools.png&quot;&gt;"/>Tools</source>
+      </segment>
+    </unit>
+    <unit id="7566289362279220472">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:51,52</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/animationctls.png&quot;&gt;"/>Animation settings</source>
+      </segment>
+    </unit>
+    <unit id="141919704806282864">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:52,53</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/memtable.png&quot;&gt;"/>Member list</source>
+      </segment>
+    </unit>
+    <unit id="5452515705186336482">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:53,54</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/rulers.png&quot;&gt;"/>Rulers</source>
+      </segment>
+    </unit>
+    <unit id="2204606816649051882">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:54,55</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/titleblk.png&quot;&gt;"/>Title block</source>
+      </segment>
+    </unit>
+    <unit id="8014195113006529533">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:55,56</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/numbers.png&quot;&gt;"/>Member numbers</source>
+      </segment>
+    </unit>
+    <unit id="8935301481231350956">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:56,57</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/guides.png&quot;&gt;"/>Guides</source>
+      </segment>
+    </unit>
+    <unit id="877821171777968795">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:57,58</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/template.png&quot;&gt;"/>Template</source>
+      </segment>
+    </unit>
+    <unit id="1409065818834608186">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:59,60</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/coarsegrid.png&quot;&gt;"/>Coarse grid</source>
+      </segment>
+    </unit>
+    <unit id="5270878721372050587">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:60,61</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/mediumgrid.png&quot;&gt;"/>Medium grid</source>
+      </segment>
+    </unit>
+    <unit id="5825451992172913644">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:61,62</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/finegrid.png&quot;&gt;"/>Fine grid</source>
+      </segment>
+    </unit>
+    <unit id="7716213636765768528">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:66,67</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/joint.png&quot;&gt;"/>Joints</source>
+      </segment>
+    </unit>
+    <unit id="1086551641089427278">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:67,68</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/member.png&quot;&gt;"/>Members</source>
+      </segment>
+    </unit>
+    <unit id="6260687973359135843">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:68,69</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/arrow.png&quot;&gt;"/>Select</source>
+      </segment>
+    </unit>
+    <unit id="1732461426926926431">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:69,70</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/eraser.png&quot;&gt;"/>Erase</source>
+      </segment>
+    </unit>
+    <unit id="5537828321789731767">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:74,75</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/design.png&quot;&gt;"/>Drawing board</source>
+      </segment>
+    </unit>
+    <unit id="1539223563026831229">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:75,76</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;"></pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/loadtest.png&quot;&gt;"/>Load test</source>
+      </segment>
+    </unit>
+    <unit id="8119216410954547229">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:77,78</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/animate.png&quot;&gt;"/>Show animation</source>
+      </segment>
+    </unit>
+    <unit id="1584997708146825075">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:79,80</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;menu-mark&quot;&gt;" dispEnd="&lt;/span&gt;">✔</pc><ph id="1" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/wrench.png&quot;&gt;"/>Auto-correct errors</source>
+      </segment>
+    </unit>
+    <unit id="6662930059192881488">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:84,85</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/calculator.png&quot;&gt;"/>Cost calculations</source>
+      </segment>
+    </unit>
+    <unit id="3591431705191906269">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:85,86</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/loadtestreport.png&quot;&gt;"/>Load test results</source>
+      </segment>
+    </unit>
+    <unit id="3655043902580397920">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:86,87</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/memberreport.png&quot;&gt;"/>Member analysis</source>
+      </segment>
+    </unit>
+    <unit id="7738948552021801586">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:91,92</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/help.png&quot;&gt;"/>How to design a bridge...</source>
+      </segment>
+    </unit>
+    <unit id="8761561166568629252">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:92,93</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/bridgedesignwindow.png&quot;&gt;"/>The bridge design window...</source>
+      </segment>
+    </unit>
+    <unit id="4762173954704788328">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:94,95</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source>Help topics...</source>
+      </segment>
+    </unit>
+    <unit id="6673615996281015768">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:95,96</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source>Search help...</source>
+      </segment>
+    </unit>
+    <unit id="1033163722906574170">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:97,98</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/tipicon.png&quot;&gt;"/>Tip of the day...</source>
+      </segment>
+    </unit>
+    <unit id="5014200172414083484">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:98,99</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/appicon.png&quot;&gt;"/>About ASCE Bridge Designer...</source>
+      </segment>
+    </unit>
+    <unit id="5884858913101115002">
+      <notes>
+        <note category="location">src/app/features/controls/menus/menus.component.html:99,100</note>
+        <note category="description">Menu item</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="TAG_IMG" type="image" disp="&lt;img class=&quot;menu-icon&quot; src=&quot;img/plus.png&quot;&gt;"/>What&apos;s new?</source>
+      </segment>
+    </unit>
+    <unit id="3192366912777304385">
+      <notes>
+        <note category="location">src/app/features/controls/status-indicator/status-indicator.component.ts:50</note>
+        <note category="description">Status icon tip text</note>
+      </notes>
+      <segment>
+        <source>The design changed since last tested.</source>
+      </segment>
+    </unit>
+    <unit id="8226364161424992512">
+      <notes>
+        <note category="location">src/app/features/controls/tool-selector/tool-selector.component.ts:73</note>
+        <note category="description">Tools palette button tip text</note>
+      </notes>
+      <segment>
+        <source>Add joints</source>
+      </segment>
+    </unit>
+    <unit id="1589749564133337410">
+      <notes>
+        <note category="location">src/app/features/controls/tool-selector/tool-selector.component.ts:74</note>
+        <note category="description">Tools palette button tip text</note>
+      </notes>
+      <segment>
+        <source>Add members</source>
+      </segment>
+    </unit>
+    <unit id="7153480788040169311">
+      <notes>
+        <note category="location">src/app/features/controls/tool-selector/tool-selector.component.ts:75</note>
+        <note category="description">Tools palette button tip text</note>
+      </notes>
+      <segment>
+        <source>Select joints and members</source>
+      </segment>
+    </unit>
+    <unit id="5338255436283039031">
+      <notes>
+        <note category="location">src/app/features/controls/tool-selector/tool-selector.component.ts:76</note>
+        <note category="description">Tools palette button tip text</note>
+      </notes>
+      <segment>
+        <source>Erase joints and members</source>
+      </segment>
+    </unit>
+    <unit id="4063936179265277124">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:79</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Make new bridge</source>
+      </segment>
+    </unit>
+    <unit id="6447696028608707926">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:82</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Open an existing bridge</source>
+      </segment>
+    </unit>
+    <unit id="3661661350940024620">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:85</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Save current bridge</source>
+      </segment>
+    </unit>
+    <unit id="8358460752346212241">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:88</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Print current bridge</source>
+      </segment>
+    </unit>
+    <unit id="6086643066950344927">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:91</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Export OBJ file to 3d print</source>
+      </segment>
+    </unit>
+    <unit id="11946809409910861">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:94</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Design bridge</source>
+      </segment>
+    </unit>
+    <unit id="2564657068866524244">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:100</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Run a load test</source>
+      </segment>
+    </unit>
+    <unit id="1494518490116523821">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:103</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Select all</source>
+      </segment>
+    </unit>
+    <unit id="553106586118991428">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:106</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Delete selection</source>
+      </segment>
+    </unit>
+    <unit id="4194876199597412112">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:109</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Undo changes</source>
+      </segment>
+    </unit>
+    <unit id="768800461811363900">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:112</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Undo multiple changes</source>
+      </segment>
+    </unit>
+    <unit id="3131963043252617322">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:120</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Redo undone changes</source>
+      </segment>
+    </unit>
+    <unit id="1101273704762336196">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:123</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Redo multiple changes</source>
+      </segment>
+    </unit>
+    <unit id="2791867335825824244">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:134</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>To previous iteration</source>
+      </segment>
+    </unit>
+    <unit id="6576453935127514399">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:137</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>To next iteration</source>
+      </segment>
+    </unit>
+    <unit id="2677635450272100607">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:140</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Choose a previous iteration</source>
+      </segment>
+    </unit>
+    <unit id="8673026709562785784">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:146</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Show cost details</source>
+      </segment>
+    </unit>
+    <unit id="9080566261644547292">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:152</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Show load test details</source>
+      </segment>
+    </unit>
+    <unit id="1801382891832555436">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:155</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Show member analysis</source>
+      </segment>
+    </unit>
+    <unit id="7140681919281888080">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:58</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Upsize selected members</source>
+      </segment>
+    </unit>
+    <unit id="2615067419186988308">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:61</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Downsize selected members</source>
+      </segment>
+    </unit>
+    <unit id="6686735510691167794">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:64</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Show/hide member numbers</source>
+      </segment>
+    </unit>
+    <unit id="7141848095151471997">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:67</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Show/hide drawing guides</source>
+      </segment>
+    </unit>
+    <unit id="7723071972070880538">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:70</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Show/hide template</source>
+      </segment>
+    </unit>
+    <unit id="1001492527047286924">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:73</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Use coarse drawing grid</source>
+      </segment>
+    </unit>
+    <unit id="1619161357429207363">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:78</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Use medium drawing grid</source>
+      </segment>
+    </unit>
+    <unit id="5411425037240613469">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:81</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Use fine drawing grid</source>
+      </segment>
+    </unit>
+    <unit id="3922338095999011990">
+      <notes>
+        <note category="location">src/app/features/controls/toolbar-b/toolbar-b.component.ts:84</note>
+        <note category="description">Toolbar button tip text</note>
+      </notes>
+      <segment>
+        <source>Hide member table</source>
+      </segment>
+    </unit>
+    <unit id="3180812269925909809">
+      <notes>
+        <note category="location">src/app/features/controls/undo-redo-dropdown/undo-redo-dropdown.component.ts:103</note>
+        <note category="description">Button text: cancel current dialog</note>
+        <note category="meaning">cancel button</note>
+      </notes>
+      <segment>
+        <source>Cancel</source>
+      </segment>
+    </unit>
+    <unit id="9150259123666737470">
+      <notes>
+        <note category="location">src/app/features/controls/undo-redo-dropdown/undo-redo-dropdown.component.ts:110</note>
+      </notes>
+      <segment>
+        <source>command</source>
+      </segment>
+    </unit>
+    <unit id="6245389503324784803">
+      <notes>
+        <note category="location">src/app/features/controls/undo-redo-dropdown/undo-redo-dropdown.component.ts:110</note>
+      </notes>
+      <segment>
+        <source>commands</source>
+      </segment>
+    </unit>
+    <unit id="3770471113888530293">
+      <notes>
+        <note category="location">src/app/features/controls/undo-redo-dropdown/undo-redo-dropdown.component.ts:111</note>
+        <note category="description">Undo/redo list prompt item; examples - Undo 3 commands - Undo 1 command</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="stringUndoOrRedo" disp="this.operation"/> <ph id="1" equiv="commandCount" disp="index + 1"/> <ph id="2" equiv="stringCommandOrCommands" disp="commandOrCommands"/></source>
       </segment>
     </unit>
     <unit id="6522843353956069269">
@@ -890,6 +1682,51 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
       </notes>
       <segment>
         <source>Next &gt;&gt;</source>
+      </segment>
+    </unit>
+    <unit id="1434018974456787980">
+      <notes>
+        <note category="location">src/app/shared/services/analysis.service.ts:415</note>
+        <note category="description">Status icon tip text</note>
+      </notes>
+      <segment>
+        <source>The design passed its last test.</source>
+      </segment>
+    </unit>
+    <unit id="5706351290798938729">
+      <notes>
+        <note category="location">src/app/shared/services/analysis.service.ts:420</note>
+        <note category="description">Status icon tip text</note>
+      </notes>
+      <segment>
+        <source>The design failed its last test.</source>
+      </segment>
+    </unit>
+    <unit id="8876327915675380857">
+      <notes>
+        <note category="location">src/app/shared/services/analysis.service.ts:425</note>
+        <note category="description">Status icon tip text</note>
+      </notes>
+      <segment>
+        <source>Some members that are too slender.</source>
+      </segment>
+    </unit>
+    <unit id="6287047170090946098">
+      <notes>
+        <note category="location">src/app/shared/services/analysis.service.ts:430</note>
+        <note category="description">Status icon tip text</note>
+      </notes>
+      <segment>
+        <source>The design is unstable.</source>
+      </segment>
+    </unit>
+    <unit id="8140135953067133355">
+      <notes>
+        <note category="location">src/app/shared/services/analysis.service.ts:435</note>
+        <note category="description">Status icon tip text</note>
+      </notes>
+      <segment>
+        <source>The design hasn&apos;t been analyzed.</source>
       </segment>
     </unit>
   </file>

@@ -49,38 +49,39 @@ export class ToolbarBComponent implements AfterViewInit {
   }
 
   initTools(_type?: string, index?: number, tool?: any, _menuToolInitialization?: boolean) {
+    // prettier-ignore
     switch (index) {
       case Tools.INVENTORY_SELECTOR:
         this.componentService.load(InventorySelectorComponent, tool[0]);
         break;
       case Tools.SIZE_UP:
-        WidgetHelper.initToolbarImgButton('Upsize selected members', 'img/sizeup.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Upsize selected members`, 'img/sizeup.png', tool, true);
         break;
       case Tools.SIZE_DOWN:
-        WidgetHelper.initToolbarImgButton('Downsize selected members', 'img/sizedown.png', tool, true);
+        WidgetHelper.initToolbarImgButton($localize`:Toolbar button tip text:Downsize selected members`, 'img/sizedown.png', tool, true);
         break;
       case Tools.MEMBER_NUMBERS:
-        WidgetHelper.initToolbarImgToggleButton('Show/hide member numbers', 'img/numbers.png', tool);
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Show/hide member numbers`, 'img/numbers.png', tool);
         break;
       case Tools.GUIDES:
-        WidgetHelper.initToolbarImgToggleButton('Show/hide drawing guides', 'img/guides.png', tool);
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Show/hide drawing guides`, 'img/guides.png', tool);
         break;
       case Tools.TEMPLATE:
-        WidgetHelper.initToolbarImgToggleButton('Show/hide template', 'img/template.png', tool, { toggled: true });
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Show/hide template`, 'img/template.png', tool, { toggled: true });
         break;
       case Tools.COARSE_GRID:
-        WidgetHelper.initToolbarImgToggleButton('Use coarse drawing grid', 'img/coarsegrid.png', tool, {
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Use coarse drawing grid`, 'img/coarsegrid.png', tool, {
           toggled: true,
         });
         break;
       case Tools.MEDIUM_GRID:
-        WidgetHelper.initToolbarImgToggleButton('Use medium drawing grid', 'img/mediumgrid.png', tool);
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Use medium drawing grid`, 'img/mediumgrid.png', tool);
         break;
       case Tools.FINE_GRID:
-        WidgetHelper.initToolbarImgToggleButton('Use fine drawing grid', 'img/finegrid.png', tool);
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Use fine drawing grid`, 'img/finegrid.png', tool);
         break;
       case Tools.MEMBER_TABLE:
-        WidgetHelper.initToolbarImgToggleButton('Hide member table', 'img/close.png', tool, {
+        WidgetHelper.initToolbarImgToggleButton($localize`:Toolbar button tip text:Hide member table`, 'img/close.png', tool, {
           toggled: true,
           height: 16,
         });

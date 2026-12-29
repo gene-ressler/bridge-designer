@@ -10,11 +10,11 @@ import { EditCommand, EditCommandPlaceholder } from '../../../shared/classes/edi
 import { EventOrigin, EventInfo } from '../../../shared/services/event-broker.service';
 
 @Component({
-    selector: 'undo-redo-dropdown',
-    imports: [jqxListBoxModule, jqxWindowModule],
-    templateUrl: './undo-redo-dropdown.component.html',
-    styleUrl: './undo-redo-dropdown.component.css',
-    changeDetection: ChangeDetectionStrategy.OnPush
+  selector: 'undo-redo-dropdown',
+  imports: [jqxListBoxModule, jqxWindowModule],
+  templateUrl: './undo-redo-dropdown.component.html',
+  styleUrl: './undo-redo-dropdown.component.css',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class UndoRedoDropdownComponent implements AfterViewInit {
   private static readonly CANCEL_ITEM: EditCommand = new EditCommandPlaceholder('Cancel');
@@ -99,9 +99,16 @@ export class UndoRedoDropdownComponent implements AfterViewInit {
   }
 
   handleMouseoverItem(index: number) {
-    const toastIndex = this.commandList.length - 1;
-    const prompt = index < toastIndex ? `${this.operation} ${index + 1} command${index === 0 ? '' : 's'}` : 'Cancel';
-    this.listBox.updateAt({ label: prompt }, toastIndex);
+    const promptIndex = this.commandList.length - 1;
+    const cancelText = $localize`:cancel button|Button text\: cancel current dialog:Cancel`;
+    const prompt = index == promptIndex ? cancelText : this.getUndoRedoPrompt(index);
+    this.listBox.updateAt({ label: prompt }, promptIndex);
+  }
+
+  /** Constructs undo/redo prompts. */
+  private getUndoRedoPrompt(index: number): string {
+    const commandOrCommands = index === 0 ? $localize`command` : $localize`commands`;
+    return $localize`:Undo/redo list prompt item; examples - Undo 3 commands - Undo 1 command:${this.operation}:stringUndoOrRedo: ${index + 1}:commandCount: ${commandOrCommands}:stringCommandOrCommands:`;
   }
 
   @HostListener('document:mousedown')
