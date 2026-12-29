@@ -9,7 +9,12 @@
   [height]="500"
   (onOpen)="handleDialogOpen()"
 >
-  <div class="header">Cost calculations</div>
+  <div
+    class="header"
+    i18n="Dialog title"
+  >
+    Cost calculations
+  </div>
   <div>
     <div class="scroller">
       <table
@@ -18,11 +23,16 @@
       >
         <thead class="table-header">
           <tr>
-            <th>Type of cost</th>
-            <th colspan="4">Item</th>
-            <th>Calculations</th>
+            <th i18n="Cost report table column title">Type of cost</th>
+            <th
+              colspan="4"
+              i18n="Cost report table column title"
+            >
+              Item
+            </th>
+            <th i18n="Cost report table column title">Calculations</th>
             <th></th>
-            <th>Cost</th>
+            <th i18n="Cost report table column title">Cost</th>
           </tr>
         </thead>
         <tbody class="table-body">
@@ -30,11 +40,13 @@
             <tr>
               <td>
                 @if ($first) {
-                  Material cost (M)
+                  <ng-container i18n="Cost report table row title; M is used in formula for total cost"
+                    >Material cost (M)</ng-container
+                  >
                 }
               </td>
               <td colspan="4">{{ item.material.name }} {{ item.section.name.toLowerCase() }}</td>
-              <td>
+              <td i18n="Cost report table material cost calculation; '×' is multiplication symbol">
                 ({{ item.memberKg | fixed }} kg) × ({{ item.material.getCostPerKg(item.section) | currency }} per kg) ×
                 (2 trusses)
               </td>
@@ -43,9 +55,9 @@
             </tr>
           }
           <tr>
-            <td>Connection cost (C)</td>
+            <td i18n="Cost report table row title; C is used in formula for total cost">Connection cost (C)</td>
             <td colspan="4"></td>
-            <td>
+            <td i18n="Cost report table connection cost calculation">
               ({{ bridgeCosts.connectionCount }} joints) × ({{ bridgeCosts.connectionFee | currency }} per joint) × (2
               trusses)
             </td>
@@ -56,23 +68,39 @@
             <tr>
               <td>
                 @if ($first) {
-                  Product cost (P)
+                  <ng-container i18n="Cost report table row title; P is used in formula for total cost"
+                    >Product cost (P)</ng-container
+                  >
                 }
               </td>
               <!-- Following 3 columns cover colspan of other rows. -->
               <td class="numeric">{{ item.count }}</td>
               <td class="shrink-to-fit">—</td>
               <td>{{ item.material.name }} {{ item.shape.section.name.toLowerCase() }}</td>
-              <td>{{ item.shape.name }}mm</td>
-              <td>({{ bridgeCosts.productFee | currency }} per product)</td>
+              <td>
+                {{ item.shape.name }}<ng-container i18n="millimeters|Abbreviation for millimeters">mm</ng-container>
+              </td>
+              <td
+                i18n="
+                  Cost report table price per product, i.e. combination of material, cross-section, and size; parens are
+                  to match other table entries
+                "
+              >
+                ({{ bridgeCosts.productFee | currency }} per product)
+              </td>
               <td class="shrink-to-fit">=</td>
               <td class="numeric">{{ bridgeCosts.productFee | currency }}</td>
             </tr>
           }
           <tr>
-            <td>Site cost (S)</td>
-            <td colspan="4">Deck cost</td>
-            <td>
+            <td i18n="Cost report table row title; S is used in formula for total cost">Site cost (S)</td>
+            <td
+              colspan="4"
+              i18n="Cost report table subcategory of site cost"
+            >
+              Deck cost
+            </td>
+            <td i18n="Cost report table deck cost calculation">
               ({{ siteCosts.panelCount }} each 4-meter panels) × ({{ siteCosts.deckCostRate | currency }} per panel)
             </td>
             <td class="shrink-to-fit">=</td>
@@ -80,8 +108,13 @@
           </tr>
           <tr>
             <td></td>
-            <td colspan="4">Excavation cost</td>
-            <td>
+            <td
+              colspan="4"
+              i18n="Cost report table subcategory of site cost"
+            >
+              Excavation cost
+            </td>
+            <td i18n="Cost report table excavation cost calculation">
               ({{ siteCosts.excavationVolume | count }} cubic meters) × ({{ siteCosts.excavationCostRate | currency }}
               per cubic meter)
             </td>
@@ -90,8 +123,13 @@
           </tr>
           <tr>
             <td></td>
-            <td colspan="4">Abutment cost</td>
-            <td>
+            <td
+              colspan="4"
+              i18n="Cost report table subcategory of site cost"
+            >
+              Abutment cost
+            </td>
+            <td i18n="Cost report table abutment cost calculation">
               ({{ siteCosts.abutmentCount }} {{ siteCosts.abutmentType }} abutments) × ({{
                 siteCosts.abutmentCostRate | currency
               }}
@@ -102,12 +140,19 @@
           </tr>
           <tr>
             <td></td>
-            <td colspan="4">Pier cost</td>
+            <td
+              colspan="4"
+              i18n="Cost report table subcategory of site cost"
+            >
+              Pier cost
+            </td>
             <td>
               @if (siteCosts.isPier) {
-                (1 each {{ siteCosts.pierHeight }} meter pier)
+                <ng-container i18n="Cost report table pier description for cost calculation"
+                  >(1 each {{ siteCosts.pierHeight }} meter pier)</ng-container
+                >
               } @else {
-                No pier
+                <ng-container i18n="Cost report table pier description for cost calculation">No pier</ng-container>
               }
             </td>
             <td class="shrink-to-fit">=</td>
@@ -115,17 +160,29 @@
           </tr>
           <tr>
             <td></td>
-            <td colspan="4">Anchorage cost</td>
+            <td
+              colspan="4"
+              i18n="Cost report table subcategory of site cost"
+            >
+              Anchorage cost
+            </td>
             <td>
               @switch (siteCosts.anchorageCount) {
                 @case (0) {
-                  No anchorage
+                  <ng-container i18n="Cost report table anchorage description for cost calculation"
+                    >No anchorage</ng-container
+                  >
                 }
                 @case (1) {
-                  (1 anchorage) @ {{ siteCosts.anchorageCost | currency }}
+                  <ng-container i18n="Cost report table single anchorage cost calculation"
+                    >(1 anchorage) @ {{ siteCosts.anchorageCost | currency }}</ng-container
+                  >
                 }
                 @default {
-                  ({{ siteCosts.anchorageCount }} anchorages) × ({{ siteCosts.anchorageCost | currency }} per anchorage)
+                  <ng-container i18n="Cost report table multiple anchorages cost calculation"
+                    >({{ siteCosts.anchorageCount }} anchorages) × ({{ siteCosts.anchorageCost | currency }} per
+                    anchorage)</ng-container
+                  >
                 }
               }
             </td>
@@ -133,9 +190,14 @@
             <td class="numeric">{{ siteCosts.anchorageCost | currency }}</td>
           </tr>
           <tr class="bottom-line">
-            <td>Total cost</td>
-            <td colspan="4">M + C + P + S</td>
-            <td>
+            <td i18n="Cost report table summary row title">Total cost</td>
+            <td
+              colspan="4"
+              i18n="Cost report table summary formula for total cost; must match row titles"
+            >
+              M + C + P + S
+            </td>
+            <td i18n="Cost report table summary row total calculation">
               {{ bridgeCosts.materialCost | currency }} + {{ bridgeCosts.connectionCost | currency }} +
               {{ bridgeCosts.productCost | currency }} +
               {{ siteCosts.totalFixedCost | currency }}
@@ -151,19 +213,19 @@
         (onClick)="handleCopy()"
         [width]="'110px'"
         style="margin-right: 8px"
-        >Copy</jqxButton
+        ><ng-container i18n="copy button|Button text: copy to clipboard">Copy</ng-container></jqxButton
       >
       <jqxButton
         (onClick)="handlePrint()"
         [width]="'110px'"
         style="margin-right: 8px"
-        >Print...</jqxButton
+        ><ng-container i18n="print button|Button text: print">Print...</ng-container></jqxButton
       >
       <jqxButton
         (onClick)="dialog.close()"
         [width]="'110px'"
         style="margin-right: 8px"
-        >Close</jqxButton
+        ><ng-container i18n="close button|ButtonText: close this dialog">Close</ng-container></jqxButton
       >
     </div>
   </div>
