@@ -40,24 +40,26 @@
       />
     </div>
     <div class="designer-name">
-      Designed by:
+      <ng-container i18n="Design view title block entry label">Designed by:</ng-container>
       <input
         #designerNameInput
         style="width: 200px"
         type="text"
         maxlength="40"
+        i18n-placeholder="Design view title block entry placeholder text"
         placeholder="Your name!"
         [(ngModel)]="bridgeService.bridge.designedBy"
       />
     </div>
     <div class="project-id">
-      Project ID:
+      <ng-container i18n="Design view title block entry label">Project ID:</ng-container>
       <span class="scenario-id-text">000{{ bridgeService.bridge.designConditions.tag }}&nbsp;&#8209;&nbsp;</span
       ><input
         #projectIdInput
         style="width: 200px"
         type="text"
         maxlength="40"
+        i18n-placeholder="Design view title block entry placeholder text"
         placeholder="Your project ID!"
         [(ngModel)]="bridgeService.bridge.projectId"
       />

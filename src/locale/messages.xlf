@@ -116,6 +116,8 @@
     <unit id="8723918749923630903">
       <notes>
         <note category="location">src/app/features/about/about-dialog/about-dialog.component.html:112,115</note>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:228,232</note>
+        <note category="location">src/app/features/drafting/member-edit-dialog/member-edit-dialog.component.html:80,83</note>
         <note category="location">src/app/features/tips/tip-dialog/tip-dialog.component.html:216,220</note>
         <note category="description">Button text: close this dialog</note>
         <note category="meaning">close button</note>
@@ -1092,6 +1094,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="1494518490116523821">
       <notes>
         <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:103</note>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:47,49</note>
         <note category="description">Toolbar button tip text</note>
       </notes>
       <segment>
@@ -1101,6 +1104,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="553106586118991428">
       <notes>
         <note category="location">src/app/features/controls/toolbar-a/toolbar-a.component.ts:106</note>
+        <note category="location">src/app/features/drafting/member-edit-dialog/member-edit-dialog.component.html:57,59</note>
         <note category="description">Toolbar button tip text</note>
       </notes>
       <segment>
@@ -1311,6 +1315,490 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
       </notes>
       <segment>
         <source><ph id="0" equiv="stringUndoOrRedo" disp="this.operation"/> <ph id="1" equiv="commandCount" disp="index + 1"/> <ph id="2" equiv="stringCommandOrCommands" disp="commandOrCommands"/></source>
+      </segment>
+    </unit>
+    <unit id="3357468853776481890">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:16,19</note>
+        <note category="description">Dialog title</note>
+      </notes>
+      <segment>
+        <source> Cost calculations </source>
+      </segment>
+    </unit>
+    <unit id="1137541700495389666">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:26,28</note>
+        <note category="description">Cost report table column title</note>
+      </notes>
+      <segment>
+        <source>Type of cost</source>
+      </segment>
+    </unit>
+    <unit id="4468127510205050770">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:31,33</note>
+        <note category="description">Cost report table column title</note>
+      </notes>
+      <segment>
+        <source> Item </source>
+      </segment>
+    </unit>
+    <unit id="2265227758067782673">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:33,35</note>
+        <note category="description">Cost report table column title</note>
+      </notes>
+      <segment>
+        <source>Calculations</source>
+      </segment>
+    </unit>
+    <unit id="2578732368187466916">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:35,38</note>
+        <note category="description">Cost report table column title</note>
+      </notes>
+      <segment>
+        <source>Cost</source>
+      </segment>
+    </unit>
+    <unit id="7441417345022385569">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:44,48</note>
+        <note category="description">Cost report table row title; M is used in formula for total cost</note>
+      </notes>
+      <segment>
+        <source>Material cost (M)</source>
+      </segment>
+    </unit>
+    <unit id="4001412948489738861">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:50,52</note>
+        <note category="description">Cost report table material cost calculation; &apos;×&apos; is multiplication symbol</note>
+      </notes>
+      <segment>
+        <source> (<ph id="0" equiv="INTERPOLATION" disp="{{ item.memberKg | fixed }}"/> kg) × (<ph id="1" equiv="INTERPOLATION_1" disp="{{ item.material.getCostPerKg(item.section) | currency }}"/> per kg) × (2 trusses) </source>
+      </segment>
+    </unit>
+    <unit id="7480865234593649066">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:58,60</note>
+        <note category="description">Cost report table row title; C is used in formula for total cost</note>
+      </notes>
+      <segment>
+        <source>Connection cost (C)</source>
+      </segment>
+    </unit>
+    <unit id="1596036238023825795">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:61,63</note>
+        <note category="description">Cost report table connection cost calculation</note>
+      </notes>
+      <segment>
+        <source> (<ph id="0" equiv="INTERPOLATION" disp="{{ bridgeCosts.connectionCount }}"/> joints) × (<ph id="1" equiv="INTERPOLATION_1" disp="{{ bridgeCosts.connectionFee | currency }}"/> per joint) × (2 trusses) </source>
+      </segment>
+    </unit>
+    <unit id="1471457361444789708">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:72,76</note>
+        <note category="description">Cost report table row title; P is used in formula for total cost</note>
+      </notes>
+      <segment>
+        <source>Product cost (P)</source>
+      </segment>
+    </unit>
+    <unit id="3248344502862127765">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:81,83</note>
+        <note category="description">Abbreviation for millimeters</note>
+        <note category="meaning">millimeters</note>
+      </notes>
+      <segment>
+        <source>mm</source>
+      </segment>
+    </unit>
+    <unit id="4078370399623856532">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:89,90</note>
+        <note category="description">Cost report table price per product, i.e. combination of material, cross-section, and size; parens are
+                  to match other table entries</note>
+      </notes>
+      <segment>
+        <source> (<ph id="0" equiv="INTERPOLATION" disp="{{ bridgeCosts.productFee | currency }}"/> per product) </source>
+      </segment>
+    </unit>
+    <unit id="3800201921692113959">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:96,99</note>
+        <note category="description">Cost report table row title; S is used in formula for total cost</note>
+      </notes>
+      <segment>
+        <source>Site cost (S)</source>
+      </segment>
+    </unit>
+    <unit id="3864041564688002835">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:101,103</note>
+        <note category="description">Cost report table subcategory of site cost</note>
+      </notes>
+      <segment>
+        <source> Deck cost </source>
+      </segment>
+    </unit>
+    <unit id="1796859283700415877">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:104,106</note>
+        <note category="description">Cost report table deck cost calculation</note>
+      </notes>
+      <segment>
+        <source> (<ph id="0" equiv="INTERPOLATION" disp="{{ siteCosts.panelCount }}"/> each 4-meter panels) × (<ph id="1" equiv="INTERPOLATION_1" disp="{{ siteCosts.deckCostRate | currency }}"/> per panel) </source>
+      </segment>
+    </unit>
+    <unit id="9112045353158305070">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:115,117</note>
+        <note category="description">Cost report table subcategory of site cost</note>
+      </notes>
+      <segment>
+        <source> Excavation cost </source>
+      </segment>
+    </unit>
+    <unit id="2301007972691664025">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:118,120</note>
+        <note category="description">Cost report table excavation cost calculation</note>
+      </notes>
+      <segment>
+        <source> (<ph id="0" equiv="INTERPOLATION" disp="{{ siteCosts.excavationVolume | count }}"/> cubic meters) × (<ph id="1" equiv="INTERPOLATION_1" disp="{{ siteCosts.excavationCostRate | currency }}"/> per cubic meter) </source>
+      </segment>
+    </unit>
+    <unit id="2397421961543489731">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:130,132</note>
+        <note category="description">Cost report table subcategory of site cost</note>
+      </notes>
+      <segment>
+        <source> Abutment cost </source>
+      </segment>
+    </unit>
+    <unit id="5047982283147005775">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:133,137</note>
+        <note category="description">Cost report table abutment cost calculation</note>
+      </notes>
+      <segment>
+        <source> (<ph id="0" equiv="INTERPOLATION" disp="{{ siteCosts.abutmentCount }}"/> <ph id="1" equiv="INTERPOLATION_1" disp="{{ siteCosts.abutmentType }}"/> abutments) × (<ph id="2" equiv="INTERPOLATION_2" disp="{{
+                siteCosts.abutmentCostRate | currency
+              }}"/> per abutment) </source>
+      </segment>
+    </unit>
+    <unit id="2173798589816277341">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:147,150</note>
+        <note category="description">Cost report table subcategory of site cost</note>
+      </notes>
+      <segment>
+        <source> Pier cost </source>
+      </segment>
+    </unit>
+    <unit id="7651407555462675049">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:152,153</note>
+        <note category="description">Cost report table pier description for cost calculation</note>
+      </notes>
+      <segment>
+        <source>(1 each <ph id="0" equiv="INTERPOLATION" disp="{{ siteCosts.pierHeight }}"/> meter pier)</source>
+      </segment>
+    </unit>
+    <unit id="6947656683768302263">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:155,158</note>
+        <note category="description">Cost report table pier description for cost calculation</note>
+      </notes>
+      <segment>
+        <source>No pier</source>
+      </segment>
+    </unit>
+    <unit id="4001006552268277333">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:167,170</note>
+        <note category="description">Cost report table subcategory of site cost</note>
+      </notes>
+      <segment>
+        <source> Anchorage cost </source>
+      </segment>
+    </unit>
+    <unit id="6361809856177148204">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:173,176</note>
+        <note category="description">Cost report table anchorage description for cost calculation</note>
+      </notes>
+      <segment>
+        <source>No anchorage</source>
+      </segment>
+    </unit>
+    <unit id="6657464939168121948">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:178,179</note>
+        <note category="description">Cost report table single anchorage cost calculation</note>
+      </notes>
+      <segment>
+        <source>(1 anchorage) @ <ph id="0" equiv="INTERPOLATION" disp="{{ siteCosts.anchorageCost | currency }}"/></source>
+      </segment>
+    </unit>
+    <unit id="1334597025124717462">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:183,184</note>
+        <note category="description">Cost report table multiple anchorages cost calculation</note>
+      </notes>
+      <segment>
+        <source>(<ph id="0" equiv="INTERPOLATION" disp="{{ siteCosts.anchorageCount }}"/> anchorages) × (<ph id="1" equiv="INTERPOLATION_1" disp="{{ siteCosts.anchorageCost | currency }}"/> per anchorage)</source>
+      </segment>
+    </unit>
+    <unit id="1672892729832959432">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:193,196</note>
+        <note category="description">Cost report table summary row title</note>
+      </notes>
+      <segment>
+        <source>Total cost</source>
+      </segment>
+    </unit>
+    <unit id="8220491554394154603">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:198,200</note>
+        <note category="description">Cost report table summary formula for total cost; must match row titles</note>
+      </notes>
+      <segment>
+        <source> M + C + P + S </source>
+      </segment>
+    </unit>
+    <unit id="4112005322999534297">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:201,205</note>
+        <note category="description">Cost report table summary row total calculation</note>
+      </notes>
+      <segment>
+        <source> <ph id="0" equiv="INTERPOLATION" disp="{{ bridgeCosts.materialCost | currency }}"/> + <ph id="1" equiv="INTERPOLATION_1" disp="{{ bridgeCosts.connectionCost | currency }}"/> + <ph id="2" equiv="INTERPOLATION_2" disp="{{ bridgeCosts.productCost | currency }}"/> + <ph id="3" equiv="INTERPOLATION_3" disp="{{ siteCosts.totalFixedCost | currency }}"/> </source>
+      </segment>
+    </unit>
+    <unit id="834486081339967898">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:216,219</note>
+        <note category="description">Button text: copy to clipboard</note>
+        <note category="meaning">copy button</note>
+      </notes>
+      <segment>
+        <source>Copy</source>
+      </segment>
+    </unit>
+    <unit id="5623398764604979259">
+      <notes>
+        <note category="location">src/app/features/costs/cost-report-dialog/cost-report-dialog.component.html:222,224</note>
+        <note category="description">Button text: print</note>
+        <note category="meaning">print button</note>
+      </notes>
+      <segment>
+        <source>Print...</source>
+      </segment>
+    </unit>
+    <unit id="6038949169842783589">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:18,20</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Joints</source>
+      </segment>
+    </unit>
+    <unit id="4691887509600985309">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:25,27</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Members</source>
+      </segment>
+    </unit>
+    <unit id="3797570084942068182">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:32,34</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Select</source>
+      </segment>
+    </unit>
+    <unit id="3009013696899419489">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:39,41</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Erase</source>
+      </segment>
+    </unit>
+    <unit id="4035875890078182320">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:55,57</note>
+        <note category="location">src/app/features/drafting/member-edit-dialog/member-edit-dialog.component.html:71,73</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Member list</source>
+      </segment>
+    </unit>
+    <unit id="8561625052579073164">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:63,65</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Coarse grid</source>
+      </segment>
+    </unit>
+    <unit id="1275038399230271993">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:70,72</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Medium grid</source>
+      </segment>
+    </unit>
+    <unit id="4510357622345946060">
+      <notes>
+        <note category="location">src/app/features/drafting/context-menu/context-menu.component.html:77,79</note>
+        <note category="description">Context menu entry</note>
+      </notes>
+      <segment>
+        <source>Fine grid</source>
+      </segment>
+    </unit>
+    <unit id="983438577828446493">
+      <notes>
+        <note category="location">src/app/features/drafting/drafting-panel/drafting-panel.component.html:43,45</note>
+        <note category="description">Design view title block entry label</note>
+      </notes>
+      <segment>
+        <source>Designed by:</source>
+      </segment>
+    </unit>
+    <unit id="306975304174378203">
+      <notes>
+        <note category="location">src/app/features/drafting/drafting-panel/drafting-panel.component.html:50,52</note>
+        <note category="description">Design view title block entry placeholder text</note>
+      </notes>
+      <segment>
+        <source>Your name!</source>
+      </segment>
+    </unit>
+    <unit id="361337743266698060">
+      <notes>
+        <note category="location">src/app/features/drafting/drafting-panel/drafting-panel.component.html:55,56</note>
+        <note category="description">Design view title block entry label</note>
+      </notes>
+      <segment>
+        <source>Project ID:</source>
+      </segment>
+    </unit>
+    <unit id="5780243210405162664">
+      <notes>
+        <note category="location">src/app/features/drafting/drafting-panel/drafting-panel.component.html:63,65</note>
+        <note category="description">Design view title block entry placeholder text</note>
+      </notes>
+      <segment>
+        <source>Your project ID!</source>
+      </segment>
+    </unit>
+    <unit id="3775277136885178542">
+      <notes>
+        <note category="location">src/app/features/drafting/member-edit-dialog/member-edit-dialog.component.html:31,33</note>
+        <note category="description">Button text: upsize member</note>
+      </notes>
+      <segment>
+        <source>Increase member size</source>
+      </segment>
+    </unit>
+    <unit id="6622316642226375194">
+      <notes>
+        <note category="location">src/app/features/drafting/member-edit-dialog/member-edit-dialog.component.html:44,46</note>
+        <note category="description">Button text: downsize member</note>
+      </notes>
+      <segment>
+        <source>Decrease member size</source>
+      </segment>
+    </unit>
+    <unit id="10524368647766690">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:37</note>
+        <note category="description">Member table column title - member number</note>
+      </notes>
+      <segment>
+        <source>#</source>
+      </segment>
+    </unit>
+    <unit id="2172600915999498614">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:43</note>
+        <note category="description">Member table column title - material type</note>
+      </notes>
+      <segment>
+        <source>Material type</source>
+      </segment>
+    </unit>
+    <unit id="5977174835743871413">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:49</note>
+        <note category="description">Member table column title - material cross-section</note>
+      </notes>
+      <segment>
+        <source>Cross section</source>
+      </segment>
+    </unit>
+    <unit id="5788530570420619108">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:55</note>
+        <note category="description">Member table column title - material size in millimeters</note>
+      </notes>
+      <segment>
+        <source>Size (mm)</source>
+      </segment>
+    </unit>
+    <unit id="7350878912140034348">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:62</note>
+        <note category="description">Member table column title - member length in meters</note>
+      </notes>
+      <segment>
+        <source>Length (m)</source>
+      </segment>
+    </unit>
+    <unit id="1636971784242179086">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:69</note>
+        <note category="description">Member table column title - member slenderness</note>
+      </notes>
+      <segment>
+        <source>Slender- ness</source>
+      </segment>
+    </unit>
+    <unit id="4000477311676822936">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:77</note>
+        <note category="description">Member table column title - member compression force/strength ratio</note>
+      </notes>
+      <segment>
+        <source>Compression force/strength</source>
+      </segment>
+    </unit>
+    <unit id="2850477147617357163">
+      <notes>
+        <note category="location">src/app/features/drafting/member-table/member-table.component.ts:85</note>
+        <note category="description">Member table column title - member tension force/strength ratio</note>
+      </notes>
+      <segment>
+        <source>Tension force/strength</source>
       </segment>
     </unit>
     <unit id="6522843353956069269">
@@ -1682,6 +2170,15 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
       </notes>
       <segment>
         <source>Next &gt;&gt;</source>
+      </segment>
+    </unit>
+    <unit id="7981843693642617614">
+      <notes>
+        <note category="location">src/app/shared/classes/bridge.model.ts:9</note>
+        <note category="description">Project name; Mahan is a famous US engineer</note>
+      </notes>
+      <segment>
+        <source>Dennis H. Mahan Memorial Bridge</source>
       </segment>
     </unit>
     <unit id="1434018974456787980">

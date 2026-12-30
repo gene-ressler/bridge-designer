@@ -10,7 +10,7 @@ import { SelectedElementsService } from '../shared/selected-elements-service';
 import { Utility } from '../../../shared/classes/utility';
 import { ElementSelectorService } from '../shared/element-selector.service';
 import { AnalysisValidityService } from '../../controls/management/analysis-validity.service';
-import { merge } from "rxjs";
+import { merge } from 'rxjs';
 
 @Component({
   selector: 'member-table',
@@ -34,39 +34,39 @@ export class MemberTableComponent implements AfterViewInit {
   // prettier-ignore
   readonly columns: any[] = [
     { 
-      text: '#', 
+      text: $localize`:Member table column title - member number:#`, 
       datafield: 'number', 
       cellsalign: 'center', 
       width: 30,
       renderer: MemberTableComponent.renderHeader,
     }, {
-      text: 'Material type',
+      text: $localize`:Member table column title - material type:Material type`,
       datafield: 'materialShortName',
       cellsalign: 'center', 
       width: 60,
       renderer: MemberTableComponent.renderHeader,
     }, {
-      text: 'Cross section',
+      text: $localize`:Member table column title - material cross-section:Cross section`,
       datafield: 'crossSectionShortName',
       cellsalign: 'center', 
       width: 60,
       renderer: MemberTableComponent.renderHeader,
     }, { 
-      text: 'Size (mm)', 
+      text: $localize`:Member table column title - material size in millimeters:Size (mm)`, 
       datafield: 'materialSizeMm', 
       cellsalign: 'right', 
       cellsformat: 'f0',
       width: 44, 
       renderer: MemberTableComponent.renderHeader
     }, { 
-      text: 'Length (m)', 
+      text: $localize`:Member table column title - member length in meters:Length (m)`, 
       datafield: 'lengthM', 
       cellsalign: 'right', 
       cellsformat: 'f2',
       width: 48, 
       renderer: MemberTableComponent.renderHeader
     }, {
-      text: 'Slender- ness', 
+      text: $localize`:Member table column title - member slenderness:Slender- ness`, 
       datafield: 'slenderness',
       cellsalign: 'right', 
       cellsformat: 'f2',
@@ -74,7 +74,7 @@ export class MemberTableComponent implements AfterViewInit {
       renderer: MemberTableComponent.renderHeader,
       cellsrenderer: this.renderSlenderness.bind(this),
     }, { 
-      text: 'Compression force/strength', 
+      text: $localize`:Member table column title - member compression force/strength ratio:Compression force/strength`, 
       datafield: 'compressionForceStrengthRatio',
       cellsalign: 'center', 
       cellsformat: 'f2',
@@ -82,7 +82,7 @@ export class MemberTableComponent implements AfterViewInit {
       renderer: MemberTableComponent.renderHeader,
       cellsrenderer: this.renderCompressionForceStrengthRatio.bind(this),
     }, { 
-      text: 'Tension force/strength', 
+      text: $localize`:Member table column title - member tension force/strength ratio:Tension force/strength`, 
       datafield: 'tensionForceStrengthRatio',
       cellsalign: 'center', 
       cellsformat: 'f2',
@@ -213,7 +213,7 @@ export class MemberTableComponent implements AfterViewInit {
     merge(
       this.eventBrokerService.analysisCompletion,
       this.eventBrokerService.loadBridgeCompletion,
-      this.eventBrokerService.sessionStateRestoreCompletion
+      this.eventBrokerService.sessionStateRestoreCompletion,
     ).subscribe(() => this.updateGridContent());
     this.eventBrokerService.editCommandCompletion.subscribe(info => {
       if (

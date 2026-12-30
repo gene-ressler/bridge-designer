@@ -28,7 +28,7 @@
         [textImageRelation]="'imageBeforeText'"
         [imgSrc]="'img/sizeup.png'"
       >
-        Increase member size
+        <ng-container i18n="Button text: upsize member">Increase member size</ng-container>
       </jqxButton>
     </div>
     <div class="decrease-size-button">
@@ -41,7 +41,7 @@
         [textImageRelation]="'imageBeforeText'"
         [imgSrc]="'img/sizedown.png'"
       >
-        Decrease member size
+        <ng-container i18n="Button text: downsize member">Decrease member size</ng-container>
       </jqxButton>
     </div>
     <div class="delete-button">
@@ -54,7 +54,7 @@
         [textImageRelation]="'imageBeforeText'"
         [imgSrc]="'img/delete.png'"
       >
-        Delete selection
+        <ng-container i18n="Button text: delete selection">Delete selection</ng-container>
       </jqxButton>
     </div>
     <div class="member-list-button">
@@ -68,7 +68,7 @@
         [imgSrc]="'img/memtable.png'"
         [toggled]="true"
       >
-        Member list
+        <ng-container i18n="Button text: show/hide member list">Member list</ng-container>
       </jqxToggleButton>
     </div>
     <div class="close-button">
@@ -77,7 +77,7 @@
         [height]="26"
         (onClick)="dialog.close()"
       >
-        Close
+        <ng-container i18n="close button|Button text: close dialog">Close</ng-container>
       </jqxButton>
     </div>
   </div>

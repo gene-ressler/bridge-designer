@@ -6,7 +6,7 @@ import { Joint } from './joint.model';
 import { Member } from './member.model';
 
 export class BridgeModel {
-  public projectName: string = 'Dennis H. Mahan Memorial Bridge';
+  public projectName: string = $localize`:Project name; Mahan is a famous US engineer:Dennis H. Mahan Memorial Bridge`;
   public projectId: string = '';
   public designedBy: string = '';
   public iterationNumber: number = 1;
