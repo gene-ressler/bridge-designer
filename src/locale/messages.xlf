@@ -1285,7 +1285,8 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="3180812269925909809">
       <notes>
         <note category="location">src/app/features/controls/undo-redo-dropdown/undo-redo-dropdown.component.ts:103</note>
-        <note category="description">Button text: cancel current dialog</note>
+        <note category="location">src/app/features/drafting/shared/undo-manager-session-state.service.ts:90</note>
+        <note category="description">Button text: cancel dialog</note>
         <note category="meaning">cancel button</note>
       </notes>
       <segment>
@@ -1678,6 +1679,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="983438577828446493">
       <notes>
         <note category="location">src/app/features/drafting/drafting-panel/drafting-panel.component.html:43,45</note>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:66</note>
         <note category="description">Design view title block entry label</note>
       </notes>
       <segment>
@@ -1696,6 +1698,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="361337743266698060">
       <notes>
         <note category="location">src/app/features/drafting/drafting-panel/drafting-panel.component.html:55,56</note>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:74</note>
         <note category="description">Design view title block entry label</note>
       </notes>
       <segment>
@@ -1732,6 +1735,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="10524368647766690">
       <notes>
         <note category="location">src/app/features/drafting/member-table/member-table.component.ts:37</note>
+        <note category="location">src/app/features/drawings/member-table-pdf-rendering.service.ts:105</note>
         <note category="description">Member table column title - member number</note>
       </notes>
       <segment>
@@ -1741,6 +1745,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="2172600915999498614">
       <notes>
         <note category="location">src/app/features/drafting/member-table/member-table.component.ts:43</note>
+        <note category="location">src/app/features/drawings/member-table-pdf-rendering.service.ts:106</note>
         <note category="description">Member table column title - material type</note>
       </notes>
       <segment>
@@ -1750,6 +1755,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="5977174835743871413">
       <notes>
         <note category="location">src/app/features/drafting/member-table/member-table.component.ts:49</note>
+        <note category="location">src/app/features/drawings/member-table-pdf-rendering.service.ts:107</note>
         <note category="description">Member table column title - material cross-section</note>
       </notes>
       <segment>
@@ -1759,6 +1765,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="5788530570420619108">
       <notes>
         <note category="location">src/app/features/drafting/member-table/member-table.component.ts:55</note>
+        <note category="location">src/app/features/drawings/member-table-pdf-rendering.service.ts:108</note>
         <note category="description">Member table column title - material size in millimeters</note>
       </notes>
       <segment>
@@ -1768,6 +1775,7 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
     <unit id="7350878912140034348">
       <notes>
         <note category="location">src/app/features/drafting/member-table/member-table.component.ts:62</note>
+        <note category="location">src/app/features/drawings/member-table-pdf-rendering.service.ts:109</note>
         <note category="description">Member table column title - member length in meters</note>
       </notes>
       <segment>
@@ -1799,6 +1807,159 @@ NOTE: If you Cancel, this warning won&apos;t reappear unless something changes.<
       </notes>
       <segment>
         <source>Tension force/strength</source>
+      </segment>
+    </unit>
+    <unit id="6495347941313225499">
+      <notes>
+        <note category="location">src/app/features/drafting/shared/labels.service.ts:23</note>
+        <note category="description">Design view graphic</note>
+      </notes>
+      <segment>
+        <source>Floor beam</source>
+      </segment>
+    </unit>
+    <unit id="5809840355842138652">
+      <notes>
+        <note category="location">src/app/features/drafting/shared/labels.service.ts:24</note>
+        <note category="description">Design view graphic</note>
+      </notes>
+      <segment>
+        <source>Concrete deck</source>
+      </segment>
+    </unit>
+    <unit id="6264642495556638879">
+      <notes>
+        <note category="location">src/app/features/drafting/shared/labels.service.ts:25</note>
+        <note category="description">Design view graphic</note>
+      </notes>
+      <segment>
+        <source>Asphalt road surface</source>
+      </segment>
+    </unit>
+    <unit id="1493977735246511173">
+      <notes>
+        <note category="location">src/app/features/drawings/drawings.service.ts:31</note>
+        <note category="description">Title of </note>
+      </notes>
+      <segment>
+        <source>Bridge Drawing</source>
+      </segment>
+    </unit>
+    <unit id="6833064619347587383">
+      <notes>
+        <note category="location">src/app/features/drawings/drawings.service.ts:37</note>
+        <note category="description">First sheet name in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>Main Truss Elevation (meters)</source>
+      </segment>
+    </unit>
+    <unit id="2133764262342219139">
+      <notes>
+        <note category="location">src/app/features/drawings/drawings.service.ts:52</note>
+        <note category="description">Continuation sheet name in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>Main Truss Elevation (meters), continued</source>
+      </segment>
+    </unit>
+    <unit id="6030797737471333732">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:17</note>
+        <note category="description">Bridge status value in printed drawings</note>
+      </notes>
+      <segment>
+        <source>member slenderness exceeds maximum</source>
+      </segment>
+    </unit>
+    <unit id="7484335263507621960">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:18</note>
+        <note category="description">Bridge status value in printed drawings</note>
+      </notes>
+      <segment>
+        <source>structure unstable</source>
+      </segment>
+    </unit>
+    <unit id="3802043190845087936">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:19</note>
+        <note category="description">Bridge status value in printed drawings</note>
+      </notes>
+      <segment>
+        <source>fails load test</source>
+      </segment>
+    </unit>
+    <unit id="1752012128605904887">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:20</note>
+        <note category="description">Bridge status value in printed drawings</note>
+      </notes>
+      <segment>
+        <source>passes all tests</source>
+      </segment>
+    </unit>
+    <unit id="7181391391903502895">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:54</note>
+        <note category="description">Labeled sheet number in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>Sheet: <ph id="0" equiv="PH" disp="sheetNumber"/></source>
+      </segment>
+    </unit>
+    <unit id="3166453337700583562">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:58</note>
+        <note category="description">Labeled bridge cost in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>Cost: <ph id="0" equiv="bridgeCost" disp="DOLLARS_PIPE.transform(this.bridgeCostService.allCosts)"/></source>
+      </segment>
+    </unit>
+    <unit id="5949075541326429333">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:61</note>
+        <note category="description">Labeled date in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>Date: <ph id="0" equiv="todaysDate" disp="DATE_PIPE.transform(null)"/></source>
+      </segment>
+    </unit>
+    <unit id="4111830661474625833">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:62</note>
+        <note category="description">Labeled design iteration number in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>Iteration: <ph id="0" equiv="PH" disp="this.bridgeService.bridge.iterationNumber"/></source>
+      </segment>
+    </unit>
+    <unit id="8798533396933532043">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:82</note>
+        <note category="description">Label for bridge save file name in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>File:</source>
+      </segment>
+    </unit>
+    <unit id="8766543515727166681">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:90</note>
+        <note category="description">Label for bridge load test status in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>Status:</source>
+      </segment>
+    </unit>
+    <unit id="8943441111283296010">
+      <notes>
+        <note category="location">src/app/features/drawings/title-block-pdf-rendering.service.ts:94</note>
+        <note category="description">Load test status for untested bridge in printed drawing title blocks</note>
+      </notes>
+      <segment>
+        <source>no valid load test</source>
       </segment>
     </unit>
     <unit id="6522843353956069269">

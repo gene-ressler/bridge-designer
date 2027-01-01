@@ -7,17 +7,17 @@ import jsPDF from 'jspdf';
 import autoTable, { RowInput, Styles } from 'jspdf-autotable';
 import { DRAWING_LINE_WIDTH_MM, DRAWING_MARGIN_MM } from './drawings.service';
 import { BridgeCostService } from '../../shared/services/bridge-cost.service';
-import { DOLLARS_PIPE, Utility } from '../../shared/classes/utility';
+import { DATE_PIPE, DOLLARS_PIPE } from '../../shared/classes/utility';
 import { SaveMarkService } from '../save-load/save-mark.service';
 import { AnalysisService } from '../../shared/services/analysis.service';
 import { AnalysisValidityService } from '../controls/management/analysis-validity.service';
 
 const ANALYSIS_STATUS_DESCRIPTIONS: string[] = [
-  '<none>',
-  'member slenderness exceeds maximum',
-  'structure unstable',
-  'fails load test',
-  'passes all tests',
+  '<none>', // placeholder; not used
+  $localize`:Bridge status value in printed drawings:member slenderness exceeds maximum`,
+  $localize`:Bridge status value in printed drawings:structure unstable`,
+  $localize`:Bridge status value in printed drawings:fails load test`,
+  $localize`:Bridge status value in printed drawings:passes all tests`,
 ];
 
 @Injectable({ providedIn: 'root' })
@@ -31,7 +31,7 @@ export class TitleBlockPdfRenderingService {
   ) {}
 
   /** Draws the title block and returns the y-coordinate of its top edge. */
-  public draw(doc: jsPDF, sheetName: string = 'Main Truss Elevation (meters)', sheetNumber: number = 1): number {
+  public draw(doc: jsPDF, sheetName: string, sheetNumber: number): number {
     const projectName = this.bridgeService.bridge.projectName;
     const designedBy = this.bridgeService.bridge.designedBy;
     const savedFileName = this.saveMarkService.savedFileName;
@@ -51,19 +51,19 @@ export class TitleBlockPdfRenderingService {
           content: sheetName,
           colSpan: 3,
         },
-        `Sheet: ${sheetNumber}`,
+        $localize`:Labeled sheet number in printed drawing title blocks:Sheet: ${sheetNumber}`,
       ],
       [
         {
-          content: `Cost: ${DOLLARS_PIPE.transform(this.bridgeCostService.allCosts)}`,
+          content: $localize`:Labeled bridge cost in printed drawing title blocks:Cost: ${DOLLARS_PIPE.transform(this.bridgeCostService.allCosts)}:bridgeCost:`,
           colSpan: 2,
         },
-        `Date: ${Utility.getStandardDate()}`,
-        `Iteration: ${this.bridgeService.bridge.iterationNumber}`,
+        $localize`:Labeled date in printed drawing title blocks:Date: ${DATE_PIPE.transform(null)}:todaysDate:`,
+        $localize`:Labeled design iteration number in printed drawing title blocks:Iteration: ${this.bridgeService.bridge.iterationNumber}`,
       ],
       /\S/.test(designedBy)
         ? [
-            'Designed by:',
+            $localize`:Label for name of designer's name in printed drawing title blocks:Designed by:`,
             {
               content: designedBy,
               colSpan: 3,
@@ -71,7 +71,7 @@ export class TitleBlockPdfRenderingService {
           ]
         : null,
       [
-        'Project ID:',
+        $localize`:Label for project ID in printed drawing title blocks:Project ID:`,
         {
           content: this.bridgeService.bridge.taggedProjectId,
           colSpan: 3,
@@ -79,7 +79,7 @@ export class TitleBlockPdfRenderingService {
       ],
       savedFileName !== undefined
         ? [
-            'File:',
+            $localize`:Label for bridge save file name in printed drawing title blocks:File:`,
             {
               content: savedFileName,
               colSpan: 3,
@@ -87,11 +87,11 @@ export class TitleBlockPdfRenderingService {
           ]
         : null,
       [
-        'Status:',
+        $localize`:Label for bridge load test status in printed drawing title blocks:Status:`,
         {
           content: this.analysisValidityService.isLastAnalysisValid
             ? ANALYSIS_STATUS_DESCRIPTIONS[status]
-            : 'no valid load test',
+            : $localize`:Load test status for untested bridge in printed drawing title blocks:no valid load test`,
           colSpan: 3,
         },
       ],

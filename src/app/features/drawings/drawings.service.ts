@@ -28,18 +28,30 @@ export class DrawingsService {
   public createPDF(): jsPDF {
     const doc = new jsPDF({ format: 'letter', orientation: 'landscape' });
     // Becomes title of PDF preview window.
-    doc.setProperties({title: 'Bridge Drawing'});
+    doc.setProperties({ title: $localize`:Window title of printed drawing preview:Bridge Drawing` });
 
     // Render the first sheet.
     const drawingBottomY = this.bridgePdfRenderingService.draw(doc);
-    const titleBlockTopY = this.titleBlockPdfRenderingService.draw(doc);
-    let remainingRows = this.memberTablePdfRenderingService.drawFirstSheet(doc, drawingBottomY + DRAWING_SEPARATION, titleBlockTopY);
+    const titleBlockTopY = this.titleBlockPdfRenderingService.draw(
+      doc,
+      $localize`:First sheet name in printed drawing title blocks:Main Truss Elevation (meters)`,
+      1,
+    );
+    let remainingRows = this.memberTablePdfRenderingService.drawFirstSheet(
+      doc,
+      drawingBottomY + DRAWING_SEPARATION,
+      titleBlockTopY,
+    );
 
     // Render continuations of the member table while data still remains.
     let sheetNumber = 2;
     while (remainingRows.length > 0) {
       doc.addPage();
-      const titleBlockTopY = this.titleBlockPdfRenderingService.draw(doc, "Main Truss Elevation (meters), continued", sheetNumber)
+      const titleBlockTopY = this.titleBlockPdfRenderingService.draw(
+        doc,
+        $localize`:Continuation sheet name in printed drawing title blocks:Main Truss Elevation (meters), continued`,
+        sheetNumber,
+      );
       remainingRows = this.memberTablePdfRenderingService.drawContinuationSheet(doc, remainingRows, titleBlockTopY);
     }
 

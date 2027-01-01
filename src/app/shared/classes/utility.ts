@@ -3,14 +3,14 @@
 
 import { BitVector } from '../core/bitvector';
 import { CountPipe } from '../core/count-pipe';
+import { StandardDatePipe } from '../core/date-pipe';
 import { FixedPointPipe } from '../core/fixed-point-pipe';
 import { USDCurrencyPipe } from '../core/usd-currency-pipe';
 
 export const COUNT_PIPE = new CountPipe();
+export const DATE_PIPE = new StandardDatePipe();
 export const DOLLARS_PIPE = new USDCurrencyPipe();
 export const FIXED_PIPE = new FixedPointPipe();
-
-const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'June', 'July', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 /** Generic static utility functions. */
 export class Utility {
@@ -144,10 +144,6 @@ export class Utility {
     tgt.length = 0;
     src.forEach(item => tgt.push(item));
     return tgt;
-  }
-
-  public static getStandardDate(date: Date = new Date(Date.now())): string {
-    return `${date.getDate()} ${MONTH_NAMES[date.getMonth()]} ${date.getFullYear()}`;
   }
 
   /** Returns the number of one bits in the integer n. */

@@ -100,7 +100,15 @@ export class MemberTablePdfRenderingService {
         3: { halign: 'center', cellWidth: 17.5 },
         4: { halign: 'right' },
       },
-      head: [['#', 'Material', 'Cross- section', 'Size (mm)', 'Length']],
+      head: [
+        [
+          $localize`:Member table column title - member number:#`,
+          $localize`:Member table column title - material type:Material type`,
+          $localize`:Member table column title - material cross-section:Cross section`,
+          $localize`:Member table column title - material size in millimeters:Size (mm)`,
+          $localize`:Member table column title - member length in meters:Length (m)`,
+        ],
+      ],
       body: chunk,
     });
   }

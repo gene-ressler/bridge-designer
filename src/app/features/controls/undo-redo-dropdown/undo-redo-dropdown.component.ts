@@ -100,7 +100,7 @@ export class UndoRedoDropdownComponent implements AfterViewInit {
 
   handleMouseoverItem(index: number) {
     const promptIndex = this.commandList.length - 1;
-    const cancelText = $localize`:cancel button|Button text\: cancel current dialog:Cancel`;
+    const cancelText = $localize`:cancel button|Button text\: cancel dialog:Cancel`;
     const prompt = index == promptIndex ? cancelText : this.getUndoRedoPrompt(index);
     this.listBox.updateAt({ label: prompt }, promptIndex);
   }

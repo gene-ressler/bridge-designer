@@ -31,8 +31,8 @@ export class UndoManagerSessionStateService {
     private readonly inventoryService: InventoryService,
     private readonly selectedElementsService: SelectedElementsService,
     sessionStateService: SessionStateService,
-    /** 
-     * The session's undo manager. Rehydrators that need undo manager rehydrated first can 
+    /**
+     * The session's undo manager. Rehydrators that need undo manager rehydrated first can
      * inject this service and use this attribute rather than injecting undo manager directly.
      */
     public readonly undoManagerService: UndoManagerService,
@@ -87,7 +87,7 @@ export class UndoManagerSessionStateService {
       case 'move-labels':
         return MoveLabelsCommand.rehydrate(editCommand, this.bridgeService.draftingPanelState);
       case 'placeholder':
-        return new EditCommandPlaceholder('Cancel');
+        return new EditCommandPlaceholder($localize`:cancel button|Button text\: cancel dialog:Cancel`);
       default:
         return Utility.assertNever(editCommand.tag);
     }
